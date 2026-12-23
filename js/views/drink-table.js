@@ -34,9 +34,9 @@ export function drinkTable({ ix, entries, sort, onsort, openDrink, extra, limit 
       h('button', { type: 'button', class: 'link', 'data-key': `drink-${e.drink.id}`, onclick: () => openDrink(e.drink.id) }, e.drink.name), ' ',
       tempTag(e.drink), e.drink.ordered ? h('span', { class: 'tag' }, 'In order') : null,
       h('small', null, e.orderOnly ? 'Can be ordered, but you have no Hot Water' : e.uses && !e.any ? e.uses.map((id) => nameOf(ix, id)).join(', ') : recipeText(ix, e.drink))),
-    h('td', { class: 'num' }, e.drink.recipe.length ? costCell(ix, e.cost, e.any) : '–'),
-    h('td', { class: 'num' }, priceCell(e.price)),
-    h('td', { class: 'num' }, e.profit === null || e.any ? '–' : [money(e.profit), e.partial ? h('small', null, 'before items') : null]),
+    h('td', { class: 'num', 'data-label': 'Cost' }, e.drink.recipe.length ? costCell(ix, e.cost, e.any) : '–'),
+    h('td', { class: 'num', 'data-label': 'Sells for' }, priceCell(e.price)),
+    h('td', { class: 'num', 'data-label': 'Profit' }, e.profit === null || e.any ? '–' : [money(e.profit), e.partial ? h('small', null, 'before items') : null]),
     extra ? h('td', { class: 'num' }, extra(e)) : null);
   return h('table', { class: 'drinks' },
     h('thead', null, h('tr', null, head, extra ? h('th', { scope: 'col' }, h('span', { class: 'visually-hidden' }, 'Shopping List')) : null)),

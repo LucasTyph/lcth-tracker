@@ -23,18 +23,18 @@ export default function penguinView({ ix, store }) {
   const form = h('form', { class: 'log', onsubmit: (e) => {
     e.preventDefault();
     const f = new FormData(form);
-    const name = String(f.get('item')).trim();
+    const name = String(f.get('product')).trim();
     const qty = Number(f.get('qty'));
     const currency = f.get('currency');
     const price = currency === 'ad' ? 0 : Number(f.get('price'));
     if (!name || !(qty > 0) || !(price >= 0) || (currency !== 'ad' && f.get('price') === '')) { error.textContent = 'Fill in the item, the amount and the price.'; return; }
     error.textContent = '';
     store.set((s) => ({ deals: [{ at: Date.now(), tab: f.get('tab'), item: byName.get(name.toLowerCase()) ?? name, qty, price, currency }, ...s.deals] }));
-    form.elements.item.value = form.elements.qty.value = form.elements.price.value = '';
-    form.elements.item.focus();
+    form.elements.product.value = form.elements.qty.value = form.elements.price.value = '';
+    form.elements.product.focus();
   } },
   h('label', null, 'Tab', select({ name: 'tab' }, TABS, 'ingredients')),
-  h('label', { class: 'grow' }, 'Item', h('input', { name: 'item', list: 'store-items', autocomplete: 'off' })),
+  h('label', { class: 'grow' }, 'Item', h('input', { name: 'product', list: 'store-items', autocomplete: 'off' })),
   h('label', null, 'Amount', h('input', { name: 'qty', type: 'number', min: '1', inputmode: 'numeric' })),
   h('label', null, 'Total price', h('input', { name: 'price', type: 'number', min: '0', step: '0.01', inputmode: 'decimal' })),
   h('label', null, 'Paid with', select({ name: 'currency' }, CURRENCY, 'dollar')),

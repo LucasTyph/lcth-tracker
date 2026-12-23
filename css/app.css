@@ -176,6 +176,7 @@ summary { padding: 8px 0; font-weight: 600; cursor: pointer; }
 .lines li > button { flex: none; }
 .quotes li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .answer { margin-top: 4px; }
+.answer small { display: block; }
 .recipe li { padding: 4px 0; font-weight: 600; }
 ol.recipe { list-style: decimal; padding-inline-start: 24px; }
 .scroll { overflow-x: auto; }
@@ -191,15 +192,22 @@ thead [aria-sort=descending] button::after { content: "↓"; }
 tbody th { min-width: 130px; }
 .num { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .num small { white-space: nowrap; }
-.ingredients select { width: 210px; }
+.ingredients select { width: 240px; }
 .unknown { color: var(--muted); font-style: italic; }
 .tag { display: inline-block; margin-inline-end: 4px; padding: 0 7px; border: 1.5px solid currentColor; border-radius: 9px; font-size: .75rem; line-height: 1.45; font-weight: 600; color: var(--muted); }
 .tag.hot { color: var(--hot); }
 .tag.cold { color: var(--cold); }
 @container (max-width: 460px) {
-  .drinks th, .drinks td, .needs th, .needs td { padding-inline: 4px; }
-  .drinks, .needs { font-size: .9375rem; }
-  .drinks tbody th, .needs tbody th { min-width: 0; }
+  .needs th, .needs td { padding-inline: 4px; }
+  .needs { font-size: .9375rem; }
+  .needs tbody th { min-width: 0; }
+  .drinks, .drinks thead, .drinks tbody { display: block; }
+  .drinks tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 4px 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .drinks thead tr { display: flex; justify-content: space-between; padding: 0; }
+  .drinks th, .drinks td { padding: 0; border: 0; }
+  .drinks tbody th { grid-column: 1 / -1; }
+  .drinks tbody td { text-align: start; }
+  .drinks td[data-label]::before { content: attr(data-label); display: block; color: var(--muted); font-size: .8125rem; }
   .needs .tiny { width: 58px; }
 }
 .total { font-weight: 600; }
