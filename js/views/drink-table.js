@@ -20,7 +20,7 @@ export function sortEntries(entries, { sort, desc }) {
 }
 
 export const tempTag = (drink) => (drink.recipe.length
-  ? h('span', { class: `tag ${isCold(drink) ? 'cold' : 'hot'}` }, isCold(drink) ? 'Cold' : 'Hot') : null);
+  ? h('span', { class: `tag ${isCold(drink) ? 'cold' : 'hot'}` }, isCold(drink) ? 'Iced' : 'No ice') : null);
 
 /** Sortable table of drinks, drawing at most `limit` rows. `extra(entry)` adds a last column. */
 export function drinkTable({ ix, entries, sort, onsort, openDrink, extra, limit = Infinity }) {

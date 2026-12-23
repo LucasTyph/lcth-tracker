@@ -21,7 +21,7 @@ export default function drinksView({ ix, store, openDrink }) {
   function draw() {
     const set = (k) => (v) => { ui[k] = v; ui.limit = 100; draw(); };
     swap(filters,
-      segmented('Temperature', [['all', 'All'], ['hot', 'Hot'], ['cold', 'Cold']], ui.temp, set('temp'), 'temp'),
+      segmented('With or without ice', [['all', 'All'], ['hot', 'No ice'], ['cold', 'Iced']], ui.temp, set('temp'), 'temp'),
       h('label', { class: 'inline' }, 'Show ', select({ 'data-key': 'kind', onchange: (e) => set('kind')(e.target.value) },
         [['regular', 'Regular drinks'], ['all', 'Regular and season'], ['noprice', 'Missing a price'], ['norecipe', 'Missing a recipe'], ...packs.map((p) => [`pack:${p}`, `Season: ${p}`])], ui.kind)));
     const has = hasIngredient(state.shelves);

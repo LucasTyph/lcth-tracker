@@ -118,7 +118,7 @@ export default function shelvesView({ ix, store, openDrink }) {
 
   function drawDrinks() {
     swap(filters,
-      segmented('Temperature', [['all', 'All'], ['hot', 'Hot'], ['cold', 'Cold']], ui.temp, (v) => { ui.temp = v; drawDrinks(); }, 'temp'),
+      segmented('With or without ice', [['all', 'All'], ['hot', 'No ice'], ['cold', 'Iced']], ui.temp, (v) => { ui.temp = v; drawDrinks(); }, 'temp'),
       h('label', { class: 'inline' }, 'Customer mood ', select({ 'data-key': 'mood', onchange: (e) => store.set({ mood: e.target.value }) }, MOODS.map((m) => [m.id, m.label]), state.mood)));
     const shown = drinks.filter((e) => (ui.temp === 'all' || isCold(e.drink) === (ui.temp === 'cold')) && (!ui.drinkFind.trim() || matches(e.drink.name, ui.drinkFind.trim())));
     swap(table, shown.length
@@ -131,7 +131,7 @@ export default function shelvesView({ ix, store, openDrink }) {
     const cold = drinks.filter((e) => isCold(e.drink)).length;
     const water = drinks.some((e) => e.orderOnly);
     swap(summary,
-      h('p', null, h('strong', null, plural(drinks.length, 'drink')), ` on your menu: ${drinks.length - cold} hot, ${cold} cold. Average selling price ${avg((e) => e.price.value)}${prices.length < real.length ? ` (${plural(real.length - prices.length, 'drink has', 'drinks have')} no known price)` : ''}.`),
+      h('p', null, h('strong', null, plural(drinks.length, 'drink')), ` on your menu: ${cold} iced, ${drinks.length - cold} without ice. Average selling price ${avg((e) => e.price.value)}${prices.length < real.length ? ` (${plural(real.length - prices.length, 'drink has', 'drinks have')} no known price)` : ''}.`),
       state.shelves.placed.length ? null : h('p', { class: 'hint' }, 'Place ingredients to see more, or plan from a ', h('a', { href: '#list' }, 'Shopping List'), '.'),
       water ? h('p', { class: 'bad' }, 'Customers may still ask for Water. Place a teapot so you can serve it.') : null);
     swap(bar, h('span', { class: layout.fits ? '' : 'bad' }, `${layout.used} / ${layout.cap.total} slots`), h('span', null, `See ${plural(drinks.length, 'drink')}`));

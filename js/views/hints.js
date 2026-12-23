@@ -11,9 +11,9 @@ export default function hintsView({ ix, store, openDrink, loadHints }) {
       h('div', { class: 'row' }, h('label', { class: 'inline' }, 'Said by ', who),
         h('label', { class: 'check' }, h('input', { type: 'checkbox', onchange: (e) => { ui.mine = e.target.checked; draw(); } }), h('span', null, 'Only drinks my shelves make'))),
       list),
-    h('section', { class: 'panel', 'aria-labelledby': 'cust-h' }, h('h2', { id: 'cust-h' }, 'Hot or cold?'),
+    h('section', { class: 'panel', 'aria-labelledby': 'cust-h' }, h('h2', { id: 'cust-h' }, 'Iced or not?'),
       h('p', { class: 'hint' }, 'Share of collected hints per customer. It shows what each one likes, not how often they order it.'),
-      h('table', null, h('thead', null, h('tr', null, ['Customer', 'Hot', 'Cold', 'Hints'].map((t, i) => h('th', { scope: 'col', class: i ? 'num' : '' }, t)))),
+      h('table', null, h('thead', null, h('tr', null, ['Customer', 'No ice', 'Iced', 'Hints'].map((t, i) => h('th', { scope: 'col', class: i ? 'num' : '' }, t)))),
         h('tbody', null, ix.customers.map((c) => {
           const n = c.hot + c.cold, hot = Math.round((c.hot / n) * 100);
           return h('tr', null, h('th', { scope: 'row' }, h('button', { type: 'button', class: 'link', onclick: () => { who.value = ui.who = c.name; draw(); } }, c.name)),

@@ -44,5 +44,5 @@ The tracker is built from the community spreadsheet. Where the sheet was silent 
 
 ## Customers
 
-- **Preferences.** The hot and cold shares come from collected hints. Players write down new hints more often than repeated ones, so these are not order chances.
+- **Preferences.** The shares of iced drinks come from collected hints. "No ice" is mostly hot drinks, but it also covers juices, because the sheet does not tell them apart. Players write down new hints more often than repeated ones, so these are not order chances.
 - **Which drinks get ordered.** Averages treat every drink on your menu as equally likely.

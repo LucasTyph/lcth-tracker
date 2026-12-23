@@ -14,7 +14,7 @@ Unofficial fan tool. It is not affiliated with the game's developers. Everything
 - **Ingredients**: standard costs, your own costs, your stock, and where each ingredient can go.
 - **Penguin Store**: countdown to the midday and midnight resets (Korea time), the 24-hour Free tab timer, and a purchase log.
 - **Garden & Drying**: log harvests, drying and roasting, or paste them from a sheet, to get average yields and the likely chance of doubling or tripling.
-- **Order Hints**: search about 2,100 customer hints, and see who prefers hot or cold drinks.
+- **Order Hints**: search about 2,100 customer hints, and see who prefers iced drinks.
 
 Rules the tracker had to guess are listed in [docs/open-questions.md](docs/open-questions.md).
 
