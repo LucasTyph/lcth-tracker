@@ -1,0 +1,11 @@
+{
+  "name": "lcth-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial tracker for the mobile game Little Corner Tea House",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node scripts/serve.js"
+  }
+}
