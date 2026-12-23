@@ -1,0 +1,11 @@
+{
+  "name": "Little Corner Tracker",
+  "short_name": "LCTH Tracker",
+  "description": "Unofficial tracker for Little Corner Tea House",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6efe8",
+  "theme_color": "#b02a5b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

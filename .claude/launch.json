@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "lcth", "runtimeExecutable": "node", "runtimeArgs": ["scripts/serve.js", "4173"], "port": 4173 }
+  ]
+}

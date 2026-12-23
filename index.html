@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Corner Tracker</title>
+  <meta name="description" content="Plan shelves, shopping and drying for the mobile game Little Corner Tea House. Unofficial fan tool.">
+  <meta name="theme-color" content="#e6efe8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14201b" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="modulepreload" href="js/logic.js">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#shelves"><img src="icon.svg" alt="" width="34" height="34">Little Corner Tracker</a>
+    <button type="button" id="backup-open" class="quiet">Save &amp; load</button>
+  </header>
+  <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+  <main id="main"><p class="empty">Loading the menu…</p></main>
+  <footer class="foot">
+    <p>Unofficial fan tool for Little Corner Tea House. Your data stays in this browser. <a href="#notes">Open questions about the data</a></p>
+  </footer>
+
+  <dialog id="drink" class="sheet" aria-labelledby="drink-title"></dialog>
+
+  <dialog id="backup" class="sheet" aria-labelledby="backup-title">
+    <form method="dialog" class="sheet-head"><h2 id="backup-title">Save &amp; load</h2><button class="quiet">Close</button></form>
+    <p>Your shelves, lists and logs are kept in this browser only. Save a copy to move them to another device.</p>
+    <div class="row">
+      <button type="button" id="backup-save" class="primary">Save a copy</button>
+      <label class="button">Load a copy<input type="file" id="backup-load" accept="application/json,.json" class="visually-hidden"></label>
+      <button type="button" id="backup-clear" class="quiet danger">Clear everything</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
