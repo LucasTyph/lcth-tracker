@@ -1,0 +1,9 @@
+# The source spreadsheet stays local: it names community contributors.
+# The app only needs the JSON that scripts/build_data.py generates from it.
+*.xlsx
+~$*
+
+node_modules/
+__pycache__/
+.DS_Store
+.claude/settings.local.json
