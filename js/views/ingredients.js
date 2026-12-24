@@ -1,7 +1,8 @@
-import { dealAverage, storageOf, unitCost } from '../logic.js';
+import { storageOf } from '../layout.js';
+import { dealAverage, unitCost } from '../logic.js';
 import { h, matches, money, plural, searchBox, select, swap } from '../ui.js';
 
-const BASIS = { yours: 'your number', penguin: 'your Penguin Store average', garden: 'from your harvest and drying log' };
+const BASIS = { yours: 'your number', penguin: 'your Penguin Store average', garden: 'from your pots and drying log' };
 
 export default function ingredientsView({ ix, store }) {
   const ui = { find: '', cat: 'all' };
@@ -10,7 +11,7 @@ export default function ingredientsView({ ix, store }) {
   const out = h('div');
   const el = h('section', { class: 'panel wide', 'aria-labelledby': 'ing-h' },
     h('h2', { id: 'ing-h' }, 'Ingredient costs and stock'),
-    h('p', { class: 'hint' }, 'The spreadsheet only has costs for ingredients you pay for per use. Set your own cost for the rest, or log deals and harvests and the tracker works it out.'),
+    h('p', { class: 'hint' }, 'The spreadsheet only has costs for ingredients you pay for per use. Set your own cost for the rest, or set up your pots and log your drying under Garden & Drying. A cost with ≤ is the most it can be, because drying and roasting may give extra.'),
     h('div', { class: 'row' }, searchBox('Find an ingredient', 'Find an ingredient or season', (v) => { ui.find = v; draw(); }),
       h('label', { class: 'inline' }, 'Show ', select({ onchange: (e) => { ui.cat = e.target.value; draw(); } },
         [['all', 'All'], ['Tea leaves', 'Tea leaves'], ['Fruit', 'Fruit'], ['Other', 'Other'], ['Season', 'Season'], ['nocost', 'Missing a cost']], 'all'))), out);
@@ -20,7 +21,7 @@ export default function ingredientsView({ ix, store }) {
     const c = unitCost(id, ix, state);
     if (c.items) return h('span', { class: 'unknown' }, 'not set');
     const text = c.hearts ? plural(Math.round(c.hearts * 100) / 100, 'heart') : money(c.dollars);
-    return [c.basis === 'garden' ? `≈${text}` : text, BASIS[c.basis] ? h('small', null, BASIS[c.basis]) : null];
+    return [c.most ? `≤${text}` : c.basis === 'garden' ? `≈${text}` : text, BASIS[c.basis] ? h('small', null, BASIS[c.basis]) : null];
   };
 
   function row(i) {

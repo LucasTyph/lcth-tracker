@@ -1,4 +1,5 @@
-import { arrange, groupsNeeded, makeableDrinks, placeForList, productionChain, round2, sellPrice, shoppingList } from '../logic.js';
+import { arrange } from '../layout.js';
+import { groupsNeeded, makeableDrinks, placeForList, productionChain, round2, seedsNeeded, sellPrice, shoppingList } from '../logic.js';
 import { groupLabel, h, matches, money, nameOf, plural, recipeText, searchBox, select, stepper, swap, toast, toggle } from '../ui.js';
 
 export default function listView({ ix, store, openDrink, go }) {
@@ -40,6 +41,11 @@ export default function listView({ ix, store, openDrink, go }) {
       } }, 'Add every drink my shelves make')));
   }
 
+  const seedText = (r) => {
+    const n = r.get ? seedsNeeded(r.id, r.get, ix, state) : null;
+    return n ? `. ${n.most ? 'Up to ' : ''}${plural(n.seeds, 'seed')}` : '';
+  };
+
   const howTo = (ing) => {
     const { seed, steps } = productionChain(ing.id, ix);
     if (!steps.length) return seed ? `Grow from ${seed.name}` : ing.pack ? `${ing.pack} season, or Season Adventure` : ing.source;
@@ -57,7 +63,7 @@ export default function listView({ ix, store, openDrink, go }) {
 
     const groups = Object.entries(groupsNeeded(ix, state.list));
     const row = (r) => h('tr', null,
-      h('th', { scope: 'row' }, r.ing.name, h('small', { title: r.drinks.map((d) => d.name).join(', ') }, r.ing.unit === 'item' ? howTo(r.ing) : r.ing.source, r.drinks.length > 1 ? `. For ${r.drinks.length} drinks` : '')),
+      h('th', { scope: 'row' }, r.ing.name, h('small', { title: r.drinks.map((d) => d.name).join(', ') }, r.ing.unit === 'item' ? [howTo(r.ing), seedText(r)] : r.ing.source, r.drinks.length > 1 ? `. For ${r.drinks.length} drinks` : '')),
       h('td', { class: 'num' }, String(r.qty)),
       r.ing.unit === 'item' ? [
         h('td', { class: 'num' }, h('input', {
@@ -92,7 +98,7 @@ export default function listView({ ix, store, openDrink, go }) {
       table('Grow, dry, roast or collect', rows.filter((r) => r.ing.unit === 'item'), 'You have', 'To get'),
       any ? h('p', { class: 'hint' }, `Plus any ${plural(any, 'ingredient')} for the mixed teas.`) : null,
       unknown.length ? h('p', { class: 'bad' }, `No full recipe yet for ${unknown.map((d) => d.name).join(', ')}.`) : null,
-      h('p', { class: 'total' }, `Ingredients cost ${money(dollars)}. The drinks sell for ${money(income)}`, noPrice ? `, not counting ${plural(noPrice, 'drink')} with no known price.` : '.'),
+      h('p', { class: 'total' }, `Ingredients cost ${rows.some((r) => r.cost.most) ? 'up to ' : ''}${money(dollars)}. The drinks sell for ${money(income)}`, noPrice ? `, not counting ${plural(noPrice, 'drink')} with no known price.` : '.'),
       h('div', { class: 'send' },
         toggle({ label: 'Clear my shelves first', note: ui.replace ? 'only these ingredients will be placed' : 'off: added to what is already placed', key: 'replace', checked: ui.replace, onset: (v) => { ui.replace = v; drawNeeds(); } }),
         h('button', { type: 'button', class: 'primary', onclick: toShelves }, 'Go to Shelves'),

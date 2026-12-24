@@ -1,8 +1,5 @@
-// Game rules. Pure functions only: no DOM, no storage, so node can test them.
-
-export const SLOTS_PER_SHELF = 12;
-export const SMALL_CUP_SLOTS = 2;
-export const LIMITS = { fridges: [0, 2], cupboards: [2, 4], mediumCups: [0, 5], largeCups: [0, 72], teapots: [0, 4] };
+// Recipes, money, store and yields. Pure functions only: no DOM, no storage,
+// so node can test them. Shelf slots are in layout.js.
 
 export const MOODS = [
   { id: 'heart', label: 'Very happy (heart)', ratio: 1.1 },
@@ -24,66 +21,7 @@ export function indexData(data) {
   return { ...data, ing, drink, madeBy, grownFrom, process: new Map(data.processing.map((p) => [p.id, p])) };
 }
 
-export const isCold = (drink) => drink.recipe.includes('ice');
-
 // ------------------------------------------------------------------- shelves
-
-/** Where an ingredient may go: 'both', 'fridge' or 'none'. */
-export function storageOf(ing, overrides = {}) {
-  if (overrides[ing.id]) return overrides[ing.id];
-  if (ing.cupboard) return 'both';
-  return ing.fridge ? 'fridge' : 'none';
-}
-
-export function capacity({ fridges, cupboards }) {
-  const fridge = fridges * SLOTS_PER_SHELF;
-  const cupboard = cupboards * SLOTS_PER_SHELF;
-  return { fridge, cupboard, total: fridge + cupboard };
-}
-
-/**
- * Puts cups, teapots and ingredients into slots. Fridge-only items take fridge
- * slots first; everything else fills cupboards, then leftover fridge slots.
- */
-export function arrange(shelves, ix, overrides = {}) {
-  const cap = capacity(shelves);
-  const flexible = [];
-  if (shelves.smallCup) for (let i = 0; i < SMALL_CUP_SLOTS; i++) flexible.push({ kind: 'cup', id: 'smallCup', name: 'Small cup' });
-  for (let i = 0; i < shelves.mediumCups; i++) flexible.push({ kind: 'cup', id: 'mediumCups', name: 'Medium cup' });
-  for (let i = 0; i < shelves.largeCups; i++) flexible.push({ kind: 'cup', id: 'largeCups', name: 'Large cup' });
-  for (let i = 0; i < shelves.teapots; i++) flexible.push({ kind: 'water', id: 'teapots', name: 'Hot Water' });
-
-  const cold = [];
-  for (const id of shelves.placed) {
-    const ing = ix.ing.get(id);
-    if (!ing) continue;
-    const slot = { kind: 'ingredient', id, name: ing.name, category: ing.category };
-    (storageOf(ing, overrides) === 'fridge' ? cold : flexible).push(slot);
-  }
-
-  const fridge = cold.slice(0, cap.fridge);
-  const cupboard = flexible.slice(0, cap.cupboard);
-  const spill = flexible.slice(cap.cupboard);
-  const room = cap.fridge - fridge.length;
-  fridge.push(...spill.slice(0, room));
-  const homeless = [...cold.slice(cap.fridge), ...spill.slice(room)];
-
-  const chunk = (slots, count) =>
-    Array.from({ length: count }, (_, i) =>
-      Array.from({ length: SLOTS_PER_SHELF }, (_, j) => slots[i * SLOTS_PER_SHELF + j] ?? null));
-  const used = cold.length + flexible.length;
-  return {
-    cap,
-    used,
-    free: cap.total - used,
-    fridgeOnly: cold.length,
-    fridgeOverflow: Math.max(0, cold.length - cap.fridge),
-    homeless,
-    fits: homeless.length === 0,
-    fridges: chunk(fridge, shelves.fridges),
-    cupboards: chunk(cupboard, shelves.cupboards),
-  };
-}
 
 export function hasIngredient(shelves) {
   const placed = new Set(shelves.placed);
@@ -120,6 +58,18 @@ export function resolveRecipe(drink, ix, has, rank = () => 0) {
 
 // --------------------------------------------------------------------- money
 
+/**
+ * Teas from one full harvest: 1, 2 or 3 per small, medium or large pot, plus 1
+ * for each pot with Bonus Soil. Null without pots.
+ */
+export function gardenYield(garden) {
+  const { small = 0, medium = 0, large = 0, bonus = 0 } = garden ?? {};
+  const pots = small + medium + large;
+  if (!pots) return null;
+  const teas = small + 2 * medium + 3 * large + Math.min(bonus, pots);
+  return { pots, teas, perSeed: teas / pots };
+}
+
 /** Average pieces out per piece in, from the player's own log. */
 export function averageYield(entries, key) {
   let input = 0, output = 0;
@@ -131,6 +81,8 @@ export function averageYield(entries, key) {
  * Cost of one use, as { dollars, hearts, items, basis }. Order of preference:
  * the player's own number, the sheet's standard cost, the player's Penguin
  * Store average, then seed price / harvest and raw cost / drying yield.
+ * Drying and roasting never lose leaves, so without a log the raw cost is the
+ * most a leaf can cost, and `most` is set.
  */
 export function unitCost(id, ix, saved = {}, depth = 0) {
   const { costs = {}, deals = [], yields = [] } = saved;
@@ -142,18 +94,18 @@ export function unitCost(id, ix, saved = {}, depth = 0) {
   if (deal != null) return { dollars: deal, hearts: 0, items: 0, basis: 'penguin' };
   if (depth < 6) {
     const seed = ix.grownFrom.get(id);
-    const harvest = seed && averageYield(yields, `seed:${seed.id}`);
+    const harvest = seed && gardenYield(saved.garden);
     if (harvest && seed.cost != null) {
-      const each = seed.cost / harvest;
+      const each = seed.cost / harvest.perSeed;
       return seed.currency === 'heart'
         ? { dollars: 0, hearts: each, items: 0, basis: 'garden' }
         : { dollars: each, hearts: 0, items: 0, basis: 'garden' };
     }
     const step = ix.madeBy.get(id);
-    const factor = step && averageYield(yields, step.id);
-    if (factor) {
+    if (step) {
+      const factor = averageYield(yields, step.id);
       const raw = unitCost(step.input, ix, saved, depth + 1);
-      if (!raw.items) return { dollars: raw.dollars / factor, hearts: raw.hearts / factor, items: 0, basis: 'garden' };
+      if (!raw.items) return { dollars: raw.dollars / (factor ?? 1), hearts: raw.hearts / (factor ?? 1), items: 0, basis: 'garden', most: Boolean(raw.most) || !factor };
     }
   }
   return { dollars: 0, hearts: 0, items: 1, basis: 'item' };
@@ -167,12 +119,13 @@ export function dealAverage(deals, id) {
 }
 
 export function recipeCost(uses, ix, saved) {
-  const total = { dollars: 0, hearts: 0, items: [] };
+  const total = { dollars: 0, hearts: 0, items: [], most: false };
   for (const id of uses) {
     const c = unitCost(id, ix, saved);
     total.dollars += c.dollars;
     total.hearts += c.hearts;
     if (c.items) total.items.push(id);
+    if (c.most) total.most = true;
   }
   total.dollars = round2(total.dollars);
   total.hearts = round2(total.hearts);
@@ -197,11 +150,12 @@ const costRank = (ix, saved) => (id) => {
   return c.dollars + c.hearts * 10 + c.items * 5;
 };
 
-function priced(drink, uses, ix, saved, mood) {
+/** Cost, selling price and profit of one drink made from `uses`. */
+export function priced(drink, uses, ix, saved, mood) {
   const cost = recipeCost(uses, ix, saved);
   const price = sellPrice(drink, mood, saved.prices);
   const profit = price ? round2(price.value - cost.dollars) : null;
-  return { drink, uses, cost, price, profit, partial: cost.items.length > 0 || cost.hearts > 0 };
+  return { drink, uses, cost, price, profit, before: cost.items.length ? 'items' : cost.hearts ? 'hearts' : null };
 }
 
 /** Every drink customers can order with these shelves. */
@@ -213,7 +167,7 @@ export function makeableDrinks(ix, shelves, saved = {}, mood = 'heart') {
     if (drink.removed) continue;
     const r = resolveRecipe(drink, ix, has, rank);
     if (!r) continue;
-    // Customers may ask for Water even with no teapot on the shelves.
+    // Customers may ask for Water even with no kettle on the shelves.
     const orderOnly = drink.id === 'water' && r.missing.length > 0;
     if (r.missing.length && !orderOnly) continue;
     if (r.any && shelves.placed.length < r.any) continue;
@@ -314,6 +268,19 @@ export function productionChain(id, ix) {
   return { raw: at, seed: ix.grownFrom.get(at) ?? null, steps };
 }
 
+/** Seeds to plant for `qty` pieces, or null if it is not grown. `most` as in unitCost. */
+export function seedsNeeded(id, qty, ix, saved = {}) {
+  const { seed, steps } = productionChain(id, ix);
+  const harvest = gardenYield(saved.garden);
+  if (!seed || !harvest) return null;
+  let need = qty, most = false;
+  for (const step of [...steps].reverse()) {
+    const factor = averageYield(saved.yields ?? [], step.id);
+    if (factor) need = Math.ceil(need / factor); else most = true;
+  }
+  return { seeds: Math.ceil(need / harvest.perSeed), most };
+}
+
 // ------------------------------------------------------------- Penguin Store
 
 const HOUR = 3600e3;
@@ -396,7 +363,6 @@ const plain = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 /** Reads pasted rows such as "Oolong Tea Leaf, 9, 13" into yield entries. */
 export function parseYieldPaste(text, ix, at = Date.now()) {
   const byOutput = new Map(ix.processing.map((p) => [plain(ix.ing.get(p.output).name), p.id]));
-  for (const s of ix.seeds) byOutput.set(plain(s.name), `seed:${s.id}`);
   const entries = [], errors = [];
   text.split(/\r?\n/).forEach((line, i) => {
     if (!line.trim()) return;
@@ -405,7 +371,7 @@ export function parseYieldPaste(text, ix, at = Date.now()) {
     const key = byOutput.get(plain(cells.slice(0, -2).join(' ')));
     if (cells.length >= 3 && !Number.isFinite(input) && !Number.isFinite(output) && i === 0) return; // header row
     if (cells.length < 3 || !(input > 0) || !(output >= 0)) errors.push(`Line ${i + 1}: needs a name and two numbers.`);
-    else if (!key) errors.push(`Line ${i + 1}: "${cells.slice(0, -2).join(' ')}" is not a dried or roasted ingredient, or a seed.`);
+    else if (!key) errors.push(`Line ${i + 1}: "${cells.slice(0, -2).join(' ')}" is not a dried or roasted ingredient.`);
     else entries.push({ key, input, output, at });
   });
   return { entries, errors };

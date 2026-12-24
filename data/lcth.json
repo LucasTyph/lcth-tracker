@@ -398,7 +398,7 @@
    "unit": "dollar",
    "shopPrice": null,
    "shopCurrency": "dollar",
-   "source": "Teapot",
+   "source": "Kettle",
    "store": true,
    "penguin": false,
    "cupboard": true,
@@ -2279,7 +2279,8 @@
    "price": {
     "wrong": 1.32
    },
-   "desc": "Tea that provides everyone 100% satisfaction!"
+   "desc": "Tea that provides everyone 100% satisfaction!",
+   "type": "basic"
   },
   {
    "id": "bravery-tea",
@@ -2289,7 +2290,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Gives you a hand when you want to be courageous."
+   "desc": "Gives you a hand when you want to be courageous.",
+   "type": "basic"
   },
   {
    "id": "iced-bravery-tea",
@@ -2300,7 +2302,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Gives you a hand when you want to be courageous."
+   "desc": "Gives you a hand when you want to be courageous.",
+   "type": "cold"
   },
   {
    "id": "daily-dream-tea",
@@ -2318,7 +2321,8 @@
     "broken": 5.64,
     "wrong": 5.17
    },
-   "desc": "Brave Tea blended for sweet dreams, infused with lavender and vanilla"
+   "desc": "Brave Tea blended for sweet dreams, infused with lavender and vanilla",
+   "type": "basic"
   },
   {
    "id": "daily-vitamin-soda",
@@ -2330,7 +2334,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Iced Brave Tea with refreshing citrus to lift the mood"
+   "desc": "Iced Brave Tea with refreshing citrus to lift the mood",
+   "type": "cold"
   },
   {
    "id": "daily-health-soda",
@@ -2342,7 +2347,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Sparkling Elderberry Courage Soda"
+   "desc": "Sparkling Elderberry Courage Soda",
+   "type": "cold"
   },
   {
    "id": "helpflower-tea",
@@ -2352,7 +2358,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "A mysterious flower tea that grows well near warm hearts."
+   "desc": "A mysterious flower tea that grows well near warm hearts.",
+   "type": "basic"
   },
   {
    "id": "iced-helpflower-tea",
@@ -2363,7 +2370,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "A mysterious flower tea that grows well near warm hearts."
+   "desc": "A mysterious flower tea that grows well near warm hearts.",
+   "type": "cold"
   },
   {
    "id": "sun-like-mango-smoothie",
@@ -2374,7 +2382,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "A refreshing yet inexplicably warming mango smoothie"
+   "desc": "A refreshing yet inexplicably warming mango smoothie",
+   "type": "cold"
   },
   {
    "id": "sun-like-vanilla-berry-tea",
@@ -2386,7 +2395,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "A heartwarming herbal tea with a subtle strawberry and vanilla aroma"
+   "desc": "A heartwarming herbal tea with a subtle strawberry and vanilla aroma",
+   "type": "basic"
   },
   {
    "id": "sun-like-sweet-and-sour-tea",
@@ -2398,7 +2408,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Warm and palatable, this floral tea with honey and hibiscus helps to lift your spirits"
+   "desc": "Warm and palatable, this floral tea with honey and hibiscus helps to lift your spirits",
+   "type": "basic"
   },
   {
    "id": "sinceri-tea",
@@ -2408,7 +2419,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Use this tea to express your true feelings for someone."
+   "desc": "Use this tea to express your true feelings for someone.",
+   "type": "basic"
   },
   {
    "id": "iced-sinceritea",
@@ -2419,7 +2431,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Use this tea to express your true feelings for someone."
+   "desc": "Use this tea to express your true feelings for someone.",
+   "type": "cold"
   },
   {
    "id": "sincerity-peach-soda",
@@ -2431,7 +2444,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Refresh your mood with a chilled Sincerity Peach Soda"
+   "desc": "Refresh your mood with a chilled Sincerity Peach Soda",
+   "type": "cold"
   },
   {
    "id": "sincerity-cocoa-milk-tea",
@@ -2443,7 +2457,8 @@
     "milk"
    ],
    "price": {},
-   "desc": "A warm, soothing blend Sincerity Cocoal Milk Tea"
+   "desc": "A warm, soothing blend Sincerity Cocoal Milk Tea",
+   "type": "basic"
   },
   {
    "id": "sincerity-white-rose-herbal-tea",
@@ -2455,7 +2470,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "A moment just for me, White Rose Tea"
+   "desc": "A moment just for me, White Rose Tea",
+   "type": "basic"
   },
   {
    "id": "puppy-milk",
@@ -2467,7 +2483,8 @@
     "heart": 0.22,
     "wrong": 0.11
    },
-   "desc": "Milk specifically for dogs. Contains small, crunchy bone cookies."
+   "desc": "Milk specifically for dogs. Contains small, crunchy bone cookies.",
+   "type": "basic"
   },
   {
    "id": "meow-water",
@@ -2479,7 +2496,8 @@
     "heart": 0.22,
     "wrong": 0.11
    },
-   "desc": "A nutritious snack for cats designed to encourage them to drink more water."
+   "desc": "A nutritious snack for cats designed to encourage them to drink more water.",
+   "type": "basic"
   },
   {
    "id": "mixed-grains",
@@ -2491,7 +2509,8 @@
     "heart": 0.22,
     "wrong": 0.11
    },
-   "desc": "A special blend of grains prepared for an elegant meal."
+   "desc": "A special blend of grains prepared for an elegant meal.",
+   "type": "basic"
   },
   {
    "id": "strong-cotton",
@@ -2503,7 +2522,8 @@
     "heart": 0.22,
     "wrong": 0.11
    },
-   "desc": "Strong and good, cotton with special strength."
+   "desc": "Strong and good, cotton with special strength.",
+   "type": "basic"
   },
   {
    "id": "water",
@@ -2516,7 +2536,8 @@
     "rain": 1.08,
     "wrong": 0.66
    },
-   "desc": "Purified drinking water."
+   "desc": "Purified drinking water.",
+   "type": "basic"
   },
   {
    "id": "iced-water",
@@ -2528,7 +2549,8 @@
    "price": {
     "heart": 2.42
    },
-   "desc": "Purified drinking water."
+   "desc": "Purified drinking water.",
+   "type": "cold"
   },
   {
    "id": "ice",
@@ -2539,7 +2561,8 @@
    "price": {
     "heart": 2.2
    },
-   "desc": "A cup of refreshing, munchable ice."
+   "desc": "A cup of refreshing, munchable ice.",
+   "type": "cold"
   },
   {
    "id": "fresh-leaf-tea",
@@ -2551,7 +2574,8 @@
    "price": {
     "heart": 5.5
    },
-   "desc": "This unprocessed tea gives off the scent of fresh grass."
+   "desc": "This unprocessed tea gives off the scent of fresh grass.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-leaf-tea",
@@ -2567,7 +2591,8 @@
     "rain": 4.95,
     "broken": 3.3
    },
-   "desc": "This unprocessed tea gives off the scent of fresh grass."
+   "desc": "This unprocessed tea gives off the scent of fresh grass.",
+   "type": "cold"
   },
   {
    "id": "green-tea",
@@ -2580,7 +2605,8 @@
     "heart": 8.25,
     "rain": 6.57
    },
-   "desc": "This roasted tea has the soft scent of orchid with a clean, savory taste."
+   "desc": "This roasted tea has the soft scent of orchid with a clean, savory taste.",
+   "type": "basic"
   },
   {
    "id": "iced-green-tea",
@@ -2593,7 +2619,8 @@
    "price": {
     "heart": 9.02
    },
-   "desc": "This roasted tea has the soft scent of orchid with a clean, savory taste."
+   "desc": "This roasted tea has the soft scent of orchid with a clean, savory taste.",
+   "type": "cold"
   },
   {
    "id": "black-tea",
@@ -2605,7 +2632,8 @@
    "price": {
     "heart": 9.9
    },
-   "desc": "This fermented tea has a malt aroma with a gently bitter, astringent taste."
+   "desc": "This fermented tea has a malt aroma with a gently bitter, astringent taste.",
+   "type": "basic"
   },
   {
    "id": "iced-black-tea",
@@ -2619,6 +2647,7 @@
     "heart": 10.67
    },
    "desc": "This fermented tea has a malt aroma with a gently bitter, astringent taste.",
+   "type": "cold",
    "corrected": true
   },
   {
@@ -2631,7 +2660,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "This semi-fermented tea has a golden hue and gives off a rich, flowery scent."
+   "desc": "This semi-fermented tea has a golden hue and gives off a rich, flowery scent.",
+   "type": "basic"
   },
   {
    "id": "iced-oolong-tea",
@@ -2644,7 +2674,8 @@
    "price": {
     "heart": 8.47
    },
-   "desc": "This semi-fermented tea has a golden hue and gives off a rich, flowery scent."
+   "desc": "This semi-fermented tea has a golden hue and gives off a rich, flowery scent.",
+   "type": "cold"
   },
   {
    "id": "pu-er-tea",
@@ -2657,7 +2688,8 @@
     "heart": 11.55,
     "happy": 10.2
    },
-   "desc": "Double fermented tea from Southern China, counteracts weight gain and aging."
+   "desc": "Double fermented tea from Southern China, counteracts weight gain and aging.",
+   "type": "basic"
   },
   {
    "id": "iced-pu-er-tea",
@@ -2670,7 +2702,8 @@
    "price": {
     "heart": 12.65
    },
-   "desc": "Double fermented tea from Southern China, counteracts weight gain and aging."
+   "desc": "Double fermented tea from Southern China, counteracts weight gain and aging.",
+   "type": "cold"
   },
   {
    "id": "fresh-peppermint-tea",
@@ -2682,7 +2715,8 @@
    "price": {
     "heart": 6.05
    },
-   "desc": "The scent of fresh peppermint is subdued but gives off a unique fresh, aroma."
+   "desc": "The scent of fresh peppermint is subdued but gives off a unique fresh, aroma.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-peppermint-tea",
@@ -2695,7 +2729,8 @@
    "price": {
     "heart": 6.82
    },
-   "desc": "The scent of fresh peppermint is subdued but gives off a unique fresh, aroma."
+   "desc": "The scent of fresh peppermint is subdued but gives off a unique fresh, aroma.",
+   "type": "cold"
   },
   {
    "id": "dried-peppermint-tea",
@@ -2707,7 +2742,8 @@
    "price": {
     "heart": 8.8
    },
-   "desc": "This tea provides a unique sensation with its warm, refreshing taste."
+   "desc": "This tea provides a unique sensation with its warm, refreshing taste.",
+   "type": "basic"
   },
   {
    "id": "iced-dried-peppermint-tea",
@@ -2720,7 +2756,8 @@
    "price": {
     "heart": 9.57
    },
-   "desc": "This tea provides a unique sensation with its warm, refreshing taste."
+   "desc": "This tea provides a unique sensation with its warm, refreshing taste.",
+   "type": "cold"
   },
   {
    "id": "roasted-peppermint-tea",
@@ -2732,7 +2769,8 @@
    "price": {
     "heart": 8.47
    },
-   "desc": "Roasted peppermint tea with gentle fragrance."
+   "desc": "Roasted peppermint tea with gentle fragrance.",
+   "type": "basic"
   },
   {
    "id": "iced-roasted-peppermint-tea",
@@ -2745,7 +2783,8 @@
    "price": {
     "heart": 9.24
    },
-   "desc": "Roasted peppermint tea with gentle fragrance."
+   "desc": "Roasted peppermint tea with gentle fragrance.",
+   "type": "cold"
   },
   {
    "id": "mint-mint-tea",
@@ -2758,7 +2797,8 @@
    "price": {
     "heart": 12.1
    },
-   "desc": "Perfect for after meals! The double peppermint helps you stay awake."
+   "desc": "Perfect for after meals! The double peppermint helps you stay awake.",
+   "type": "basic"
   },
   {
    "id": "iced-mint-mint-tea",
@@ -2772,7 +2812,8 @@
    "price": {
     "heart": 12.87
    },
-   "desc": "Perfect for after meals! The double peppermint helps you stay awake."
+   "desc": "Perfect for after meals! The double peppermint helps you stay awake.",
+   "type": "cold"
   },
   {
    "id": "fresh-rosemary-tea",
@@ -2784,7 +2825,8 @@
    "price": {
     "heart": 6.6
    },
-   "desc": "Refreshing tea well-known for its antibacterial effects."
+   "desc": "Refreshing tea well-known for its antibacterial effects.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-rosemary-tea",
@@ -2797,7 +2839,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "Refreshing tea well-known for its antibacterial effects."
+   "desc": "Refreshing tea well-known for its antibacterial effects.",
+   "type": "cold"
   },
   {
    "id": "dried-rosemary-tea",
@@ -2809,7 +2852,8 @@
    "price": {
     "heart": 8.8
    },
-   "desc": "Herbal tea with a clean taste, often used for cooking as well."
+   "desc": "Herbal tea with a clean taste, often used for cooking as well.",
+   "type": "basic"
   },
   {
    "id": "iced-dried-rosemary-tea",
@@ -2822,7 +2866,8 @@
    "price": {
     "heart": 9.57
    },
-   "desc": "Herbal tea with a clean taste, often used for cooking as well."
+   "desc": "Herbal tea with a clean taste, often used for cooking as well.",
+   "type": "cold"
   },
   {
    "id": "fresh-lemongrass-tea",
@@ -2834,7 +2879,8 @@
    "price": {
     "heart": 6.6
    },
-   "desc": "This herbal tea looks more like green onions than grass."
+   "desc": "This herbal tea looks more like green onions than grass.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-lemongrass-tea",
@@ -2847,7 +2893,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "This herbal tea looks more like green onions than grass."
+   "desc": "This herbal tea looks more like green onions than grass.",
+   "type": "cold"
   },
   {
    "id": "dried-lemongrass-tea",
@@ -2859,7 +2906,8 @@
    "price": {
     "heart": 8.8
    },
-   "desc": "This herbal tea with a fresh lemon flavor can also be used as spice."
+   "desc": "This herbal tea with a fresh lemon flavor can also be used as spice.",
+   "type": "basic"
   },
   {
    "id": "iced-dried-lemongrass-tea",
@@ -2872,7 +2920,8 @@
    "price": {
     "heart": 9.57
    },
-   "desc": "This herbal tea with a fresh lemon flavor can also be used as spice."
+   "desc": "This herbal tea with a fresh lemon flavor can also be used as spice.",
+   "type": "cold"
   },
   {
    "id": "fresh-eucalyptus-tea",
@@ -2882,7 +2931,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Fresh eucalyptus tea with a cool scent."
+   "desc": "Fresh eucalyptus tea with a cool scent.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-eucalyptus-tea",
@@ -2893,7 +2943,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Fresh eucalyptus tea with a cool scent."
+   "desc": "Fresh eucalyptus tea with a cool scent.",
+   "type": "cold"
   },
   {
    "id": "dried-eucalyptus-tea",
@@ -2903,7 +2954,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Dried eucalyptus tea for respiratory inflammation."
+   "desc": "Dried eucalyptus tea for respiratory inflammation.",
+   "type": "basic"
   },
   {
    "id": "iced-dried-eucalyptus-tea",
@@ -2914,7 +2966,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Dried eucalyptus tea for respiratory inflammation."
+   "desc": "Dried eucalyptus tea for respiratory inflammation.",
+   "type": "cold"
   },
   {
    "id": "angelica-tea",
@@ -2926,7 +2979,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Heavenly snowflake-shaped herbal tea. Stimulates digestion."
+   "desc": "Heavenly snowflake-shaped herbal tea. Stimulates digestion.",
+   "type": "basic"
   },
   {
    "id": "iced-angelica-tea",
@@ -2939,7 +2993,8 @@
    "price": {
     "heart": 8.47
    },
-   "desc": "Heavenly snowflake-shaped herbal tea. Stimulates digestion."
+   "desc": "Heavenly snowflake-shaped herbal tea. Stimulates digestion.",
+   "type": "cold"
   },
   {
    "id": "lavender-tea",
@@ -2951,7 +3006,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Helps with insomnia. Flower tea with a familiar scent."
+   "desc": "Helps with insomnia. Flower tea with a familiar scent.",
+   "type": "basic"
   },
   {
    "id": "iced-lavender-tea",
@@ -2966,7 +3022,8 @@
     "happy": 7.5,
     "rain": 6.75
    },
-   "desc": "Helps with insomnia. Flower tea with a familiar scent."
+   "desc": "Helps with insomnia. Flower tea with a familiar scent.",
+   "type": "cold"
   },
   {
    "id": "chamomile-tea",
@@ -2978,7 +3035,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Eases your body and soul with its soft floral aroma."
+   "desc": "Eases your body and soul with its soft floral aroma.",
+   "type": "basic"
   },
   {
    "id": "iced-chamomile-tea",
@@ -2991,7 +3049,8 @@
    "price": {
     "heart": 8.47
    },
-   "desc": "Eases your body and soul with its soft floral aroma."
+   "desc": "Eases your body and soul with its soft floral aroma.",
+   "type": "cold"
   },
   {
    "id": "fresh-pansy-tea",
@@ -3001,7 +3060,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Warm fresh pansy tea is good for muscle pain and arthritis."
+   "desc": "Warm fresh pansy tea is good for muscle pain and arthritis.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-pansy-tea",
@@ -3012,7 +3072,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Iced pansy tea."
+   "desc": "Iced pansy tea.",
+   "type": "cold"
   },
   {
    "id": "roasted-pansy-tea",
@@ -3022,7 +3083,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "pansy tea that is carefully picked and processed, with a richer taste and aroma."
+   "desc": "pansy tea that is carefully picked and processed, with a richer taste and aroma.",
+   "type": "basic"
   },
   {
    "id": "iced-roasted-pansy-tea",
@@ -3033,7 +3095,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Ice cubes floating on the top Colorful pansy tea."
+   "desc": "Ice cubes floating on the top Colorful pansy tea.",
+   "type": "cold"
   },
   {
    "id": "fresh-marigold-tea",
@@ -3043,7 +3106,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Happiness with hope, warm fresh marigold tea."
+   "desc": "Happiness with hope, warm fresh marigold tea.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-marigold-tea",
@@ -3054,7 +3118,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Light amber scent, cool yellow marigold tea."
+   "desc": "Light amber scent, cool yellow marigold tea.",
+   "type": "cold"
   },
   {
    "id": "camellia-tea",
@@ -3064,7 +3129,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Soft and powdery sweet camellia tea."
+   "desc": "Soft and powdery sweet camellia tea.",
+   "type": "basic"
   },
   {
    "id": "iced-camellia-tea",
@@ -3075,7 +3141,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Added ice cubes. Soft and powdery sweet camellia tea."
+   "desc": "Added ice cubes. Soft and powdery sweet camellia tea.",
+   "type": "cold"
   },
   {
    "id": "magnolia-tea",
@@ -3085,7 +3152,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "It has a strong aroma and spicy flavor. Warm magnolia tea."
+   "desc": "It has a strong aroma and spicy flavor. Warm magnolia tea.",
+   "type": "basic"
   },
   {
    "id": "iced-magnolia-tea",
@@ -3096,7 +3164,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "It has a strong aroma and spicy flavor. Iced magnolia tea."
+   "desc": "It has a strong aroma and spicy flavor. Iced magnolia tea.",
+   "type": "cold"
   },
   {
    "id": "lemon-balm-tea",
@@ -3108,7 +3177,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "This herbal tea is well-known for its weight-loss effects, but is also great for relieving stress."
+   "desc": "This herbal tea is well-known for its weight-loss effects, but is also great for relieving stress.",
+   "type": "basic"
   },
   {
    "id": "iced-lemon-balm-tea",
@@ -3121,7 +3191,8 @@
    "price": {
     "heart": 5.17
    },
-   "desc": "This herbal tea is well-known for its weight-loss effects, but is also great for relieving stress."
+   "desc": "This herbal tea is well-known for its weight-loss effects, but is also great for relieving stress.",
+   "type": "cold"
   },
   {
    "id": "rosehip-tea",
@@ -3133,7 +3204,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "Refreshing fruit tea with lots of vitamins. Made from wild roses."
+   "desc": "Refreshing fruit tea with lots of vitamins. Made from wild roses.",
+   "type": "basic"
   },
   {
    "id": "iced-rosehip-tea",
@@ -3146,7 +3218,8 @@
    "price": {
     "heart": 5.17
    },
-   "desc": "Refreshing fruit tea with lots of vitamins. Made from wild roses."
+   "desc": "Refreshing fruit tea with lots of vitamins. Made from wild roses.",
+   "type": "cold"
   },
   {
    "id": "bergamot-flower-tea",
@@ -3158,7 +3231,8 @@
    "price": {
     "heart": 4.95
    },
-   "desc": "This purplish flower tea gives off a deep fragrance."
+   "desc": "This purplish flower tea gives off a deep fragrance.",
+   "type": "basic"
   },
   {
    "id": "iced-bergamot-flower-tea",
@@ -3171,7 +3245,8 @@
    "price": {
     "heart": 5.72
    },
-   "desc": "This purplish flower tea gives off a deep fragrance."
+   "desc": "This purplish flower tea gives off a deep fragrance.",
+   "type": "cold"
   },
   {
    "id": "rooibos-tea",
@@ -3183,7 +3258,8 @@
    "price": {
     "heart": 6.05
    },
-   "desc": "Bush leaf tea which grows in the Cederberg Mountains in northern South Africa."
+   "desc": "Bush leaf tea which grows in the Cederberg Mountains in northern South Africa.",
+   "type": "basic"
   },
   {
    "id": "iced-rooibos-tea",
@@ -3196,7 +3272,8 @@
    "price": {
     "heart": 6.82
    },
-   "desc": "Bush leaf tea which grows in the Cederberg Mountains in northern South Africa."
+   "desc": "Bush leaf tea which grows in the Cederberg Mountains in northern South Africa.",
+   "type": "cold"
   },
   {
    "id": "honeybush-tea",
@@ -3208,7 +3285,8 @@
    "price": {
     "heart": 5.83
    },
-   "desc": "Flower ea in the prunella family with a sweet honey scent, grown in South Africa."
+   "desc": "Flower ea in the prunella family with a sweet honey scent, grown in South Africa.",
+   "type": "basic"
   },
   {
    "id": "iced-honeybush-tea",
@@ -3221,7 +3299,8 @@
    "price": {
     "heart": 6.6
    },
-   "desc": "Flower ea in the prunella family with a sweet honey scent, grown in South Africa."
+   "desc": "Flower ea in the prunella family with a sweet honey scent, grown in South Africa.",
+   "type": "cold"
   },
   {
    "id": "apple-mint-tea",
@@ -3233,7 +3312,8 @@
    "price": {
     "heart": 5.5
    },
-   "desc": "Herbal tea with a mild fragrance. Does not actually contain apple."
+   "desc": "Herbal tea with a mild fragrance. Does not actually contain apple.",
+   "type": "basic"
   },
   {
    "id": "iced-apple-mint-tea",
@@ -3246,7 +3326,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "Herbal tea with a mild fragrance. Does not actually contain apple."
+   "desc": "Herbal tea with a mild fragrance. Does not actually contain apple.",
+   "type": "cold"
   },
   {
    "id": "blue-mallow-tea",
@@ -3258,7 +3339,8 @@
    "price": {
     "heart": 6.93
    },
-   "desc": "Mysterious flower tea with a blue tint. Turns pink when sprinkled with lemon."
+   "desc": "Mysterious flower tea with a blue tint. Turns pink when sprinkled with lemon.",
+   "type": "basic"
   },
   {
    "id": "iced-blue-mallow-tea",
@@ -3271,7 +3353,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Mysterious flower tea with a blue tint. Turns pink when sprinkled with lemon."
+   "desc": "Mysterious flower tea with a blue tint. Turns pink when sprinkled with lemon.",
+   "type": "cold"
   },
   {
    "id": "rose-tea",
@@ -3283,7 +3366,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "Brilliant rose flower tea made by drying red roses."
+   "desc": "Brilliant rose flower tea made by drying red roses.",
+   "type": "basic"
   },
   {
    "id": "iced-rose-tea",
@@ -3296,7 +3380,8 @@
    "price": {
     "heart": 7.04
    },
-   "desc": "Brilliant rose flower tea made by drying red roses."
+   "desc": "Brilliant rose flower tea made by drying red roses.",
+   "type": "cold"
   },
   {
    "id": "jasmine-tea",
@@ -3308,7 +3393,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "Lovely white jasmine flower tea. Helps with insomnia."
+   "desc": "Lovely white jasmine flower tea. Helps with insomnia.",
+   "type": "basic"
   },
   {
    "id": "iced-jasmine-tea",
@@ -3321,7 +3407,8 @@
    "price": {
     "heart": 7.92
    },
-   "desc": "Lovely white jasmine flower tea. Helps with insomnia."
+   "desc": "Lovely white jasmine flower tea. Helps with insomnia.",
+   "type": "cold"
   },
   {
    "id": "hibiscus-tea",
@@ -3333,7 +3420,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "Fancy, refreshing hibiscus tea with an attractive red tint."
+   "desc": "Fancy, refreshing hibiscus tea with an attractive red tint.",
+   "type": "basic"
   },
   {
    "id": "iced-hibiscus-tea",
@@ -3346,7 +3434,8 @@
    "price": {
     "heart": 5.17
    },
-   "desc": "Fancy, refreshing hibiscus tea with an attractive red tint."
+   "desc": "Fancy, refreshing hibiscus tea with an attractive red tint.",
+   "type": "cold"
   },
   {
    "id": "azalea-tea",
@@ -3358,7 +3447,8 @@
    "price": {
     "heart": 6.93
    },
-   "desc": "[Don Blaine's gift] A dainty pink flower tea."
+   "desc": "[Don Blaine's gift] A dainty pink flower tea.",
+   "type": "basic"
   },
   {
    "id": "iced-azalea-tea",
@@ -3371,7 +3461,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "[Don Blaine's gift] A dainty pink flower tea."
+   "desc": "[Don Blaine's gift] A dainty pink flower tea.",
+   "type": "cold"
   },
   {
    "id": "cacao-tea",
@@ -3383,7 +3474,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "A healthy beverage with a savory and slightly bitter taste."
+   "desc": "A healthy beverage with a savory and slightly bitter taste.",
+   "type": "basic"
   },
   {
    "id": "iced-cacao-tea",
@@ -3396,7 +3488,8 @@
    "price": {
     "heart": 5.17
    },
-   "desc": "A healthy beverage with a savory and slightly bitter taste."
+   "desc": "A healthy beverage with a savory and slightly bitter taste.",
+   "type": "cold"
   },
   {
    "id": "ginger-tea",
@@ -3408,7 +3501,8 @@
    "price": {
     "heart": 4.29
    },
-   "desc": "Good for a cold. The heat of the ginger is just enought to be enjoyable."
+   "desc": "Good for a cold. The heat of the ginger is just enought to be enjoyable.",
+   "type": "basic"
   },
   {
    "id": "iced-ginger-tea",
@@ -3421,7 +3515,8 @@
    "price": {
     "heart": 5.06
    },
-   "desc": "Good for a cold. The heat of the ginger is just enought to be enjoyable."
+   "desc": "Good for a cold. The heat of the ginger is just enought to be enjoyable.",
+   "type": "cold"
   },
   {
    "id": "honey-tea",
@@ -3433,7 +3528,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "Honey tea with a delicate honey scent."
+   "desc": "Honey tea with a delicate honey scent.",
+   "type": "basic"
   },
   {
    "id": "ginger-hibiscus-tea",
@@ -3446,7 +3542,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "A powerful combination of hibiscus and ginger, which go surprisingly well together."
+   "desc": "A powerful combination of hibiscus and ginger, which go surprisingly well together.",
+   "type": "basic"
   },
   {
    "id": "iced-ginger-hibiscus-tea",
@@ -3460,7 +3557,8 @@
    "price": {
     "heart": 7.04
    },
-   "desc": "A powerful combination of hibiscus and ginger, which go surprisingly well together."
+   "desc": "A powerful combination of hibiscus and ginger, which go surprisingly well together.",
+   "type": "cold"
   },
   {
    "id": "deep-ruby",
@@ -3473,7 +3571,8 @@
    "price": {
     "heart": 9.9
    },
-   "desc": "Black tea with a soft, fruity scent and a beautiful red color."
+   "desc": "Black tea with a soft, fruity scent and a beautiful red color.",
+   "type": "basic"
   },
   {
    "id": "iced-deep-ruby",
@@ -3487,7 +3586,8 @@
    "price": {
     "heart": 10.67
    },
-   "desc": "Black tea with a soft, fruity scent and a beautiful red color."
+   "desc": "Black tea with a soft, fruity scent and a beautiful red color.",
+   "type": "cold"
   },
   {
    "id": "winter-memory",
@@ -3501,7 +3601,8 @@
    "price": {
     "heart": 12.65
    },
-   "desc": "Brings back happy winter memories. Its sweet fragrance is very attractive."
+   "desc": "Brings back happy winter memories. Its sweet fragrance is very attractive.",
+   "type": "basic"
   },
   {
    "id": "honey-ginger-tea",
@@ -3514,7 +3615,8 @@
    "price": {
     "heart": 6.05
    },
-   "desc": "Sweet ginger tea with honey. Also great for a cold."
+   "desc": "Sweet ginger tea with honey. Also great for a cold.",
+   "type": "basic"
   },
   {
    "id": "iced-honey-ginger-tea",
@@ -3528,7 +3630,8 @@
    "price": {
     "heart": 6.82
    },
-   "desc": "Sweet ginger tea with honey. Also great for a cold."
+   "desc": "Sweet ginger tea with honey. Also great for a cold.",
+   "type": "cold"
   },
   {
    "id": "lemon-ginger-tea",
@@ -3541,7 +3644,8 @@
    "price": {
     "heart": 7.59
    },
-   "desc": "Ginger tea is good for curing your cold. If you add lemon it works better!"
+   "desc": "Ginger tea is good for curing your cold. If you add lemon it works better!",
+   "type": "basic"
   },
   {
    "id": "fairy-garden",
@@ -3555,7 +3659,8 @@
    "price": {
     "heart": 17.05
    },
-   "desc": "Rooibos tea with a fancy, flowery scent."
+   "desc": "Rooibos tea with a fancy, flowery scent.",
+   "type": "basic"
   },
   {
    "id": "mint-life",
@@ -3568,7 +3673,8 @@
    "price": {
     "heart": 12.1
    },
-   "desc": "Soft and refreshing chamomile blended peppermint herbal tea."
+   "desc": "Soft and refreshing chamomile blended peppermint herbal tea.",
+   "type": "basic"
   },
   {
    "id": "iced-mint-life",
@@ -3582,7 +3688,8 @@
    "price": {
     "heart": 12.87
    },
-   "desc": "Soft and refreshing chamomile blended peppermint herbal tea."
+   "desc": "Soft and refreshing chamomile blended peppermint herbal tea.",
+   "type": "cold"
   },
   {
    "id": "oolong-summer-tea",
@@ -3595,7 +3702,8 @@
    "price": {
     "heart": 13.2
    },
-   "desc": "A special drink combining a delicate mango fragrance with a slight bitterness."
+   "desc": "A special drink combining a delicate mango fragrance with a slight bitterness.",
+   "type": "cold"
   },
   {
    "id": "rosemary-mint-tea",
@@ -3608,7 +3716,8 @@
    "price": {
     "heart": 11.55
    },
-   "desc": "Blended tea that feels cool in the throat. Can stop you from nodding off."
+   "desc": "Blended tea that feels cool in the throat. Can stop you from nodding off.",
+   "type": "basic"
   },
   {
    "id": "chamomary-tea",
@@ -3621,7 +3730,8 @@
    "price": {
     "heart": 12.1
    },
-   "desc": "Tea with a fresh scent and a mild taste. Great for relieving stress."
+   "desc": "Tea with a fresh scent and a mild taste. Great for relieving stress.",
+   "type": "basic"
   },
   {
    "id": "green-mint-tea",
@@ -3634,7 +3744,8 @@
    "price": {
     "heart": 12.65
    },
-   "desc": "If you're sick and tired, try a nice warm cup of green mint tea!"
+   "desc": "If you're sick and tired, try a nice warm cup of green mint tea!",
+   "type": "basic"
   },
   {
    "id": "lemon-green-tea",
@@ -3647,7 +3758,8 @@
    "price": {
     "heart": 11.33
    },
-   "desc": "A drink packed with antioxidants and vitamins. Often used on diets."
+   "desc": "A drink packed with antioxidants and vitamins. Often used on diets.",
+   "type": "basic"
   },
   {
    "id": "iced-lemon-green-tea",
@@ -3661,7 +3773,8 @@
    "price": {
     "heart": 12.1
    },
-   "desc": "A drink packed with antioxidants and vitamins. Often used on diets."
+   "desc": "A drink packed with antioxidants and vitamins. Often used on diets.",
+   "type": "cold"
   },
   {
    "id": "winter-blend-milk-tea",
@@ -3675,7 +3788,8 @@
    "price": {
     "heart": 12.32
    },
-   "desc": "Warm and chocolate caramel milk tea on a winter day."
+   "desc": "Warm and chocolate caramel milk tea on a winter day.",
+   "type": "basic"
   },
   {
    "id": "sweet-black-tea",
@@ -3688,7 +3802,8 @@
    "price": {
     "heart": 10.45
    },
-   "desc": "Black tea with a mild sweetnes. Add enough sugar to suit your taste."
+   "desc": "Black tea with a mild sweetnes. Add enough sugar to suit your taste.",
+   "type": "basic"
   },
   {
    "id": "chamomile-black-tea",
@@ -3701,7 +3816,8 @@
    "price": {
     "heart": 14.3
    },
-   "desc": "Soft black tea with a mild taste. A great choice if you're new to black tea."
+   "desc": "Soft black tea with a mild taste. A great choice if you're new to black tea.",
+   "type": "basic"
   },
   {
    "id": "summer-blossom-tea",
@@ -3715,7 +3831,8 @@
    "price": {
     "heart": 18.7
    },
-   "desc": "Special summer signature tea with the sweet scent of mango."
+   "desc": "Special summer signature tea with the sweet scent of mango.",
+   "type": "basic"
   },
   {
    "id": "sweet-black-hole-tea",
@@ -3729,7 +3846,8 @@
    "price": {
     "heart": 16.72
    },
-   "desc": "Good for preventing diseases. Enjoy a cup in the afternoon."
+   "desc": "Good for preventing diseases. Enjoy a cup in the afternoon.",
+   "type": "basic"
   },
   {
    "id": "chamomile-rosehip-tea",
@@ -3742,7 +3860,8 @@
    "price": {
     "heart": 10.12
    },
-   "desc": "Pleasently mild and fresh blended tea, great to start your day with."
+   "desc": "Pleasently mild and fresh blended tea, great to start your day with.",
+   "type": "basic"
   },
   {
    "id": "goldenbush-tea",
@@ -3755,7 +3874,8 @@
    "price": {
     "heart": 10.12
    },
-   "desc": "Caffeine-free tea with a mild scent of honey and lemon. Helps with insomnia."
+   "desc": "Caffeine-free tea with a mild scent of honey and lemon. Helps with insomnia.",
+   "type": "basic"
   },
   {
    "id": "double-mint-lemongrass-tea",
@@ -3769,7 +3889,8 @@
    "price": {
     "heart": 16.28
    },
-   "desc": "A refreshing blended tea with a coold, pleasant scent."
+   "desc": "A refreshing blended tea with a coold, pleasant scent.",
+   "type": "basic"
   },
   {
    "id": "lemon-rosehip-tea",
@@ -3782,7 +3903,8 @@
    "price": {
     "heart": 7.15
    },
-   "desc": "Tart blended fruit tea rich in vitamins."
+   "desc": "Tart blended fruit tea rich in vitamins.",
+   "type": "basic"
   },
   {
    "id": "cinnamon-lemon-ginger-tea",
@@ -3796,7 +3918,8 @@
    "price": {
     "heart": 6.6
    },
-   "desc": "Everything good for a cold in one cup! Hot only."
+   "desc": "Everything good for a cold in one cup! Hot only.",
+   "type": "basic"
   },
   {
    "id": "lemon-mallow-tea",
@@ -3809,7 +3932,8 @@
    "price": {
     "heart": 8.91
    },
-   "desc": "Refreshing lemon tea with a beautiful, clear pink tint."
+   "desc": "Refreshing lemon tea with a beautiful, clear pink tint.",
+   "type": "basic"
   },
   {
    "id": "berry-rooi-tea",
@@ -3822,7 +3946,8 @@
    "price": {
     "heart": 8.8
    },
-   "desc": "Caffeine-free rooibos tea with the sweet scent of strawberry."
+   "desc": "Caffeine-free rooibos tea with the sweet scent of strawberry.",
+   "type": "basic"
   },
   {
    "id": "iced-berry-rooi-tea",
@@ -3836,7 +3961,8 @@
    "price": {
     "heart": 9.57
    },
-   "desc": "Caffeine-free rooibos tea with the sweet scent of strawberry."
+   "desc": "Caffeine-free rooibos tea with the sweet scent of strawberry.",
+   "type": "cold"
   },
   {
    "id": "cacao-rooi-tea",
@@ -3849,7 +3975,8 @@
    "price": {
     "heart": 6.93
    },
-   "desc": "A fragrant blended tea perfect for afternoon tea."
+   "desc": "A fragrant blended tea perfect for afternoon tea.",
+   "type": "basic"
   },
   {
    "id": "iced-cacao-rooi-tea",
@@ -3863,7 +3990,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "A fragrant blended tea perfect for afternoon tea."
+   "desc": "A fragrant blended tea perfect for afternoon tea.",
+   "type": "cold"
   },
   {
    "id": "sweet-angel-s-blue",
@@ -3877,7 +4005,8 @@
    "price": {
     "heart": 14.52
    },
-   "desc": "Blended floral tea from heaven with a white flower in the bluish brew."
+   "desc": "Blended floral tea from heaven with a white flower in the bluish brew.",
+   "type": "basic"
   },
   {
    "id": "lemon-lavender-tea",
@@ -3891,7 +4020,8 @@
    "price": {
     "heart": 10.78
    },
-   "desc": "Sweet, refreshing lemon lavender tea. Great for easing headaches and anxiety."
+   "desc": "Sweet, refreshing lemon lavender tea. Great for easing headaches and anxiety.",
+   "type": "basic"
   },
   {
    "id": "fresh-leaf-pansy-tea",
@@ -3902,7 +4032,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Fresh tea made with fresh tea leaf and pansys."
+   "desc": "Fresh tea made with fresh tea leaf and pansys.",
+   "type": "basic"
   },
   {
    "id": "iced-fresh-leaf-pansy-tea",
@@ -3914,7 +4045,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Iced fresh tea made with fresh tea leaf and pansys."
+   "desc": "Iced fresh tea made with fresh tea leaf and pansys.",
+   "type": "cold"
   },
   {
    "id": "roasted-mint-pansy-tea",
@@ -3925,7 +4057,8 @@
     "@peppermints"
    ],
    "price": {},
-   "desc": "Fresh pansy tea blended with cool mint."
+   "desc": "Fresh pansy tea blended with cool mint.",
+   "type": "basic"
   },
   {
    "id": "iced-roasted-mint-pansy-tea",
@@ -3937,7 +4070,8 @@
     "@peppermints"
    ],
    "price": {},
-   "desc": "Cool and cold pansys and mint."
+   "desc": "Cool and cold pansys and mint.",
+   "type": "cold"
   },
   {
    "id": "lemon-marigold-tea",
@@ -3948,7 +4082,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Hot marigold tea with lemon."
+   "desc": "Hot marigold tea with lemon.",
+   "type": "basic"
   },
   {
    "id": "marigold-pansy-tea",
@@ -3959,7 +4094,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Hot tea brewed with marigold and pansy."
+   "desc": "Hot tea brewed with marigold and pansy.",
+   "type": "basic"
   },
   {
    "id": "iced-marigold-pansy-tea",
@@ -3971,7 +4107,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Iced tea brewed with marigold and pansy."
+   "desc": "Iced tea brewed with marigold and pansy.",
+   "type": "cold"
   },
   {
    "id": "marigold-oolong-tea",
@@ -3982,7 +4119,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Fragrant, Oolong tea made from roasted marigolds."
+   "desc": "Fragrant, Oolong tea made from roasted marigolds.",
+   "type": "basic"
   },
   {
    "id": "iced-marigold-oolong-tea",
@@ -3994,7 +4132,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Fragrant, cold marigold oolong tea."
+   "desc": "Fragrant, cold marigold oolong tea.",
+   "type": "cold"
   },
   {
    "id": "elderberry-marigold-tea",
@@ -4005,7 +4144,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Hot tea brewed with roasted marigolds and elderberry."
+   "desc": "Hot tea brewed with roasted marigolds and elderberry.",
+   "type": "basic"
   },
   {
    "id": "ice-elderberry-tea",
@@ -4017,7 +4157,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Roasted marigold tea with elderberry."
+   "desc": "Roasted marigold tea with elderberry.",
+   "type": "cold"
   },
   {
    "id": "green-grape-eucalyptus-tea",
@@ -4028,7 +4169,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Eucalyptus tea with green grapes, warm and sweet."
+   "desc": "Eucalyptus tea with green grapes, warm and sweet.",
+   "type": "basic"
   },
   {
    "id": "iced-green-grape-eucalyptus-tea",
@@ -4040,7 +4182,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Eucalyptus tea with green grapes, cool and sweet."
+   "desc": "Eucalyptus tea with green grapes, cool and sweet.",
+   "type": "cold"
   },
   {
    "id": "eucalyptus-rosemary-lemon-tea",
@@ -4052,7 +4195,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Warm lemon tea with fresh eucalyptus and rosemary."
+   "desc": "Warm lemon tea with fresh eucalyptus and rosemary.",
+   "type": "basic"
   },
   {
    "id": "eucalyptus-lemon-tea",
@@ -4063,7 +4207,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Lemon tea brewed with dried eucalyptus leaves, relieves respiratory inflammation."
+   "desc": "Lemon tea brewed with dried eucalyptus leaves, relieves respiratory inflammation.",
+   "type": "basic"
   },
   {
    "id": "iced-eucalyptus-lemon-tea",
@@ -4075,7 +4220,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Dried eucalyptus lemon tea with ice."
+   "desc": "Dried eucalyptus lemon tea with ice.",
+   "type": "cold"
   },
   {
    "id": "masala-indian-tea",
@@ -4087,7 +4233,8 @@
     "milk"
    ],
    "price": {},
-   "desc": "A hot Indian milk tea with ginger and cinnamon added"
+   "desc": "A hot Indian milk tea with ginger and cinnamon added",
+   "type": "basic"
   },
   {
    "id": "camellia-lemon-tea",
@@ -4098,7 +4245,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Added fresh lemon. Beautiful camellia tea."
+   "desc": "Added fresh lemon. Beautiful camellia tea.",
+   "type": "basic"
   },
   {
    "id": "iced-camellia-lemon-tea",
@@ -4110,7 +4258,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Added cool ice cubes with Beautiful Camellia Tea with Fresh Lemon."
+   "desc": "Added cool ice cubes with Beautiful Camellia Tea with Fresh Lemon.",
+   "type": "cold"
   },
   {
    "id": "camellia-latte",
@@ -4120,7 +4269,8 @@
     "milk"
    ],
    "price": {},
-   "desc": "Use with warm milk Latte made from red camellia petals."
+   "desc": "Use with warm milk Latte made from red camellia petals.",
+   "type": "basic"
   },
   {
    "id": "magnolia-chrysanthemum-tea",
@@ -4131,7 +4281,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Adding chrysanthemum makes the taste softer. Hot Magnolia Chrysanthemum Tea."
+   "desc": "Adding chrysanthemum makes the taste softer. Hot Magnolia Chrysanthemum Tea.",
+   "type": "basic"
   },
   {
    "id": "iced-magnolia-chrysanthemum-tea",
@@ -4143,7 +4294,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Adding chrysanthemum makes the taste softer. Iced Magnolia Chrysanthemum Tea."
+   "desc": "Adding chrysanthemum makes the taste softer. Iced Magnolia Chrysanthemum Tea.",
+   "type": "cold"
   },
   {
    "id": "magnolia-honey-tea",
@@ -4154,7 +4306,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Add a spoonful of honey to the warm magnolia tea. Honey magnolia tea that can cure spring colds."
+   "desc": "Add a spoonful of honey to the warm magnolia tea. Honey magnolia tea that can cure spring colds.",
+   "type": "basic"
   },
   {
    "id": "americano",
@@ -4166,7 +4319,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "Coffee is a daily necessity. This simple drink has created so many addicts."
+   "desc": "Coffee is a daily necessity. This simple drink has created so many addicts.",
+   "type": "basic"
   },
   {
    "id": "iced-americano",
@@ -4179,7 +4333,8 @@
    "price": {
     "heart": 5.17
    },
-   "desc": "Coffee is a daily necessity. This simple drink has created so many addicts."
+   "desc": "Coffee is a daily necessity. This simple drink has created so many addicts.",
+   "type": "cold"
   },
   {
    "id": "honey-americano",
@@ -4192,7 +4347,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "An Americano sweetened with honey."
+   "desc": "An Americano sweetened with honey.",
+   "type": "basic"
   },
   {
    "id": "iced-honey-americano",
@@ -4206,7 +4362,8 @@
    "price": {
     "heart": 7.04
    },
-   "desc": "An Americano sweetened with honey."
+   "desc": "An Americano sweetened with honey.",
+   "type": "cold"
   },
   {
    "id": "vanilla-americano",
@@ -4219,7 +4376,8 @@
    "price": {
     "heart": 6.6
    },
-   "desc": "An Americano serving a combination of coffee and sweet, fragrant vanilla."
+   "desc": "An Americano serving a combination of coffee and sweet, fragrant vanilla.",
+   "type": "basic"
   },
   {
    "id": "iced-vanilla-americano",
@@ -4233,7 +4391,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "An Americano serving a combination of coffee and sweet, fragrant vanilla."
+   "desc": "An Americano serving a combination of coffee and sweet, fragrant vanilla.",
+   "type": "cold"
   },
   {
    "id": "espresso",
@@ -4244,7 +4403,8 @@
    "price": {
     "heart": 3.63
    },
-   "desc": "A caffeine boost that will wake you up in no time. Great for enjoying the aroma of coffee."
+   "desc": "A caffeine boost that will wake you up in no time. Great for enjoying the aroma of coffee.",
+   "type": "basic"
   },
   {
    "id": "iced-espresso",
@@ -4256,7 +4416,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "A caffeine boost that will wake you up in no time. Great for enjoying the aroma of coffee."
+   "desc": "A caffeine boost that will wake you up in no time. Great for enjoying the aroma of coffee.",
+   "type": "cold"
   },
   {
    "id": "honey-espresso",
@@ -4268,7 +4429,8 @@
    "price": {
     "heart": 4.62
    },
-   "desc": "The pretty layers are what catches your eye."
+   "desc": "The pretty layers are what catches your eye.",
+   "type": "basic"
   },
   {
    "id": "milk-tea",
@@ -4280,7 +4442,8 @@
    "price": {
     "heart": 9.9
    },
-   "desc": "Milk tea infused with the deep fragrance of black tea."
+   "desc": "Milk tea infused with the deep fragrance of black tea.",
+   "type": "basic"
   },
   {
    "id": "iced-milk-tea",
@@ -4293,7 +4456,8 @@
    "price": {
     "heart": 10.67
    },
-   "desc": "Milk tea infused with the deep fragrance of black tea."
+   "desc": "Milk tea infused with the deep fragrance of black tea.",
+   "type": "cold"
   },
   {
    "id": "cinnamon-milk-tea",
@@ -4306,7 +4470,8 @@
    "price": {
     "heart": 9.35
    },
-   "desc": "Milk tea with the rich flavor of cinnamon added."
+   "desc": "Milk tea with the rich flavor of cinnamon added.",
+   "type": "basic"
   },
   {
    "id": "iced-cinnamon-milk-tea",
@@ -4320,7 +4485,8 @@
    "price": {
     "heart": 10.12
    },
-   "desc": "Milk tea with the rich flavor of cinnamon added."
+   "desc": "Milk tea with the rich flavor of cinnamon added.",
+   "type": "cold"
   },
   {
    "id": "einspanner",
@@ -4333,7 +4499,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "Austrian coffee with loads of whipped cream. Also known as Viennese coffee."
+   "desc": "Austrian coffee with loads of whipped cream. Also known as Viennese coffee.",
+   "type": "basic"
   },
   {
    "id": "iced-einspanner",
@@ -4347,7 +4514,8 @@
    "price": {
     "heart": 5.17
    },
-   "desc": "Austrian coffee with loads of whipped cream. Also known as Viennese coffee."
+   "desc": "Austrian coffee with loads of whipped cream. Also known as Viennese coffee.",
+   "type": "cold"
   },
   {
    "id": "kitchen-coffee",
@@ -4360,7 +4528,8 @@
    "price": {
     "heart": 5.5
    },
-   "desc": "3, 3, 3 - Coffee, sugar, cream. Just the way you make it at home."
+   "desc": "3, 3, 3 - Coffee, sugar, cream. Just the way you make it at home.",
+   "type": "basic"
   },
   {
    "id": "iced-kitchen-coffee",
@@ -4374,7 +4543,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "3, 3, 3 - Coffee, sugar, cream. Just the way you make it at home."
+   "desc": "3, 3, 3 - Coffee, sugar, cream. Just the way you make it at home.",
+   "type": "cold"
   },
   {
    "id": "cafe-mocha",
@@ -4387,7 +4557,8 @@
    "price": {
     "heart": 6.49
    },
-   "desc": "Chocolate cafe latte with a bittersweet taste."
+   "desc": "Chocolate cafe latte with a bittersweet taste.",
+   "type": "basic"
   },
   {
    "id": "iced-cafe-mocha",
@@ -4401,7 +4572,8 @@
    "price": {
     "heart": 7.26
    },
-   "desc": "Chocolate cafe latte with a bittersweet taste."
+   "desc": "Chocolate cafe latte with a bittersweet taste.",
+   "type": "cold"
   },
   {
    "id": "cafe-latte",
@@ -4413,7 +4585,8 @@
    "price": {
     "heart": 5.17
    },
-   "desc": "Mild coffee loaded with creamy milk."
+   "desc": "Mild coffee loaded with creamy milk.",
+   "type": "basic"
   },
   {
    "id": "iced-cafe-latte",
@@ -4426,7 +4599,8 @@
    "price": {
     "heart": 5.94
    },
-   "desc": "Mild coffee loaded with creamy milk."
+   "desc": "Mild coffee loaded with creamy milk.",
+   "type": "cold"
   },
   {
    "id": "cappuccino",
@@ -4439,7 +4613,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "Coffee loaded with rich mlk froth."
+   "desc": "Coffee loaded with rich mlk froth.",
+   "type": "basic"
   },
   {
    "id": "iced-cappuccino",
@@ -4453,7 +4628,8 @@
    "price": {
     "heart": 7.15
    },
-   "desc": "Coffee loaded with rich mlk froth."
+   "desc": "Coffee loaded with rich mlk froth.",
+   "type": "cold"
   },
   {
    "id": "vanilla-cafe-latte",
@@ -4466,7 +4642,8 @@
    "price": {
     "heart": 5.5
    },
-   "desc": "The sweet scent of vanilla relieves stress."
+   "desc": "The sweet scent of vanilla relieves stress.",
+   "type": "basic"
   },
   {
    "id": "iced-vanilla-cafe-latte",
@@ -4480,7 +4657,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "The sweet scent of vanilla relieves stress."
+   "desc": "The sweet scent of vanilla relieves stress.",
+   "type": "cold"
   },
   {
    "id": "green-tea-cafe-latte",
@@ -4493,7 +4671,8 @@
    "price": {
     "heart": 11.0
    },
-   "desc": "Green tea and coffee, a much better combination than you'd expect."
+   "desc": "Green tea and coffee, a much better combination than you'd expect.",
+   "type": "basic"
   },
   {
    "id": "iced-green-tea-cafe-latte",
@@ -4507,7 +4686,8 @@
    "price": {
     "heart": 11.77
    },
-   "desc": "Green tea and coffee, a much better combination than you'd expect."
+   "desc": "Green tea and coffee, a much better combination than you'd expect.",
+   "type": "cold"
   },
   {
    "id": "fantastic-essence",
@@ -4520,7 +4700,8 @@
    "price": {
     "heart": 6.93
    },
-   "desc": "Fully recharge yourself when you're feeling stressed out! Beware of a sugar high."
+   "desc": "Fully recharge yourself when you're feeling stressed out! Beware of a sugar high.",
+   "type": "basic"
   },
   {
    "id": "milk",
@@ -4531,7 +4712,8 @@
    "price": {
     "heart": 2.42
    },
-   "desc": "We'll warm up a glass fo organic milk for you."
+   "desc": "We'll warm up a glass fo organic milk for you.",
+   "type": "basic"
   },
   {
    "id": "honey-milk",
@@ -4543,7 +4725,8 @@
    "price": {
     "heart": 4.18
    },
-   "desc": "A spoonful of honey added to a glass of warm milk."
+   "desc": "A spoonful of honey added to a glass of warm milk.",
+   "type": "basic"
   },
   {
    "id": "strawberry-latte",
@@ -4556,7 +4739,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "A strawberry latte with chunks of fresh strawberry."
+   "desc": "A strawberry latte with chunks of fresh strawberry.",
+   "type": "basic"
   },
   {
    "id": "iced-strawberry-latte",
@@ -4570,7 +4754,8 @@
    "price": {
     "heart": 8.14
    },
-   "desc": "A strawberry latte with chunks of fresh strawberry."
+   "desc": "A strawberry latte with chunks of fresh strawberry.",
+   "type": "cold"
   },
   {
    "id": "green-tea-latte",
@@ -4582,7 +4767,8 @@
    "price": {
     "heart": 9.35
    },
-   "desc": "The full, bitter taste makes you feel full."
+   "desc": "The full, bitter taste makes you feel full.",
+   "type": "basic"
   },
   {
    "id": "iced-green-tea-latte",
@@ -4595,7 +4781,8 @@
    "price": {
     "heart": 10.12
    },
-   "desc": "The full, bitter taste makes you feel full."
+   "desc": "The full, bitter taste makes you feel full.",
+   "type": "cold"
   },
   {
    "id": "hot-chocolate",
@@ -4607,7 +4794,8 @@
    "price": {
     "heart": 5.5
    },
-   "desc": "Pleasantly sweet hot chocolate. The stronger, the better."
+   "desc": "Pleasantly sweet hot chocolate. The stronger, the better.",
+   "type": "basic"
   },
   {
    "id": "iced-chocolate",
@@ -4620,7 +4808,8 @@
    "price": {
     "heart": 6.27
    },
-   "desc": "Pleasantly sweet chocolate drink. The stronger, the better."
+   "desc": "Pleasantly sweet chocolate drink. The stronger, the better.",
+   "type": "cold"
   },
   {
    "id": "mint-hot-chocolate",
@@ -4633,7 +4822,8 @@
    "price": {
     "heart": 8.8
    },
-   "desc": "Some say it tastes like toothpaste, but it has a sizable fan base."
+   "desc": "Some say it tastes like toothpaste, but it has a sizable fan base.",
+   "type": "basic"
   },
   {
    "id": "iced-mint-chocolate",
@@ -4647,7 +4837,8 @@
    "price": {
     "heart": 9.57
    },
-   "desc": "Some say it tastes like toothpaste, but it has a sizable fan base."
+   "desc": "Some say it tastes like toothpaste, but it has a sizable fan base.",
+   "type": "cold"
   },
   {
    "id": "vanilla-latte",
@@ -4659,7 +4850,8 @@
    "price": {
     "heart": 4.18
    },
-   "desc": "Just heat up a little milk and add some natural vanilla."
+   "desc": "Just heat up a little milk and add some natural vanilla.",
+   "type": "basic"
   },
   {
    "id": "lavender-latte",
@@ -4672,7 +4864,8 @@
    "price": {
     "heart": 10.45
    },
-   "desc": "Have a cup before bed for a sound sleep."
+   "desc": "Have a cup before bed for a sound sleep.",
+   "type": "basic"
   },
   {
    "id": "iced-lavender-latte",
@@ -4686,7 +4879,8 @@
    "price": {
     "heart": 11.22
    },
-   "desc": "Have a cup before bed for a sound sleep."
+   "desc": "Have a cup before bed for a sound sleep.",
+   "type": "cold"
   },
   {
    "id": "ginger-latte",
@@ -4698,7 +4892,8 @@
    "price": {
     "heart": 9.02
    },
-   "desc": "A soft ginger tewa utilizing the great combination of milk and ginger."
+   "desc": "A soft ginger tewa utilizing the great combination of milk and ginger.",
+   "type": "basic"
   },
   {
    "id": "iced-ginger-latte",
@@ -4711,7 +4906,8 @@
    "price": {
     "heart": 9.79
    },
-   "desc": "A soft ginger tewa utilizing the great combination of milk and ginger."
+   "desc": "A soft ginger tewa utilizing the great combination of milk and ginger.",
+   "type": "cold"
   },
   {
    "id": "lemon-tea",
@@ -4724,7 +4920,8 @@
    "price": {
     "heart": 5.83
    },
-   "desc": "Get your vitamin C fix with sweet and sour lemon!"
+   "desc": "Get your vitamin C fix with sweet and sour lemon!",
+   "type": "basic"
   },
   {
    "id": "mango-juice",
@@ -4736,7 +4933,8 @@
    "price": {
     "heart": 8.8
    },
-   "desc": "We only put real mangos in the blender! Sweet mango juice."
+   "desc": "We only put real mangos in the blender! Sweet mango juice.",
+   "type": "basic"
   },
   {
    "id": "mango-smoothie",
@@ -4749,7 +4947,8 @@
    "price": {
     "heart": 9.9
    },
-   "desc": "A well-made mango smoothie with a generous amount of fresh mango."
+   "desc": "A well-made mango smoothie with a generous amount of fresh mango.",
+   "type": "cold"
   },
   {
    "id": "strawberry-juice",
@@ -4761,7 +4960,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "We only put real strawberries in the blender! Sweet strawberry juice."
+   "desc": "We only put real strawberries in the blender! Sweet strawberry juice.",
+   "type": "basic"
   },
   {
    "id": "strawberry-smoothie",
@@ -4774,7 +4974,8 @@
    "price": {
     "heart": 8.25
    },
-   "desc": "A sweet homemade strawberry smoothie with ice and strawberries."
+   "desc": "A sweet homemade strawberry smoothie with ice and strawberries.",
+   "type": "cold"
   },
   {
    "id": "banana-milk",
@@ -4785,7 +4986,8 @@
     "sugar"
    ],
    "price": {},
-   "desc": "Sweet banana milk"
+   "desc": "Sweet banana milk",
+   "type": "basic"
   },
   {
    "id": "strawberry-banana-juice",
@@ -4796,7 +4998,8 @@
     "@sweeteners"
    ],
    "price": {},
-   "desc": "Strawberry banana juice is loved by everyone."
+   "desc": "Strawberry banana juice is loved by everyone.",
+   "type": "basic"
   },
   {
    "id": "blueberry-banana-juice",
@@ -4807,7 +5010,8 @@
     "@sweeteners"
    ],
    "price": {},
-   "desc": "Blueberry is is good for the eyes and real banana"
+   "desc": "Blueberry is is good for the eyes and real banana",
+   "type": "basic"
   },
   {
    "id": "real-banana-juice",
@@ -4818,7 +5022,8 @@
     "@sweeteners"
    ],
    "price": {},
-   "desc": "Real banana juice with dried banana."
+   "desc": "Real banana juice with dried banana.",
+   "type": "basic"
   },
   {
    "id": "banana-smoothie",
@@ -4830,7 +5035,8 @@
     "@sweeteners"
    ],
    "price": {},
-   "desc": "Soft and sticky banana smoothie"
+   "desc": "Soft and sticky banana smoothie",
+   "type": "cold"
   },
   {
    "id": "chocolate-banana-smoothie",
@@ -4842,7 +5048,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Cool ice cubes chocolate banana smoothie."
+   "desc": "Cool ice cubes chocolate banana smoothie.",
+   "type": "cold"
   },
   {
    "id": "elderberry-tea",
@@ -4852,7 +5059,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Miracle fruit, hot fruit tea brewed with elderberry."
+   "desc": "Miracle fruit, hot fruit tea brewed with elderberry.",
+   "type": "basic"
   },
   {
    "id": "iced-elderberry-tea",
@@ -4863,7 +5071,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Cool miracle fruit tea."
+   "desc": "Cool miracle fruit tea.",
+   "type": "cold"
   },
   {
    "id": "elderberry-blue-apple-mint-tea",
@@ -4875,7 +5084,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "After soaking two berries togther, add apple mint tea."
+   "desc": "After soaking two berries togther, add apple mint tea.",
+   "type": "basic"
   },
   {
    "id": "elderberry-hibiscus-rosehip",
@@ -4887,7 +5097,8 @@
     "hot-water"
    ],
    "price": {},
-   "desc": "Hibiscus and roses, mixed tea with elderberry."
+   "desc": "Hibiscus and roses, mixed tea with elderberry.",
+   "type": "basic"
   },
   {
    "id": "mango-sherbet",
@@ -4901,7 +5112,8 @@
    "price": {
     "heart": 11.22
    },
-   "desc": "Sweet sherbet made with fresh mangoes."
+   "desc": "Sweet sherbet made with fresh mangoes.",
+   "type": "cold"
   },
   {
    "id": "lemon-sherbet",
@@ -4915,7 +5127,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "Nothing beats refreshing lemon shervet after a meal."
+   "desc": "Nothing beats refreshing lemon shervet after a meal.",
+   "type": "cold"
   },
   {
    "id": "strawberry-sherbet",
@@ -4929,7 +5142,8 @@
    "price": {
     "heart": 9.57
    },
-   "desc": "Tastes like a fresh strawberry late, frozen and shaved. Sometimes basic is best."
+   "desc": "Tastes like a fresh strawberry late, frozen and shaved. Sometimes basic is best.",
+   "type": "cold"
   },
   {
    "id": "elderberry-sherbet",
@@ -4941,7 +5155,8 @@
     "sugar"
    ],
    "price": {},
-   "desc": "Use elderberry ice cubes to make delicious ice sherbet."
+   "desc": "Use elderberry ice cubes to make delicious ice sherbet.",
+   "type": "cold"
   },
   {
    "id": "strawberry-green-tea-smoothie",
@@ -4955,7 +5170,8 @@
    "price": {
     "heart": 13.53
    },
-   "desc": "Strawberry Green Tea Smoothie"
+   "desc": "Strawberry Green Tea Smoothie",
+   "type": "cold"
   },
   {
    "id": "blueberry-soda",
@@ -4969,7 +5185,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Sweet and refreshing blueberry ade made of fresh blueberries."
+   "desc": "Sweet and refreshing blueberry ade made of fresh blueberries.",
+   "type": "cold"
   },
   {
    "id": "blue-lemonade",
@@ -4983,7 +5200,8 @@
    "price": {
     "heart": 8.25
    },
-   "desc": "Blueberry lemonade with blueberries and lemon."
+   "desc": "Blueberry lemonade with blueberries and lemon.",
+   "type": "cold"
   },
   {
    "id": "pink-lemonade",
@@ -4997,7 +5215,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Shiny pink lemonade with hibiscus."
+   "desc": "Shiny pink lemonade with hibiscus.",
+   "type": "cold"
   },
   {
    "id": "schisandra-soda",
@@ -5011,7 +5230,8 @@
    "price": {
     "heart": 6.6
    },
-   "desc": "Healthy ade with honey and magnolia berries."
+   "desc": "Healthy ade with honey and magnolia berries.",
+   "type": "cold"
   },
   {
    "id": "summer-citrus-soda",
@@ -5025,7 +5245,8 @@
    "price": {
     "heart": 9.9
    },
-   "desc": "Tangerine mojito with a rich flavor of apple mint."
+   "desc": "Tangerine mojito with a rich flavor of apple mint.",
+   "type": "cold"
   },
   {
    "id": "green-grape-mojito",
@@ -5039,7 +5260,8 @@
    "price": {
     "heart": 10.45
    },
-   "desc": "Green grape mojito with a rich flavor of apple mint added to the green grapes."
+   "desc": "Green grape mojito with a rich flavor of apple mint added to the green grapes.",
+   "type": "cold"
   },
   {
    "id": "lemon-mojito",
@@ -5053,7 +5275,8 @@
    "price": {
     "heart": 9.13
    },
-   "desc": "Lemon mojito with a rich flavor of apple mint added to lemon."
+   "desc": "Lemon mojito with a rich flavor of apple mint added to lemon.",
+   "type": "cold"
   },
   {
    "id": "4th-generation-unique-tea",
@@ -5068,7 +5291,8 @@
     "heart": 21.45,
     "happy": 19.4
    },
-   "desc": "Made by all kinds of tea leaves grown from tea trees."
+   "desc": "Made by all kinds of tea leaves grown from tea trees.",
+   "type": "basic"
   },
   {
    "id": "blue-sky-sun-god-tea",
@@ -5081,7 +5305,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Blue mellow blended chamomile flower tea."
+   "desc": "Blue mellow blended chamomile flower tea.",
+   "type": "basic"
   },
   {
    "id": "black-sky-moon-god-tea",
@@ -5094,7 +5319,8 @@
    "price": {
     "heart": 12.1
    },
-   "desc": "Dense pu'er tea with a slice of lemon"
+   "desc": "Dense pu'er tea with a slice of lemon",
+   "type": "basic"
   },
   {
    "id": "non-alcoholic-mulled-wine",
@@ -5108,7 +5334,8 @@
    "price": {
     "heart": 14.63
    },
-   "desc": "Non-alcoholic Vin Chaud that's made of green grapes."
+   "desc": "Non-alcoholic Vin Chaud that's made of green grapes.",
+   "type": "basic"
   },
   {
    "id": "sweet-lemon-black-tea",
@@ -5122,7 +5349,8 @@
    "price": {
     "heart": 11.0
    },
-   "desc": "Lemon tea with a spoon of honey. The warm temperature is of it is uplifting."
+   "desc": "Lemon tea with a spoon of honey. The warm temperature is of it is uplifting.",
+   "type": "basic"
   },
   {
    "id": "queen-of-narnia",
@@ -5136,7 +5364,8 @@
    "price": {
     "heart": 9.9
    },
-   "desc": "Unique cacao berry tea with a whole rose in it."
+   "desc": "Unique cacao berry tea with a whole rose in it.",
+   "type": "basic"
   },
   {
    "id": "vitamins",
@@ -5150,7 +5379,8 @@
    "price": {
     "heart": 8.47
    },
-   "desc": "Fruity flower tea that is full of vitamin C."
+   "desc": "Fruity flower tea that is full of vitamin C.",
+   "type": "basic"
   },
   {
    "id": "so-sour",
@@ -5164,7 +5394,8 @@
    "price": {
     "heart": 7.92
    },
-   "desc": "Lemongrass tea that better enjoyed cold."
+   "desc": "Lemongrass tea that better enjoyed cold.",
+   "type": "cold"
   },
   {
    "id": "iced-tea",
@@ -5178,7 +5409,8 @@
    "price": {
     "heart": 8.69
    },
-   "desc": "Refreshing black tea that tastes better with extra sugar."
+   "desc": "Refreshing black tea that tastes better with extra sugar.",
+   "type": "cold"
   },
   {
    "id": "peach-juice",
@@ -5191,7 +5423,8 @@
    "price": {
     "heart": 13.42
    },
-   "desc": "100% squeezed from peaches. Peach juice that can clear your mind."
+   "desc": "100% squeezed from peaches. Peach juice that can clear your mind.",
+   "type": "cold"
   },
   {
    "id": "peach-iced-tea",
@@ -5205,7 +5438,8 @@
    "price": {
     "heart": 19.14
    },
-   "desc": "ced black tea with peach fragrance."
+   "desc": "ced black tea with peach fragrance.",
+   "type": "cold"
   },
   {
    "id": "pink",
@@ -5218,7 +5452,8 @@
    "price": {
     "heart": 15.62
    },
-   "desc": "Fragrant fruit blending tea that can put you to a quality sleep."
+   "desc": "Fragrant fruit blending tea that can put you to a quality sleep.",
+   "type": "basic"
   },
   {
    "id": "peach-oolong",
@@ -5231,7 +5466,8 @@
    "price": {
     "heart": 16.17
    },
-   "desc": "Warm semi-fermented peach tea."
+   "desc": "Warm semi-fermented peach tea.",
+   "type": "basic"
   },
   {
    "id": "citrus-tea",
@@ -5243,7 +5479,8 @@
    "price": {
     "heart": 9.02
    },
-   "desc": "Refreshing winter tea that better drinks it warm."
+   "desc": "Refreshing winter tea that better drinks it warm.",
+   "type": "basic"
   },
   {
    "id": "citrus-honey-black-tea",
@@ -5257,7 +5494,8 @@
    "price": {
     "heart": 16.39
    },
-   "desc": "Sweet black honey tea with fragrant tangerine."
+   "desc": "Sweet black honey tea with fragrant tangerine.",
+   "type": "basic"
   },
   {
    "id": "schisandra-tea",
@@ -5270,7 +5508,8 @@
    "price": {
     "heart": 6.05
    },
-   "desc": "Sweet and sour magnolia berry tea."
+   "desc": "Sweet and sour magnolia berry tea.",
+   "type": "basic"
   },
   {
    "id": "iced-schisandra-oolong-tea",
@@ -5284,7 +5523,8 @@
    "price": {
     "heart": 10.12
    },
-   "desc": "Light and refreshing iced tea that is perfect for diet."
+   "desc": "Light and refreshing iced tea that is perfect for diet.",
+   "type": "cold"
   },
   {
    "id": "schisandra-ginger-tea",
@@ -5297,7 +5537,8 @@
    "price": {
     "heart": 6.82
    },
-   "desc": "Tea that can ease your severe coughs."
+   "desc": "Tea that can ease your severe coughs.",
+   "type": "basic"
   },
   {
    "id": "apple-mint-mint",
@@ -5310,7 +5551,8 @@
    "price": {
     "heart": 6.6
    },
-   "desc": "Peppermint apple mint blending tea for mint lovers."
+   "desc": "Peppermint apple mint blending tea for mint lovers.",
+   "type": "basic"
   },
   {
    "id": "romantic-tea",
@@ -5323,7 +5565,8 @@
    "price": {
     "heart": 7.59
    },
-   "desc": "Romantic rose tea with rose petals and rosehips."
+   "desc": "Romantic rose tea with rose petals and rosehips.",
+   "type": "basic"
   },
   {
    "id": "potpourri-tea",
@@ -5337,7 +5580,8 @@
    "price": {
     "heart": 15.51
    },
-   "desc": "Refreshing rosemary-based floral blending tea."
+   "desc": "Refreshing rosemary-based floral blending tea.",
+   "type": "basic"
   },
   {
    "id": "fruity-shaved-ice",
@@ -5351,7 +5595,8 @@
    "price": {
     "heart": 8.47
    },
-   "desc": "Spend a cool summer with sweet fruity shaved ice."
+   "desc": "Spend a cool summer with sweet fruity shaved ice.",
+   "type": "cold"
   },
   {
    "id": "this-morning",
@@ -5363,7 +5608,8 @@
    "price": {
     "heart": 4.4
    },
-   "desc": "Creamy milk and crunchy cereals."
+   "desc": "Creamy milk and crunchy cereals.",
+   "type": "basic"
   },
   {
    "id": "sweet-potato-latte",
@@ -5375,7 +5621,8 @@
    "price": {
     "heart": 5.72
    },
-   "desc": "Warm sweet potato latte makes you feel full."
+   "desc": "Warm sweet potato latte makes you feel full.",
+   "type": "basic"
   },
   {
    "id": "honey-sweet-potato-latte",
@@ -5388,7 +5635,8 @@
    "price": {
     "heart": 5.72
    },
-   "desc": "Sweet potato latte with honey. Let's enjoy some more sweetness!"
+   "desc": "Sweet potato latte with honey. Let's enjoy some more sweetness!",
+   "type": "basic"
   },
   {
    "id": "sweet-potato-soup",
@@ -5401,7 +5649,8 @@
    "price": {
     "heart": 5.39
    },
-   "desc": "Warm and milk sweet potato soup in creamy texture."
+   "desc": "Warm and milk sweet potato soup in creamy texture.",
+   "type": "basic"
   },
   {
    "id": "ice-red-bean-green-tea-latte",
@@ -5415,7 +5664,8 @@
    "price": {
     "heart": 8.14
    },
-   "desc": "Let's enjoy this refreshing combination of red bean and green tea!"
+   "desc": "Let's enjoy this refreshing combination of red bean and green tea!",
+   "type": "cold"
   },
   {
    "id": "ice-blueberry-latte",
@@ -5428,7 +5678,8 @@
    "price": {
     "heart": 4.84
    },
-   "desc": "Refreshing blueberry latte made of fresh blueberries."
+   "desc": "Refreshing blueberry latte made of fresh blueberries.",
+   "type": "cold"
   },
   {
    "id": "iced-brown-sugar-latte",
@@ -5441,7 +5692,8 @@
    "price": {
     "heart": 4.62
    },
-   "desc": "Refreshing and sweet iced black sugar latte."
+   "desc": "Refreshing and sweet iced black sugar latte.",
+   "type": "cold"
   },
   {
    "id": "brown-sugar-cinnamon-latte",
@@ -5454,7 +5706,8 @@
    "price": {
     "heart": 4.62
    },
-   "desc": "Black sugar cinnamon latte with the aroma of cinnamon."
+   "desc": "Black sugar cinnamon latte with the aroma of cinnamon.",
+   "type": "basic"
   },
   {
    "id": "brown-sugar-milk-tea",
@@ -5467,7 +5720,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "A spoonful of black sugar added to a glass of milk tea."
+   "desc": "A spoonful of black sugar added to a glass of milk tea.",
+   "type": "basic"
   },
   {
    "id": "brown-sugar-bubble-cafe-latte",
@@ -5481,7 +5735,8 @@
    "price": {
     "heart": 8.03
    },
-   "desc": "Perfect coffee latte with black sugar and tapioca pearls"
+   "desc": "Perfect coffee latte with black sugar and tapioca pearls",
+   "type": "basic"
   },
   {
    "id": "ice-brown-sugar-bubble-tea",
@@ -5495,7 +5750,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Chewey tapioca pearls added to a cold glass of black sugar latte."
+   "desc": "Chewey tapioca pearls added to a cold glass of black sugar latte.",
+   "type": "cold"
   },
   {
    "id": "ice-black-bubble-tea",
@@ -5509,7 +5765,8 @@
    "price": {
     "heart": 9.57
    },
-   "desc": "Chewey tapioca pearls added to a cold glass of blck sugar latte."
+   "desc": "Chewey tapioca pearls added to a cold glass of blck sugar latte.",
+   "type": "cold"
   },
   {
    "id": "ice-red-bubble-tea",
@@ -5523,7 +5780,8 @@
    "price": {
     "heart": 7.37
    },
-   "desc": "Chewey tapioca pearls added to a cold glass of hibiscus latte."
+   "desc": "Chewey tapioca pearls added to a cold glass of hibiscus latte.",
+   "type": "cold"
   },
   {
    "id": "caramel-macchiato",
@@ -5536,7 +5794,8 @@
    "price": {
     "heart": 4.07
    },
-   "desc": "Loads of caramel drizzle in the latte. High-calorie coffee to alleviate stress."
+   "desc": "Loads of caramel drizzle in the latte. High-calorie coffee to alleviate stress.",
+   "type": "basic"
   },
   {
    "id": "iced-tangerine-mericano",
@@ -5550,7 +5809,8 @@
    "price": {
     "heart": 6.49
    },
-   "desc": "What if we add a cute and refreshing tangerine on top of the cold glass of americano?"
+   "desc": "What if we add a cute and refreshing tangerine on top of the cold glass of americano?",
+   "type": "cold"
   },
   {
    "id": "citrus-bianco",
@@ -5564,7 +5824,8 @@
    "price": {
     "heart": 6.82
    },
-   "desc": "Mild and savory latte with fresh and cute tangerine slices."
+   "desc": "Mild and savory latte with fresh and cute tangerine slices.",
+   "type": "basic"
   },
   {
    "id": "citrus-sorbet",
@@ -5578,7 +5839,8 @@
    "price": {
     "heart": 7.04
    },
-   "desc": "Crunchy and sweet tangerine-flavored sorbet."
+   "desc": "Crunchy and sweet tangerine-flavored sorbet.",
+   "type": "cold"
   },
   {
    "id": "mango-strawberry-smoothie",
@@ -5592,7 +5854,8 @@
    "price": {
     "heart": 9.68
    },
-   "desc": "Mango and strawberry blended refreshing fruit smoothie."
+   "desc": "Mango and strawberry blended refreshing fruit smoothie.",
+   "type": "cold"
   },
   {
    "id": "berryberry-smoothie",
@@ -5606,7 +5869,8 @@
    "price": {
     "heart": 6.93
    },
-   "desc": "Blueberry and strawberry blended refreshing fruit smoothie."
+   "desc": "Blueberry and strawberry blended refreshing fruit smoothie.",
+   "type": "cold"
   },
   {
    "id": "blueberry-smoothie",
@@ -5619,7 +5883,8 @@
    "price": {
     "heart": 7.15
    },
-   "desc": "Refreshing smoothie with rich blueberries that can improve your vision."
+   "desc": "Refreshing smoothie with rich blueberries that can improve your vision.",
+   "type": "cold"
   },
   {
    "id": "green-grape-smoothie",
@@ -5632,7 +5897,8 @@
    "price": {
     "heart": 7.7
    },
-   "desc": "Sweet and refreshing green grape smoothie that is full of green grapes."
+   "desc": "Sweet and refreshing green grape smoothie that is full of green grapes.",
+   "type": "cold"
   },
   {
    "id": "sweet-potato-smoothie",
@@ -5645,7 +5911,8 @@
    "price": {
     "heart": 7.15
    },
-   "desc": "The combination of sweet potatoes and milk is a golden rule. This sweet potato smoothie can make you feel full."
+   "desc": "The combination of sweet potatoes and milk is a golden rule. This sweet potato smoothie can make you feel full.",
+   "type": "cold"
   },
   {
    "id": "red-bean-smoothie",
@@ -5659,7 +5926,8 @@
    "price": {
     "heart": 7.04
    },
-   "desc": "A red bean smoothie with sweet honey that is created full of sincerity"
+   "desc": "A red bean smoothie with sweet honey that is created full of sincerity",
+   "type": "cold"
   },
   {
    "id": "red-bean-green-tea-smoothie",
@@ -5673,7 +5941,8 @@
    "price": {
     "heart": 8.47
    },
-   "desc": "A powerful combination of red bean and green tea creates a sweet and perfect smoothie."
+   "desc": "A powerful combination of red bean and green tea creates a sweet and perfect smoothie.",
+   "type": "cold"
   },
   {
    "id": "plain-yogurt-milkshake",
@@ -5684,7 +5953,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "A refreshing and gentle basic yogurt milkshake"
+   "desc": "A refreshing and gentle basic yogurt milkshake",
+   "type": "cold"
   },
   {
    "id": "elderberry-yogurt-milkshake",
@@ -5696,7 +5966,8 @@
     "ice"
    ],
    "price": {},
-   "desc": ""
+   "desc": "",
+   "type": "cold"
   },
   {
    "id": "caramel-yogurt-milkshake",
@@ -5708,7 +5979,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Caramel yogurt milkshake drizzled with sweet golden syrup"
+   "desc": "Caramel yogurt milkshake drizzled with sweet golden syrup",
+   "type": "cold"
   },
   {
    "id": "strawberry-yogurt-milkshake",
@@ -5720,7 +5992,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "The best-selling, strawberry yogurt milkshake"
+   "desc": "The best-selling, strawberry yogurt milkshake",
+   "type": "cold"
   },
   {
    "id": "mango-yogurt-milkshake",
@@ -5732,7 +6005,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "If you like tropical fruits, mango yogurt milkshake"
+   "desc": "If you like tropical fruits, mango yogurt milkshake",
+   "type": "cold"
   },
   {
    "id": "blueberry-yogurt-milkshake",
@@ -5744,7 +6018,8 @@
     "ice"
    ],
    "price": {},
-   "desc": "Full of blueberries, blueberry yogurt milkshake"
+   "desc": "Full of blueberries, blueberry yogurt milkshake",
+   "type": "cold"
   },
   {
    "id": "hodgepodge-tea-3-ingredients",
@@ -5760,7 +6035,8 @@
     "rain": 1.8,
     "wrong": 1.1
    },
-   "desc": "Made with 3 ingredients not in any recipe. A great drink for confused days."
+   "desc": "Made with 3 ingredients not in any recipe. A great drink for confused days.",
+   "type": "basic"
   },
   {
    "id": "mishmash-tea-2-ingredients",
@@ -5774,7 +6050,8 @@
     "happy": 1.4,
     "rain": 1.26
    },
-   "desc": "Made with 2 ingredients not in any recipe. Some people will actually drink this."
+   "desc": "Made with 2 ingredients not in any recipe. Some people will actually drink this.",
+   "type": "basic"
   },
   {
    "id": "melting-starlight",
@@ -5785,7 +6062,8 @@
    ],
    "price": {},
    "desc": "A warm tea where star jelly melts into a soft yellow glow.",
-   "pack": "Witch Observatory"
+   "pack": "Witch Observatory",
+   "type": "season"
   },
   {
    "id": "night-to-dawn",
@@ -5798,7 +6076,8 @@
    ],
    "price": {},
    "desc": "An iced Blue Mallow tea, tinted from night to dawn by tart star helly.",
-   "pack": "Witch Observatory"
+   "pack": "Witch Observatory",
+   "type": "season"
   },
   {
    "id": "midnight-constellation-tea",
@@ -5811,7 +6090,8 @@
    ],
    "price": {},
    "desc": "A warm cup of rich Pu'er Tea with star jelly and Honey.",
-   "pack": "Witch Observatory"
+   "pack": "Witch Observatory",
+   "type": "season"
   },
   {
    "id": "astrologer-s-golden-tea",
@@ -5824,7 +6104,8 @@
    ],
    "price": {},
    "desc": "A warm blend of Dried Marigold and Cinnamon, brightened with tart",
-   "pack": "Witch Observatory"
+   "pack": "Witch Observatory",
+   "type": "season"
   },
   {
    "id": "star-witch-s-ruby-soda",
@@ -5837,7 +6118,8 @@
    ],
    "price": {},
    "desc": "An icy Hibiscus soda with star jelly and bubbles sparkling through",
-   "pack": "Witch Observatory"
+   "pack": "Witch Observatory",
+   "type": "season"
   },
   {
    "id": "cockscomb-flower-tea",
@@ -5848,7 +6130,8 @@
    ],
    "price": {},
    "desc": "Pink Cockscomb Tea with subtle sweet fragrance",
-   "pack": "Pink Muhly Terrace"
+   "pack": "Pink Muhly Terrace",
+   "type": "season"
   },
   {
    "id": "pink-field-tea",
@@ -5860,7 +6143,8 @@
    ],
    "price": {},
    "desc": "Pink Cockscomb Tea infused with fresh grassy aroma",
-   "pack": "Pink Muhly Terrace"
+   "pack": "Pink Muhly Terrace",
+   "type": "season"
   },
   {
    "id": "icy-cockscomb-apple-mint-tea",
@@ -5873,7 +6157,8 @@
    ],
    "price": {},
    "desc": "Refreshing Cockscomb Apple-Mint Tea",
-   "pack": "Pink Muhly Terrace"
+   "pack": "Pink Muhly Terrace",
+   "type": "season"
   },
   {
    "id": "cockscomb-peach-special",
@@ -5886,7 +6171,8 @@
    ],
    "price": {},
    "desc": "Rich pink-tinged Cockscomb Peach Special",
-   "pack": "Pink Muhly Terrace"
+   "pack": "Pink Muhly Terrace",
+   "type": "season"
   },
   {
    "id": "cockscomb-honey-vanilla-latte",
@@ -5899,7 +6185,8 @@
    ],
    "price": {},
    "desc": "Cockscomb Latte tinted with muhly-grass hues",
-   "pack": "Pink Muhly Terrace"
+   "pack": "Pink Muhly Terrace",
+   "type": "season"
   },
   {
    "id": "classic-cafe-s-more",
@@ -5908,7 +6195,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Indoor Camping"
+   "pack": "Indoor Camping",
+   "type": "season"
   },
   {
    "id": "lavender-vanilla-latte-s-more",
@@ -5917,7 +6205,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Indoor Camping"
+   "pack": "Indoor Camping",
+   "type": "season"
   },
   {
    "id": "iced-matcha-camping-s-more",
@@ -5926,7 +6215,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Indoor Camping"
+   "pack": "Indoor Camping",
+   "type": "season"
   },
   {
    "id": "rooibos-milk-tea-s-more",
@@ -5935,7 +6225,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Indoor Camping"
+   "pack": "Indoor Camping",
+   "type": "season"
   },
   {
    "id": "deep-sweet-choco-s-more",
@@ -5944,7 +6235,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Indoor Camping"
+   "pack": "Indoor Camping",
+   "type": "season"
   },
   {
    "id": "warm-sea-of-wishes",
@@ -5953,7 +6245,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Little Mermaid"
+   "pack": "Little Mermaid",
+   "type": "season"
   },
   {
    "id": "warm-wish-golden-latte",
@@ -5962,7 +6255,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Little Mermaid"
+   "pack": "Little Mermaid",
+   "type": "season"
   },
   {
    "id": "fresh-wish-cream-soda",
@@ -5971,7 +6265,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Little Mermaid"
+   "pack": "Little Mermaid",
+   "type": "season"
   },
   {
    "id": "cool-wish-sea-dew-soda",
@@ -5980,7 +6275,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Little Mermaid"
+   "pack": "Little Mermaid",
+   "type": "season"
   },
   {
    "id": "icy-wish-strawberry-soda",
@@ -5989,7 +6285,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Little Mermaid"
+   "pack": "Little Mermaid",
+   "type": "season"
   },
   {
    "id": "amacha",
@@ -5998,7 +6295,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Blue Hydrangea Festa"
+   "pack": "Blue Hydrangea Festa",
+   "type": "season"
   },
   {
    "id": "iced-amacha",
@@ -6007,7 +6305,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Blue Hydrangea Festa"
+   "pack": "Blue Hydrangea Festa",
+   "type": "season"
   },
   {
    "id": "iced-amacha-soda",
@@ -6016,7 +6315,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Blue Hydrangea Festa"
+   "pack": "Blue Hydrangea Festa",
+   "type": "season"
   },
   {
    "id": "summer-amacha-ade",
@@ -6025,7 +6325,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Blue Hydrangea Festa"
+   "pack": "Blue Hydrangea Festa",
+   "type": "season"
   },
   {
    "id": "cool-summer-amacha-tea",
@@ -6034,7 +6335,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Blue Hydrangea Festa"
+   "pack": "Blue Hydrangea Festa",
+   "type": "season"
   },
   {
    "id": "violet-berry-tea",
@@ -6043,7 +6345,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Small Animal Cafe"
+   "pack": "Small Animal Cafe",
+   "type": "season"
   },
   {
    "id": "pink-berry-mulled-wine",
@@ -6052,7 +6355,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Small Animal Cafe"
+   "pack": "Small Animal Cafe",
+   "type": "season"
   },
   {
    "id": "iced-shaken-rose-berry-soda",
@@ -6061,7 +6365,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Small Animal Cafe"
+   "pack": "Small Animal Cafe",
+   "type": "season"
   },
   {
    "id": "mango-cranberry-smoothie",
@@ -6070,7 +6375,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Small Animal Cafe"
+   "pack": "Small Animal Cafe",
+   "type": "season"
   },
   {
    "id": "yogurt-berry-cup",
@@ -6079,7 +6385,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Small Animal Cafe"
+   "pack": "Small Animal Cafe",
+   "type": "season"
   },
   {
    "id": "clover-honey-tea",
@@ -6088,7 +6395,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Thumbelina"
+   "pack": "Thumbelina",
+   "type": "season"
   },
   {
    "id": "iced-clover-mint-tea",
@@ -6097,7 +6405,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Thumbelina"
+   "pack": "Thumbelina",
+   "type": "season"
   },
   {
    "id": "clover-honey-milk-tea",
@@ -6106,7 +6415,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Thumbelina"
+   "pack": "Thumbelina",
+   "type": "season"
   },
   {
    "id": "clover-green-grape-sparkling-drink",
@@ -6115,7 +6425,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Thumbelina"
+   "pack": "Thumbelina",
+   "type": "season"
   },
   {
    "id": "clover-blue-mallow-mojito",
@@ -6124,7 +6435,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Thumbelina"
+   "pack": "Thumbelina",
+   "type": "season"
   },
   {
    "id": "narcissus-jasmine-tea",
@@ -6133,7 +6445,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Spring Perfume"
+   "pack": "Spring Perfume",
+   "type": "season"
   },
   {
    "id": "lemon-green-narcissus",
@@ -6142,7 +6455,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Spring Perfume"
+   "pack": "Spring Perfume",
+   "type": "season"
   },
   {
    "id": "springtime-notes",
@@ -6151,7 +6465,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Spring Perfume"
+   "pack": "Spring Perfume",
+   "type": "season"
   },
   {
    "id": "iced-narcissus-honey-tea",
@@ -6160,7 +6475,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Spring Perfume"
+   "pack": "Spring Perfume",
+   "type": "season"
   },
   {
    "id": "iced-vanilla-narcissus",
@@ -6169,7 +6485,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Spring Perfume"
+   "pack": "Spring Perfume",
+   "type": "season"
   },
   {
    "id": "london-fog-earl-grey",
@@ -6178,7 +6495,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sherlock Holmes"
+   "pack": "Sherlock Holmes",
+   "type": "season"
   },
   {
    "id": "221b-earl-grey",
@@ -6187,7 +6505,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sherlock Holmes"
+   "pack": "Sherlock Holmes",
+   "type": "season"
   },
   {
    "id": "watson-s-rest-tea",
@@ -6196,7 +6515,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sherlock Holmes"
+   "pack": "Sherlock Holmes",
+   "type": "season"
   },
   {
    "id": "chaser-earl-grey",
@@ -6205,7 +6525,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sherlock Holmes"
+   "pack": "Sherlock Holmes",
+   "type": "season"
   },
   {
    "id": "mystery-earl-grey",
@@ -6214,7 +6535,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sherlock Holmes"
+   "pack": "Sherlock Holmes",
+   "type": "season"
   },
   {
    "id": "marigold-woolly-candy-tea",
@@ -6223,7 +6545,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sheep Pasture"
+   "pack": "Sheep Pasture",
+   "type": "season"
   },
   {
    "id": "green-tea-woolly-candy-latte",
@@ -6232,7 +6555,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sheep Pasture"
+   "pack": "Sheep Pasture",
+   "type": "season"
   },
   {
    "id": "chamomile-woolly-candy-tea",
@@ -6241,7 +6565,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sheep Pasture"
+   "pack": "Sheep Pasture",
+   "type": "season"
   },
   {
    "id": "lemon-lavender-woolly-candy-tea",
@@ -6250,7 +6575,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sheep Pasture"
+   "pack": "Sheep Pasture",
+   "type": "season"
   },
   {
    "id": "fresh-mint-rosemary-woolly-candy-tea",
@@ -6259,7 +6585,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Sheep Pasture"
+   "pack": "Sheep Pasture",
+   "type": "season"
   },
   {
    "id": "christmas-chocolate-latte",
@@ -6268,7 +6595,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Christmas in London"
+   "pack": "Christmas in London",
+   "type": "season"
   },
   {
    "id": "iced-christmas-latte",
@@ -6277,7 +6605,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Christmas in London"
+   "pack": "Christmas in London",
+   "type": "season"
   },
   {
    "id": "christmas-macchiato",
@@ -6286,7 +6615,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Christmas in London"
+   "pack": "Christmas in London",
+   "type": "season"
   },
   {
    "id": "christmas-ruby-milk-tea",
@@ -6295,7 +6625,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Christmas in London"
+   "pack": "Christmas in London",
+   "type": "season"
   },
   {
    "id": "christmas-honey-ginger-latte",
@@ -6304,7 +6635,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Christmas in London"
+   "pack": "Christmas in London",
+   "type": "season"
   },
   {
    "id": "molten-choco-latte",
@@ -6313,7 +6645,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Molten Choco-Cake"
+   "pack": "Molten Choco-Cake",
+   "type": "season"
   },
   {
    "id": "honey-ginger-choco-latte",
@@ -6322,7 +6655,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Molten Choco-Cake"
+   "pack": "Molten Choco-Cake",
+   "type": "season"
   },
   {
    "id": "mocha-choco-latte",
@@ -6331,7 +6665,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Molten Choco-Cake"
+   "pack": "Molten Choco-Cake",
+   "type": "season"
   },
   {
    "id": "mint-choco-latte",
@@ -6340,7 +6675,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Molten Choco-Cake"
+   "pack": "Molten Choco-Cake",
+   "type": "season"
   },
   {
    "id": "matcha-choco-latte",
@@ -6349,7 +6685,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Molten Choco-Cake"
+   "pack": "Molten Choco-Cake",
+   "type": "season"
   },
   {
    "id": "blue-rose-tea",
@@ -6358,7 +6695,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Abandoned Mansion"
+   "pack": "Abandoned Mansion",
+   "type": "season"
   },
   {
    "id": "blue-rose-heart-tea",
@@ -6367,7 +6705,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Abandoned Mansion"
+   "pack": "Abandoned Mansion",
+   "type": "season"
   },
   {
    "id": "blue-rose-sherbet",
@@ -6376,7 +6715,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Abandoned Mansion"
+   "pack": "Abandoned Mansion",
+   "type": "season"
   },
   {
    "id": "blue-rose-bitter-latte",
@@ -6385,7 +6725,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Abandoned Mansion"
+   "pack": "Abandoned Mansion",
+   "type": "season"
   },
   {
    "id": "blue-rose-lavender-tea",
@@ -6394,7 +6735,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Abandoned Mansion"
+   "pack": "Abandoned Mansion",
+   "type": "season"
   },
   {
    "id": "hana-latte",
@@ -6403,7 +6745,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Cookie Shop"
+   "pack": "Cookie Shop",
+   "type": "season"
   },
   {
    "id": "happy-strawberry-banana-latte",
@@ -6412,7 +6755,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Cookie Shop"
+   "pack": "Cookie Shop",
+   "type": "season"
   },
   {
    "id": "cheese-ball-ginger-vanilla-latte",
@@ -6421,7 +6765,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Cookie Shop"
+   "pack": "Cookie Shop",
+   "type": "season"
   },
   {
    "id": "mew-mew-lavender-iced-latte",
@@ -6430,7 +6775,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Cookie Shop"
+   "pack": "Cookie Shop",
+   "type": "season"
   },
   {
    "id": "coo-coo-iced-milk-tea",
@@ -6439,7 +6785,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Cookie Shop"
+   "pack": "Cookie Shop",
+   "type": "season"
   },
   {
    "id": "genie-lemon-coffee",
@@ -6448,7 +6795,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Arabian Nights"
+   "pack": "Arabian Nights",
+   "type": "season"
   },
   {
    "id": "genie-aryan",
@@ -6457,7 +6805,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Arabian Nights"
+   "pack": "Arabian Nights",
+   "type": "season"
   },
   {
    "id": "genie-mint-aryan",
@@ -6466,7 +6815,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Arabian Nights"
+   "pack": "Arabian Nights",
+   "type": "season"
   },
   {
    "id": "genie-lemon-aryan",
@@ -6475,7 +6825,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Arabian Nights"
+   "pack": "Arabian Nights",
+   "type": "season"
   },
   {
    "id": "genie-hibiscus-soda",
@@ -6484,7 +6835,8 @@
    "price": {},
    "desc": "",
    "packInferred": true,
-   "pack": "Arabian Nights"
+   "pack": "Arabian Nights",
+   "type": "season"
   },
   {
    "id": "pineapple-sherbet",
@@ -6497,7 +6849,8 @@
    ],
    "price": {},
    "desc": "Refreshing pineapple sherbet",
-   "pack": "Music Fest"
+   "pack": "Music Fest",
+   "type": "season"
   },
   {
    "id": "iced-pansy-pineapple-tea",
@@ -6508,6 +6861,7 @@
    "price": {},
    "desc": "",
    "pack": "Music Fest",
+   "type": "season",
    "incomplete": true
   },
   {
@@ -6521,7 +6875,8 @@
    ],
    "price": {},
    "desc": "Creamy and smooth pineapple soda",
-   "pack": "Music Fest"
+   "pack": "Music Fest",
+   "type": "season"
   },
   {
    "id": "pineapple-elderberry-sparkling-water",
@@ -6534,7 +6889,8 @@
    ],
    "price": {},
    "desc": "Refreshing Pineapple Elderberry Sparkling Water",
-   "pack": "Music Fest"
+   "pack": "Music Fest",
+   "type": "season"
   },
   {
    "id": "cool-pineapple-eucalyptus-sparkling-water",
@@ -6545,6 +6901,7 @@
    "price": {},
    "desc": "",
    "pack": "Music Fest",
+   "type": "season",
    "incomplete": true
   },
   {
@@ -6556,7 +6913,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Book Cafe"
+   "pack": "Book Cafe",
+   "type": "season"
   },
   {
    "id": "cold-brew-banana-latte",
@@ -6569,7 +6927,8 @@
    ],
    "price": {},
    "desc": "The special cold brew coffee with banana flavor",
-   "pack": "Book Cafe"
+   "pack": "Book Cafe",
+   "type": "season"
   },
   {
    "id": "cream-mocha-cold-brew",
@@ -6582,7 +6941,8 @@
    ],
    "price": {},
    "desc": "Cold brew coffee with slightly bitter cocoa cream added",
-   "pack": "Book Cafe"
+   "pack": "Book Cafe",
+   "type": "season"
   },
   {
    "id": "mint-cream-cold-brew",
@@ -6595,7 +6955,8 @@
    ],
    "price": {},
    "desc": "Cold brew coffee with refreshing mint cream added",
-   "pack": "Book Cafe"
+   "pack": "Book Cafe",
+   "type": "season"
   },
   {
    "id": "vanilla-cream-cold-brew",
@@ -6608,7 +6969,8 @@
    ],
    "price": {},
    "desc": "Cold brew coffee with sweet vanilla cream added",
-   "pack": "Book Cafe"
+   "pack": "Book Cafe",
+   "type": "season"
   },
   {
    "id": "oolong-stamp-latte",
@@ -6620,7 +6982,8 @@
    ],
    "price": {},
    "desc": "Carrying a soft heart, a light oolong latte.",
-   "pack": "Mailroom"
+   "pack": "Mailroom",
+   "type": "season"
   },
   {
    "id": "ice-oolong-stamp-latte",
@@ -6633,7 +6996,8 @@
    ],
    "price": {},
    "desc": "Carrying a soft heart, a cool oolong latte.",
-   "pack": "Mailroom"
+   "pack": "Mailroom",
+   "type": "season"
   },
   {
    "id": "stamp-chamomary-tea",
@@ -6646,7 +7010,8 @@
    ],
    "price": {},
    "desc": "Give yourself a cup of pressure fly away tea when you're tired.",
-   "pack": "Mailroom"
+   "pack": "Mailroom",
+   "type": "season"
   },
   {
    "id": "lemon-stamp-soda",
@@ -6659,7 +7024,8 @@
    ],
    "price": {},
    "desc": "Lemon sparkling water that you will drink when you want to change your mood one day.",
-   "pack": "Mailroom"
+   "pack": "Mailroom",
+   "type": "season"
   },
   {
    "id": "hibuscus-stamp-soda",
@@ -6672,7 +7038,8 @@
    ],
    "price": {},
    "desc": "Red and gorgeous, flower tea sparkling water.",
-   "pack": "Mailroom"
+   "pack": "Mailroom",
+   "type": "season"
   },
   {
    "id": "lovers-in-love",
@@ -6685,7 +7052,8 @@
    ],
    "price": {},
    "desc": "A hot and dangerous floral tea mixed with roses and violets.",
-   "pack": "16th Century Envelope"
+   "pack": "16th Century Envelope",
+   "type": "season"
   },
   {
    "id": "fiery-heart",
@@ -6697,7 +7065,8 @@
    ],
    "price": {},
    "desc": "The symbol of the Capulet family, tea brewed with fiery roses.",
-   "pack": "16th Century Envelope"
+   "pack": "16th Century Envelope",
+   "type": "season"
   },
   {
    "id": "selfless-heart",
@@ -6709,7 +7078,8 @@
    ],
    "price": {},
    "desc": "The symbol of the Montague family, tea brewed with blue-purple violets.",
-   "pack": "16th Century Envelope"
+   "pack": "16th Century Envelope",
+   "type": "season"
   },
   {
    "id": "early-morning-dew",
@@ -6722,7 +7092,8 @@
    ],
    "price": {},
    "desc": "Filled with brown sugar and pearls, the late-night latte that hard to see inside.",
-   "pack": "16th Century Envelope"
+   "pack": "16th Century Envelope",
+   "type": "season"
   },
   {
    "id": "change-me",
@@ -6735,7 +7106,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "16th Century Envelope"
+   "pack": "16th Century Envelope",
+   "type": "season"
   },
   {
    "id": "strawberry-house-latte",
@@ -6747,7 +7119,8 @@
    ],
    "price": {},
    "desc": "A delicate strawberry latte topped with soft cream.",
-   "pack": "Hansel and Gretel"
+   "pack": "Hansel and Gretel",
+   "type": "season"
   },
   {
    "id": "banana-house-latte",
@@ -6759,7 +7132,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Hansel and Gretel"
+   "pack": "Hansel and Gretel",
+   "type": "season"
   },
   {
    "id": "mint-chocolate-house-latte",
@@ -6772,7 +7146,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Hansel and Gretel"
+   "pack": "Hansel and Gretel",
+   "type": "season"
   },
   {
    "id": "thin-and-crispy-house-latte",
@@ -6784,7 +7159,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Hansel and Gretel"
+   "pack": "Hansel and Gretel",
+   "type": "season"
   },
   {
    "id": "sweet-ginger-house-latte",
@@ -6797,7 +7173,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Hansel and Gretel"
+   "pack": "Hansel and Gretel",
+   "type": "season"
   },
   {
    "id": "lilac-tea",
@@ -6808,7 +7185,8 @@
    ],
    "price": {},
    "desc": "Purple sweet lilac tea",
-   "pack": "Lilac Picnic"
+   "pack": "Lilac Picnic",
+   "type": "season"
   },
   {
    "id": "ice-lilac-tea",
@@ -6820,7 +7198,8 @@
    ],
    "price": {},
    "desc": "Purple sweet ice lilac tea",
-   "pack": "Lilac Picnic"
+   "pack": "Lilac Picnic",
+   "type": "season"
   },
   {
    "id": "warm-lilac-latte",
@@ -6832,7 +7211,8 @@
    ],
    "price": {},
    "desc": "Drinking a hot lilac latte can relax your mood",
-   "pack": "Lilac Picnic"
+   "pack": "Lilac Picnic",
+   "type": "season"
   },
   {
    "id": "lilac-hundred-flowers-tea",
@@ -6844,7 +7224,8 @@
    ],
    "price": {},
    "desc": "On a night filled with fragrance, chamomile and lilac mixed tea",
-   "pack": "Lilac Picnic"
+   "pack": "Lilac Picnic",
+   "type": "season"
   },
   {
    "id": "ice-lilac-fresh-sparkling-water",
@@ -6857,7 +7238,8 @@
    ],
    "price": {},
    "desc": "Lilac sparkling water with fresh rosemary",
-   "pack": "Lilac Picnic"
+   "pack": "Lilac Picnic",
+   "type": "season"
   },
   {
    "id": "lemon-mint-non-alcoholic-cocktail",
@@ -6870,7 +7252,8 @@
    ],
    "price": {},
    "desc": "Cool and refreshing lemon mojito-flavored ginger beer",
-   "pack": "Vintage Shop"
+   "pack": "Vintage Shop",
+   "type": "season"
   },
   {
    "id": "elderberry-non-alcoholic-cocktail",
@@ -6883,7 +7266,8 @@
    ],
    "price": {},
    "desc": "Added red berries and dried lemongrass Cool ginger beer",
-   "pack": "Vintage Shop"
+   "pack": "Vintage Shop",
+   "type": "season"
   },
   {
    "id": "mango-sparkling-non-alcoholic-cocktail",
@@ -6896,7 +7280,8 @@
    ],
    "price": {},
    "desc": "More carbonation! Mango ginger beer with bubbles popping up",
-   "pack": "Vintage Shop"
+   "pack": "Vintage Shop",
+   "type": "season"
   },
   {
    "id": "ginger-beer-non-alcoholic-coktail",
@@ -6908,7 +7293,8 @@
    ],
    "price": {},
    "desc": "A ginger beer with a strong ginger flavor and spicy smell",
-   "pack": "Vintage Shop"
+   "pack": "Vintage Shop",
+   "type": "season"
   },
   {
    "id": "vanilla-cream-non-alcoholic-cocktail",
@@ -6920,7 +7306,8 @@
    ],
    "price": {},
    "desc": "Ginger beer with delicate vanilla and cream added",
-   "pack": "Vintage Shop"
+   "pack": "Vintage Shop",
+   "type": "season"
   },
   {
    "id": "hot-chocolate-bomb",
@@ -6932,7 +7319,8 @@
    ],
    "price": {},
    "desc": "Chocolate bomb and sweet hot chocolate filled with gifts.",
-   "pack": "Child's Wish"
+   "pack": "Child's Wish",
+   "type": "season"
   },
   {
    "id": "ice-chocolate-bomb",
@@ -6945,7 +7333,8 @@
    ],
    "price": {},
    "desc": "Chocolate bomb and sweet hot chocolate filled with gifts.",
-   "pack": "Child's Wish"
+   "pack": "Child's Wish",
+   "type": "season"
   },
   {
    "id": "hot-lavender-chocolate-bomb",
@@ -6958,7 +7347,8 @@
    ],
    "price": {},
    "desc": "Chocolate bomb plopped into the warm lavender latte",
-   "pack": "Child's Wish"
+   "pack": "Child's Wish",
+   "type": "season"
   },
   {
    "id": "hot-caramel-chocolate-bomb",
@@ -6971,7 +7361,8 @@
    ],
    "price": {},
    "desc": "Chocolate bomb plopped into the warm caramel chocolate latte",
-   "pack": "Child's Wish"
+   "pack": "Child's Wish",
+   "type": "season"
   },
   {
    "id": "hot-strawberry-chocolate-bomb",
@@ -6984,7 +7375,8 @@
    ],
    "price": {},
    "desc": "Chocolate bomb plopped into the warm strawberry chocolate latte",
-   "pack": "Child's Wish"
+   "pack": "Child's Wish",
+   "type": "season"
   },
   {
    "id": "pistachio-latte",
@@ -6995,7 +7387,8 @@
    ],
    "price": {},
    "desc": "Delicious pistachio milk",
-   "pack": "Greenhouse Cafe"
+   "pack": "Greenhouse Cafe",
+   "type": "season"
   },
   {
    "id": "ice-pistachio-latte",
@@ -7007,7 +7400,8 @@
    ],
    "price": {},
    "desc": "Delicious and cool pistachio flavored milk",
-   "pack": "Greenhouse Cafe"
+   "pack": "Greenhouse Cafe",
+   "type": "season"
   },
   {
    "id": "pistachio-chocolate-latte",
@@ -7019,7 +7413,8 @@
    ],
    "price": {},
    "desc": "Sweet pistachio chocolate latte",
-   "pack": "Greenhouse Cafe"
+   "pack": "Greenhouse Cafe",
+   "type": "season"
   },
   {
    "id": "pistachio-coffee-latte",
@@ -7031,7 +7426,8 @@
    ],
    "price": {},
    "desc": "Twice as rich, pistachio coffee latte",
-   "pack": "Greenhouse Cafe"
+   "pack": "Greenhouse Cafe",
+   "type": "season"
   },
   {
    "id": "pistachio-smoothie",
@@ -7044,7 +7440,8 @@
    ],
    "price": {},
    "desc": "A fragrant pistachio smoothie",
-   "pack": "Greenhouse Cafe"
+   "pack": "Greenhouse Cafe",
+   "type": "season"
   },
   {
    "id": "ice-green-syrup-sparkling-water",
@@ -7056,7 +7453,8 @@
    ],
    "price": {},
    "desc": "Cool and delicate green syrup carbonated drink.",
-   "pack": "Enclosed Campus"
+   "pack": "Enclosed Campus",
+   "type": "season"
   },
   {
    "id": "ice-green-syrup-pearl-latte",
@@ -7069,7 +7467,8 @@
    ],
    "price": {},
    "desc": "Cool and delicate green syrup pearl latte.",
-   "pack": "Enclosed Campus"
+   "pack": "Enclosed Campus",
+   "type": "season"
   },
   {
    "id": "green-syrup-tea",
@@ -7080,7 +7479,8 @@
    ],
    "price": {},
    "desc": "Warm green syrup tea.",
-   "pack": "Enclosed Campus"
+   "pack": "Enclosed Campus",
+   "type": "season"
   },
   {
    "id": "ice-green-syrup-tea",
@@ -7092,7 +7492,8 @@
    ],
    "price": {},
    "desc": "Cool green syrup tea.",
-   "pack": "Enclosed Campus"
+   "pack": "Enclosed Campus",
+   "type": "season"
   },
   {
    "id": "green-syrup-milk-smoothie",
@@ -7105,7 +7506,8 @@
    ],
    "price": {},
    "desc": "Freshly ground green syrup milk smoothie.",
-   "pack": "Enclosed Campus"
+   "pack": "Enclosed Campus",
+   "type": "season"
   },
   {
    "id": "happy-afternoon-set",
@@ -7118,7 +7520,8 @@
    ],
    "price": {},
    "desc": "Sweet cupcakes soaked in ice milk.",
-   "pack": "Cupcake House"
+   "pack": "Cupcake House",
+   "type": "season"
   },
   {
    "id": "milk-cupcake-shaved-ice",
@@ -7131,7 +7534,8 @@
    ],
    "price": {},
    "desc": "Colorful cupcakes on milk shaved ice.",
-   "pack": "Cupcake House"
+   "pack": "Cupcake House",
+   "type": "season"
   },
   {
    "id": "pink-cupcake-milk-tea",
@@ -7144,7 +7548,8 @@
    ],
    "price": {},
    "desc": "Sweet and sour hibiscus milk tea and cupcakes.",
-   "pack": "Cupcake House"
+   "pack": "Cupcake House",
+   "type": "season"
   },
   {
    "id": "purple-cupcake-milk-tea",
@@ -7157,7 +7562,8 @@
    ],
    "price": {},
    "desc": "Soft lavender milk tea and cupcakes.",
-   "pack": "Cupcake House"
+   "pack": "Cupcake House",
+   "type": "season"
   },
   {
    "id": "rooibos-cake-milk-tea",
@@ -7170,7 +7576,8 @@
    ],
    "price": {},
    "desc": "Fragrant Rooibos milk tea and cupcakes.",
-   "pack": "Cupcake House"
+   "pack": "Cupcake House",
+   "type": "season"
   },
   {
    "id": "equator-ocean-essence",
@@ -7182,7 +7589,8 @@
    ],
    "price": {},
    "desc": "A perfect blend of the essence of the sea and refreshing sweetness.",
-   "pack": "Atlantis"
+   "pack": "Atlantis",
+   "type": "season"
   },
   {
    "id": "equator-black-sugar-coffee",
@@ -7195,7 +7603,8 @@
    ],
    "price": {},
    "desc": "Sweet, salty, bitter Ending with a sweet taste.",
-   "pack": "Atlantis"
+   "pack": "Atlantis",
+   "type": "season"
   },
   {
    "id": "arctic-ocean-essence",
@@ -7208,7 +7617,8 @@
    ],
    "price": {},
    "desc": "A refreshing energy drink of the essence of the sea",
-   "pack": "Atlantis"
+   "pack": "Atlantis",
+   "type": "season"
   },
   {
    "id": "arctic-ocean-sweet-salt-latte",
@@ -7221,7 +7631,8 @@
    ],
    "price": {},
    "desc": "Cold vanilla latte with salty ocean essence.",
-   "pack": "Atlantis"
+   "pack": "Atlantis",
+   "type": "season"
   },
   {
    "id": "ocean-essence-sweet-salt-cream",
@@ -7234,7 +7645,8 @@
    ],
    "price": {},
    "desc": "In the cold essence of the sea, putting cream in coffee.",
-   "pack": "Atlantis"
+   "pack": "Atlantis",
+   "type": "season"
   },
   {
    "id": "ice-flower-holiday-tea",
@@ -7247,7 +7659,8 @@
    ],
    "price": {},
    "desc": "Refreshing and beautiful healing tea full of floral fragrance",
-   "pack": "Hotel Holiday"
+   "pack": "Hotel Holiday",
+   "type": "season"
   },
   {
    "id": "iced-flower-peach-juice",
@@ -7259,7 +7672,8 @@
    ],
    "price": {},
    "desc": "Refreshing peach juice with beautiful floral ice",
-   "pack": "Hotel Holiday"
+   "pack": "Hotel Holiday",
+   "type": "season"
   },
   {
    "id": "iced-flower-rosemary-tea",
@@ -7271,7 +7685,8 @@
    ],
    "price": {},
    "desc": "Dried rosemary tea with two pieces of floral ice",
-   "pack": "Hotel Holiday"
+   "pack": "Hotel Holiday",
+   "type": "season"
   },
   {
    "id": "iced-flower-lemonade",
@@ -7284,7 +7699,8 @@
    ],
    "price": {},
    "desc": "Make refreshing sweet lemonade with floral ice",
-   "pack": "Hotel Holiday"
+   "pack": "Hotel Holiday",
+   "type": "season"
   },
   {
    "id": "iced-flower-nanbo-angelica-tea",
@@ -7297,7 +7713,8 @@
    ],
    "price": {},
    "desc": "Decaffeinated tea decorated with floral ice",
-   "pack": "Hotel Holiday"
+   "pack": "Hotel Holiday",
+   "type": "season"
   },
   {
    "id": "raspberry-ice-lemon-tea",
@@ -7310,7 +7727,8 @@
    ],
    "price": {},
    "desc": "In the hot weather of early summer Pair it with refreshing raspberry lemon iced tea!",
-   "pack": "Forest Cafe"
+   "pack": "Forest Cafe",
+   "type": "season"
   },
   {
    "id": "raspberry-mojito",
@@ -7323,7 +7741,8 @@
    ],
    "price": {},
    "desc": "Early summer raspberries with mojito Cool summer drink",
-   "pack": "Forest Cafe"
+   "pack": "Forest Cafe",
+   "type": "season"
   },
   {
    "id": "raspberry-lavender-tea",
@@ -7335,7 +7754,8 @@
    ],
    "price": {},
    "desc": "In warm raspberry tea Blended with fragrant lavender.",
-   "pack": "Forest Cafe"
+   "pack": "Forest Cafe",
+   "type": "season"
   },
   {
    "id": "raspberry-milkshake",
@@ -7348,7 +7768,8 @@
    ],
    "price": {},
    "desc": "Refreshing and sweet raspberry milkshake",
-   "pack": "Forest Cafe"
+   "pack": "Forest Cafe",
+   "type": "season"
   },
   {
    "id": "raspberry-mint-tea",
@@ -7360,7 +7781,8 @@
    ],
    "price": {},
    "desc": "In warm raspberry tea Add a well-trimmed mint.",
-   "pack": "Forest Cafe"
+   "pack": "Forest Cafe",
+   "type": "season"
   },
   {
    "id": "chocolate-caramel-latte",
@@ -7371,7 +7793,8 @@
    ],
    "price": {},
    "desc": "a glass of hot milk Contains Anne's happiest night",
-   "pack": "Anne of Green Gables"
+   "pack": "Anne of Green Gables",
+   "type": "season"
   },
   {
    "id": "chocolate-caramel-macchiato",
@@ -7383,7 +7806,8 @@
    ],
    "price": {},
    "desc": "Warm coffee latte Topped with sweet chocolate caramel",
-   "pack": "Anne of Green Gables"
+   "pack": "Anne of Green Gables",
+   "type": "season"
   },
   {
    "id": "ice-crispy-chocolate-caramel-latte",
@@ -7396,7 +7820,8 @@
    ],
    "price": {},
    "desc": "Covered with lots of chocolate caramel this morning",
-   "pack": "Anne of Green Gables"
+   "pack": "Anne of Green Gables",
+   "type": "season"
   },
   {
    "id": "chocolate-caramel-milk-tea",
@@ -7408,7 +7833,8 @@
    ],
    "price": {},
    "desc": "Hot black tea milk tea Added Anne's Happiness",
-   "pack": "Anne of Green Gables"
+   "pack": "Anne of Green Gables",
+   "type": "season"
   },
   {
    "id": "iced-chocolate-caramel-milk-tea",
@@ -7421,7 +7847,8 @@
    ],
    "price": {},
    "desc": "Icy black tea milk tea Add Anne's happiness.",
-   "pack": "Anne of Green Gables"
+   "pack": "Anne of Green Gables",
+   "type": "season"
   },
   {
    "id": "iced-canola-flowers-tea",
@@ -7433,7 +7860,8 @@
    ],
    "price": {},
    "desc": "As cool as the tail of winter Ice canola flower tea",
-   "pack": "Canola Flower"
+   "pack": "Canola Flower",
+   "type": "season"
   },
   {
    "id": "canola-flowers-honey-tea",
@@ -7445,7 +7873,8 @@
    ],
    "price": {},
    "desc": "like spring sunshine Sweet and warm honey canola tea",
-   "pack": "Canola Flower"
+   "pack": "Canola Flower",
+   "type": "season"
   },
   {
    "id": "canola-flowers-chrysanthemum-tea",
@@ -7457,7 +7886,8 @@
    ],
    "price": {},
    "desc": "Spring and Autumn meet, relaxing Chamomile mixed canola tea",
-   "pack": "Canola Flower"
+   "pack": "Canola Flower",
+   "type": "season"
   },
   {
    "id": "canola-flowers-honey-magnolia-berry-tea",
@@ -7470,7 +7900,8 @@
    ],
    "price": {},
    "desc": "fatigue-relieving canola flower honey tea",
-   "pack": "Canola Flower"
+   "pack": "Canola Flower",
+   "type": "season"
   },
   {
    "id": "iced-canola-flowers-fresh-tea",
@@ -7483,7 +7914,8 @@
    ],
    "price": {},
    "desc": "Cool Spring Buds Petal Tea",
-   "pack": "Canola Flower"
+   "pack": "Canola Flower",
+   "type": "season"
   },
   {
    "id": "macaron-ruby-lemon-tea",
@@ -7496,7 +7928,8 @@
    ],
    "price": {},
    "desc": "Sweet and sour hibiscus lemon tea Crispy bite of macaron",
-   "pack": "Afternoon Tea"
+   "pack": "Afternoon Tea",
+   "type": "season"
   },
   {
    "id": "macaron-ruby-latte",
@@ -7509,7 +7942,8 @@
    ],
    "price": {},
    "desc": "Soaked in pink milk Sweet macarons",
-   "pack": "Afternoon Tea"
+   "pack": "Afternoon Tea",
+   "type": "season"
   },
   {
    "id": "macaron-milkshake",
@@ -7522,7 +7956,8 @@
    ],
    "price": {},
    "desc": "cool and sweet Macaron Milkshake",
-   "pack": "Afternoon Tea"
+   "pack": "Afternoon Tea",
+   "type": "season"
   },
   {
    "id": "macaron-red-snowball",
@@ -7536,6 +7971,7 @@
    "price": {},
    "desc": "For sugar deficiency! Strawberry flavored sugar bomb",
    "pack": "Afternoon Tea",
+   "type": "season",
    "ordered": true
   },
   {
@@ -7550,6 +7986,7 @@
    "price": {},
    "desc": "For sugar deficiency! Matcha flavored sugar bomb",
    "pack": "Afternoon Tea",
+   "type": "season",
    "ordered": true
   },
   {
@@ -7563,7 +8000,8 @@
    ],
    "price": {},
    "desc": "superb cocoa, rooibos and sparkling aurora tea",
-   "pack": "Night Aurora"
+   "pack": "Night Aurora",
+   "type": "season"
   },
   {
    "id": "midnight-aurora-tea",
@@ -7575,7 +8013,8 @@
    ],
    "price": {},
    "desc": "The aroma of Pu'er tea is getting stronger at night - Aurora tea",
-   "pack": "Night Aurora"
+   "pack": "Night Aurora",
+   "type": "season"
   },
   {
    "id": "dream-night-aurora-tea",
@@ -7588,7 +8027,8 @@
    ],
    "price": {},
    "desc": "Nights of dreams blooming, lavender vanilla Aurora tea",
-   "pack": "Night Aurora"
+   "pack": "Night Aurora",
+   "type": "season"
   },
   {
    "id": "blue-night-aurora-tea",
@@ -7601,7 +8041,8 @@
    ],
    "price": {},
    "desc": "A night of magical change, Aurora tea",
-   "pack": "Night Aurora"
+   "pack": "Night Aurora",
+   "type": "season"
   },
   {
    "id": "red-night-aurora-tea",
@@ -7613,7 +8054,8 @@
    ],
    "price": {},
    "desc": "Red light healing night, Aurora tea",
-   "pack": "Night Aurora"
+   "pack": "Night Aurora",
+   "type": "season"
   },
   {
    "id": "alcohol-free-sangria",
@@ -7626,7 +8068,8 @@
    ],
    "price": {},
    "desc": "Fragrant Sangria",
-   "pack": "Classical Mythology"
+   "pack": "Classical Mythology",
+   "type": "season"
   },
   {
    "id": "alcohol-free-mulled-wine-red",
@@ -7639,7 +8082,8 @@
    ],
    "price": {},
    "desc": "Warming mulled wine",
-   "pack": "Classical Mythology"
+   "pack": "Classical Mythology",
+   "type": "season"
   },
   {
    "id": "grape-blueberry-juice",
@@ -7652,7 +8096,8 @@
    ],
    "price": {},
    "desc": "Sweet blueberry mixed with grape juice",
-   "pack": "Classical Mythology"
+   "pack": "Classical Mythology",
+   "type": "season"
   },
   {
    "id": "sweet-grape-bergamot-tea",
@@ -7665,7 +8110,8 @@
    ],
    "price": {},
    "desc": "Hot sweet grape bergamot tea",
-   "pack": "Classical Mythology"
+   "pack": "Classical Mythology",
+   "type": "season"
   },
   {
    "id": "double-rose-grape-tea",
@@ -7678,7 +8124,8 @@
    ],
    "price": {},
    "desc": "Warm, sour and sweet rose grape tea",
-   "pack": "Classical Mythology"
+   "pack": "Classical Mythology",
+   "type": "season"
   },
   {
    "id": "white-chocolate-cereal",
@@ -7690,7 +8137,8 @@
    ],
    "price": {},
    "desc": "Crunchy cereal and Sweet white chocolate combination",
-   "pack": "Cozy Christmas"
+   "pack": "Cozy Christmas",
+   "type": "season"
   },
   {
    "id": "iced-white-chocolate-latte",
@@ -7703,7 +8151,8 @@
    ],
    "price": {},
    "desc": "Made with round white chocolate. Winter Iced Coffee Latte",
-   "pack": "Cozy Christmas"
+   "pack": "Cozy Christmas",
+   "type": "season"
   },
   {
    "id": "white-chocolate-strawberry-latte",
@@ -7716,7 +8165,8 @@
    ],
    "price": {},
    "desc": "With white chocolate, A sweeter and smoother strawberry latte",
-   "pack": "Cozy Christmas"
+   "pack": "Cozy Christmas",
+   "type": "season"
   },
   {
    "id": "white-chocolate-cinnamon-latte",
@@ -7729,7 +8179,8 @@
    ],
    "price": {},
    "desc": "Sweet white chocolate Hot cinnamon latte",
-   "pack": "Cozy Christmas"
+   "pack": "Cozy Christmas",
+   "type": "season"
   },
   {
    "id": "white-chocolate-sweet-potato-smoothie",
@@ -7742,7 +8193,8 @@
    ],
    "price": {},
    "desc": "Made with fresh sweet potatoes. Christmas Sweet Potato Smoothie",
-   "pack": "Cozy Christmas"
+   "pack": "Cozy Christmas",
+   "type": "season"
   },
   {
    "id": "mandela-honey-herbal-potion",
@@ -7755,7 +8207,8 @@
    ],
    "price": {},
    "desc": "Fragrant Mandela Honey Herbal Potion",
-   "pack": "Potion Factory"
+   "pack": "Potion Factory",
+   "type": "season"
   },
   {
    "id": "mandela-mint-potion",
@@ -7767,7 +8220,8 @@
    ],
    "price": {},
    "desc": "Boil dried mint and Mandela's Transparent Potion",
-   "pack": "Potion Factory"
+   "pack": "Potion Factory",
+   "type": "season"
   },
   {
    "id": "mandela-lemon-ice-potion",
@@ -7780,7 +8234,8 @@
    ],
    "price": {},
    "desc": "Boiled Mandela Refreshing Lemon Ice Potion",
-   "pack": "Potion Factory"
+   "pack": "Potion Factory",
+   "type": "season"
   },
   {
    "id": "mandela-milk-potion",
@@ -7792,7 +8247,8 @@
    ],
    "price": {},
    "desc": "Boiled with warm sweet milk Mandela's Milk Potion",
-   "pack": "Potion Factory"
+   "pack": "Potion Factory",
+   "type": "season"
   },
   {
    "id": "mandela-ice-milk-potion",
@@ -7805,7 +8261,8 @@
    ],
    "price": {},
    "desc": "boiled with milk Ice Mandela Milk Potion",
-   "pack": "Potion Factory"
+   "pack": "Potion Factory",
+   "type": "season"
   },
   {
    "id": "magic-flower-tea",
@@ -7816,7 +8273,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Magic School"
+   "pack": "Magic School",
+   "type": "season"
   },
   {
    "id": "iced-magic-flower-tea",
@@ -7828,7 +8286,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Magic School"
+   "pack": "Magic School",
+   "type": "season"
   },
   {
    "id": "iced-sweet-pocket-tea",
@@ -7841,7 +8300,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Magic School"
+   "pack": "Magic School",
+   "type": "season"
   },
   {
    "id": "citrus-magic-flower-tea",
@@ -7854,7 +8314,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Magic School"
+   "pack": "Magic School",
+   "type": "season"
   },
   {
    "id": "rose-mint-flower-tea",
@@ -7867,7 +8328,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Magic School"
+   "pack": "Magic School",
+   "type": "season"
   },
   {
    "id": "strawberry-cat-sugar-cookies-parfait",
@@ -7881,6 +8343,7 @@
    "price": {},
    "desc": "",
    "pack": "Cat Cafe",
+   "type": "season",
    "ordered": true
   },
   {
@@ -7893,7 +8356,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Cat Cafe"
+   "pack": "Cat Cafe",
+   "type": "season"
   },
   {
    "id": "viennese-sugar-cookies-coffe",
@@ -7906,7 +8370,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Cat Cafe"
+   "pack": "Cat Cafe",
+   "type": "season"
   },
   {
    "id": "sugar-cookies-vanilla-smoothie",
@@ -7919,7 +8384,8 @@
    ],
    "price": {},
    "desc": "Soft Vanilla Milkshake Sweet and Crunchy Cat Sugar Cookies!",
-   "pack": "Cat Cafe"
+   "pack": "Cat Cafe",
+   "type": "season"
   },
   {
    "id": "ice-chocolate-sugar-cookie-latte",
@@ -7932,7 +8398,8 @@
    ],
    "price": {},
    "desc": "covered with sticky sugar Special Chocolate Latte",
-   "pack": "Cat Cafe"
+   "pack": "Cat Cafe",
+   "type": "season"
   },
   {
    "id": "coconut-grape-soda",
@@ -7945,7 +8412,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ocean Cafe"
+   "pack": "Ocean Cafe",
+   "type": "season"
   },
   {
    "id": "coconut-citrus-soda",
@@ -7958,7 +8426,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ocean Cafe"
+   "pack": "Ocean Cafe",
+   "type": "season"
   },
   {
    "id": "coconut-peach-hibiscus-tea",
@@ -7971,7 +8440,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ocean Cafe"
+   "pack": "Ocean Cafe",
+   "type": "season"
   },
   {
    "id": "iced-coconut-vanilla-latte",
@@ -7984,7 +8454,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ocean Cafe"
+   "pack": "Ocean Cafe",
+   "type": "season"
   },
   {
    "id": "coconut-mango-berry-smoothie",
@@ -7997,7 +8468,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ocean Cafe"
+   "pack": "Ocean Cafe",
+   "type": "season"
   },
   {
    "id": "dried-winter-jasmine-tea",
@@ -8008,7 +8480,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Chick Kindergarten"
+   "pack": "Chick Kindergarten",
+   "type": "season"
   },
   {
    "id": "ice-dried-winter-jasmine-tea",
@@ -8020,7 +8493,8 @@
    ],
    "price": {},
    "desc": "Lovely white jasmine flower tea. Helps with insomnia.",
-   "pack": "Chick Kindergarten"
+   "pack": "Chick Kindergarten",
+   "type": "season"
   },
   {
    "id": "honey-winter-jasmine-tea",
@@ -8032,7 +8506,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Chick Kindergarten"
+   "pack": "Chick Kindergarten",
+   "type": "season"
   },
   {
    "id": "iced-winter-jasmine-oolong-tea",
@@ -8045,7 +8520,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Chick Kindergarten"
+   "pack": "Chick Kindergarten",
+   "type": "season"
   },
   {
    "id": "garlic-winter-jasmine-tea",
@@ -8057,7 +8533,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Chick Kindergarten"
+   "pack": "Chick Kindergarten",
+   "type": "season"
   },
   {
    "id": "honey-ginger-clear-latte",
@@ -8070,7 +8547,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Rainy Day"
+   "pack": "Rainy Day",
+   "type": "season"
   },
   {
    "id": "chamomile-refreshing-latte",
@@ -8083,7 +8561,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Rainy Day"
+   "pack": "Rainy Day",
+   "type": "season"
   },
   {
    "id": "lemon-rose-latte",
@@ -8096,7 +8575,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Rainy Day"
+   "pack": "Rainy Day",
+   "type": "season"
   },
   {
    "id": "iced-cocoa-latte",
@@ -8109,7 +8589,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Rainy Day"
+   "pack": "Rainy Day",
+   "type": "season"
   },
   {
    "id": "iced-angel-latte",
@@ -8122,7 +8603,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ancient Library"
+   "pack": "Ancient Library",
+   "type": "season"
   },
   {
    "id": "wisdom-of-courage",
@@ -8135,7 +8617,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ancient Library"
+   "pack": "Ancient Library",
+   "type": "season"
   },
   {
    "id": "sunshine-wisdom",
@@ -8148,7 +8631,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ancient Library"
+   "pack": "Ancient Library",
+   "type": "season"
   },
   {
    "id": "sincere-wisdom",
@@ -8161,7 +8645,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ancient Library"
+   "pack": "Ancient Library",
+   "type": "season"
   },
   {
    "id": "long-memory",
@@ -8173,7 +8658,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ancient Library"
+   "pack": "Ancient Library",
+   "type": "season"
   },
   {
    "id": "dawn-wisdom",
@@ -8186,7 +8672,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Ancient Library"
+   "pack": "Ancient Library",
+   "type": "season"
   },
   {
    "id": "ice-caramel-butterfly-latte",
@@ -8199,7 +8686,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sweet Bakery"
+   "pack": "Sweet Bakery",
+   "type": "season"
   },
   {
    "id": "ice-butterfly-latte",
@@ -8212,7 +8700,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sweet Bakery"
+   "pack": "Sweet Bakery",
+   "type": "season"
   },
   {
    "id": "cinnamon-butterfly-latte",
@@ -8224,7 +8713,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sweet Bakery"
+   "pack": "Sweet Bakery",
+   "type": "season"
   },
   {
    "id": "lavender-butterfly-latte",
@@ -8237,7 +8727,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sweet Bakery"
+   "pack": "Sweet Bakery",
+   "type": "season"
   },
   {
    "id": "butterfly-honey-milk-tea",
@@ -8250,7 +8741,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sweet Bakery"
+   "pack": "Sweet Bakery",
+   "type": "season"
   },
   {
    "id": "strawberry-cloud-tea",
@@ -8263,7 +8755,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Amusement Park"
+   "pack": "Amusement Park",
+   "type": "season"
   },
   {
    "id": "lemon-cloud-herbal-tea",
@@ -8276,7 +8769,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Amusement Park"
+   "pack": "Amusement Park",
+   "type": "season"
   },
   {
    "id": "vanilla-cloud-smoothie",
@@ -8289,7 +8783,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Amusement Park"
+   "pack": "Amusement Park",
+   "type": "season"
   },
   {
    "id": "pink-cloud-bubble-water",
@@ -8301,7 +8796,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Amusement Park"
+   "pack": "Amusement Park",
+   "type": "season"
   },
   {
    "id": "mango-cloud-sparkling-water",
@@ -8314,7 +8810,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Amusement Park"
+   "pack": "Amusement Park",
+   "type": "season"
   },
   {
    "id": "rose-soda",
@@ -8326,7 +8823,8 @@
    ],
    "price": {},
    "desc": "This is sweet and cool rose soda",
-   "pack": "Rose Garden"
+   "pack": "Rose Garden",
+   "type": "season"
   },
   {
    "id": "rose-mint-tea",
@@ -8338,7 +8836,8 @@
    ],
    "price": {},
    "desc": "Warm and cool rose mint tea mix",
-   "pack": "Rose Garden"
+   "pack": "Rose Garden",
+   "type": "season"
   },
   {
    "id": "iced-rose-latte",
@@ -8350,7 +8849,8 @@
    ],
    "price": {},
    "desc": "Pretty latte mixed in pink",
-   "pack": "Rose Garden"
+   "pack": "Rose Garden",
+   "type": "season"
   },
   {
    "id": "rose-green-tea-latte",
@@ -8362,7 +8862,8 @@
    ],
    "price": {},
    "desc": "Pink and green, beautiful mix latte",
-   "pack": "Rose Garden"
+   "pack": "Rose Garden",
+   "type": "season"
   },
   {
    "id": "iced-rose-coffee-latte",
@@ -8375,7 +8876,8 @@
    ],
    "price": {},
    "desc": "A cool caffeine. It has to be a rose latte",
-   "pack": "Rose Garden"
+   "pack": "Rose Garden",
+   "type": "season"
   },
   {
    "id": "dream-space",
@@ -8388,7 +8890,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Space Travel"
+   "pack": "Space Travel",
+   "type": "season"
   },
   {
    "id": "cosmic-ice-cream",
@@ -8401,7 +8904,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Space Travel"
+   "pack": "Space Travel",
+   "type": "season"
   },
   {
    "id": "back-hole",
@@ -8414,7 +8918,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Space Travel"
+   "pack": "Space Travel",
+   "type": "season"
   },
   {
    "id": "white-hole",
@@ -8427,7 +8932,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Space Travel"
+   "pack": "Space Travel",
+   "type": "season"
   },
   {
    "id": "arrive",
@@ -8440,7 +8946,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Space Travel"
+   "pack": "Space Travel",
+   "type": "season"
   },
   {
    "id": "christmas-snow-soda",
@@ -8453,7 +8960,8 @@
    ],
    "price": {},
    "desc": "Refreshing Snowflake Soda Drink",
-   "pack": "Ice Square"
+   "pack": "Ice Square",
+   "type": "season"
   },
   {
    "id": "slush-latte",
@@ -8466,7 +8974,8 @@
    ],
    "price": {},
    "desc": "Refreshing sweet snowflake soda and sticky latte",
-   "pack": "Ice Square"
+   "pack": "Ice Square",
+   "type": "season"
   },
   {
    "id": "christmas-snow-latte",
@@ -8479,7 +8988,8 @@
    ],
    "price": {},
    "desc": "A snowy day in the purple sky",
-   "pack": "Ice Square"
+   "pack": "Ice Square",
+   "type": "season"
   },
   {
    "id": "white-christmas-eve",
@@ -8492,7 +9002,8 @@
    ],
    "price": {},
    "desc": "Deep night, fluttering blue snowflakes",
-   "pack": "Ice Square"
+   "pack": "Ice Square",
+   "type": "season"
   },
   {
    "id": "green-opera",
@@ -8506,6 +9017,7 @@
    "price": {},
    "desc": "",
    "pack": "Opera Theatre",
+   "type": "season",
    "ordered": true
   },
   {
@@ -8518,7 +9030,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Opera Theatre"
+   "pack": "Opera Theatre",
+   "type": "season"
   },
   {
    "id": "cream-coffee-latte",
@@ -8532,6 +9045,7 @@
    "price": {},
    "desc": "",
    "pack": "Opera Theatre",
+   "type": "season",
    "ordered": true
   },
   {
@@ -8545,7 +9059,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Opera Theatre"
+   "pack": "Opera Theatre",
+   "type": "season"
   },
   {
    "id": "butterscotch-milk-tea",
@@ -8557,7 +9072,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Opera Theatre"
+   "pack": "Opera Theatre",
+   "type": "season"
   },
   {
    "id": "strawberry-spooky-ghost",
@@ -8568,7 +9084,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Haunted Castle"
+   "pack": "Haunted Castle",
+   "type": "season"
   },
   {
    "id": "choco-strawberry-spooky-ghost",
@@ -8580,7 +9097,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Haunted Castle"
+   "pack": "Haunted Castle",
+   "type": "season"
   },
   {
    "id": "strawberry-coco-tea",
@@ -8592,7 +9110,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Haunted Castle"
+   "pack": "Haunted Castle",
+   "type": "season"
   },
   {
    "id": "sleeping-strawberry-farm-owner",
@@ -8604,7 +9123,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Haunted Castle"
+   "pack": "Haunted Castle",
+   "type": "season"
   },
   {
    "id": "cold-strawberry-choco-latte",
@@ -8617,7 +9137,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Haunted Castle"
+   "pack": "Haunted Castle",
+   "type": "season"
   },
   {
    "id": "plum-tea",
@@ -8628,7 +9149,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tradition Teahouse"
+   "pack": "Tradition Teahouse",
+   "type": "season"
   },
   {
    "id": "iced-plum-tea",
@@ -8640,7 +9162,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tradition Teahouse"
+   "pack": "Tradition Teahouse",
+   "type": "season"
   },
   {
    "id": "iced-plum-hibiscus-tea",
@@ -8653,7 +9176,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tradition Teahouse"
+   "pack": "Tradition Teahouse",
+   "type": "season"
   },
   {
    "id": "plum-sorbet",
@@ -8666,7 +9190,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tradition Teahouse"
+   "pack": "Tradition Teahouse",
+   "type": "season"
   },
   {
    "id": "keep-it-up-tea",
@@ -8679,7 +9204,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tradition Teahouse"
+   "pack": "Tradition Teahouse",
+   "type": "season"
   },
   {
    "id": "t-rex-caramel-sherbert",
@@ -8692,7 +9218,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dinosaur Museum"
+   "pack": "Dinosaur Museum",
+   "type": "season"
   },
   {
    "id": "iced-stego-green-tea-latte",
@@ -8705,7 +9232,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dinosaur Museum"
+   "pack": "Dinosaur Museum",
+   "type": "season"
   },
   {
    "id": "elasmosaurus-strawberry-latte",
@@ -8718,7 +9246,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dinosaur Museum"
+   "pack": "Dinosaur Museum",
+   "type": "season"
   },
   {
    "id": "sunny-day-mango-milk",
@@ -8731,7 +9260,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Picture Diary"
+   "pack": "Picture Diary",
+   "type": "season"
   },
   {
    "id": "cloudy-day-choco-latte",
@@ -8744,7 +9274,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Picture Diary"
+   "pack": "Picture Diary",
+   "type": "season"
   },
   {
    "id": "lightning-lemon-herb-coffee",
@@ -8757,7 +9288,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Picture Diary"
+   "pack": "Picture Diary",
+   "type": "season"
   },
   {
    "id": "barley-tea",
@@ -8768,7 +9300,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Train Travel"
+   "pack": "Train Travel",
+   "type": "season"
   },
   {
    "id": "iced-barley-tea",
@@ -8780,7 +9313,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Train Travel"
+   "pack": "Train Travel",
+   "type": "season"
   },
   {
    "id": "barley-green-tea",
@@ -8792,7 +9326,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Train Travel"
+   "pack": "Train Travel",
+   "type": "season"
   },
   {
    "id": "sweet-barley-pu-er-tea",
@@ -8805,7 +9340,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Train Travel"
+   "pack": "Train Travel",
+   "type": "season"
   },
   {
    "id": "barley-angelica-tea",
@@ -8817,7 +9353,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Train Travel"
+   "pack": "Train Travel",
+   "type": "season"
   },
   {
    "id": "sunflower-tea",
@@ -8828,7 +9365,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Summer Flower Shop"
+   "pack": "Summer Flower Shop",
+   "type": "season"
   },
   {
    "id": "iced-sunflower-tea",
@@ -8840,7 +9378,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Summer Flower Shop"
+   "pack": "Summer Flower Shop",
+   "type": "season"
   },
   {
    "id": "sunflower-bravery-tea",
@@ -8852,7 +9391,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Summer Flower Shop"
+   "pack": "Summer Flower Shop",
+   "type": "season"
   },
   {
    "id": "helpful-sunflower-tea",
@@ -8864,7 +9404,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Summer Flower Shop"
+   "pack": "Summer Flower Shop",
+   "type": "season"
   },
   {
    "id": "sunflower-sinceritea",
@@ -8876,7 +9417,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Summer Flower Shop"
+   "pack": "Summer Flower Shop",
+   "type": "season"
   },
   {
    "id": "sweet-camoblossoms-tea",
@@ -8889,7 +9431,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Cherry Blossom Outing"
+   "pack": "Cherry Blossom Outing",
+   "type": "season"
   },
   {
    "id": "iced-lemonblossoms-tea",
@@ -8902,7 +9445,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Cherry Blossom Outing"
+   "pack": "Cherry Blossom Outing",
+   "type": "season"
   },
   {
    "id": "lavenderblossoms-tea",
@@ -8914,7 +9458,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Cherry Blossom Outing"
+   "pack": "Cherry Blossom Outing",
+   "type": "season"
   },
   {
    "id": "black-sesame-cafe-latte",
@@ -8926,7 +9471,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dusty World"
+   "pack": "Dusty World",
+   "type": "season"
   },
   {
    "id": "lemon-black-sesame-latte",
@@ -8938,7 +9484,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dusty World"
+   "pack": "Dusty World",
+   "type": "season"
   },
   {
    "id": "iced-lemon-black-sesame-latte",
@@ -8951,7 +9498,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dusty World"
+   "pack": "Dusty World",
+   "type": "season"
   },
   {
    "id": "sweet-dream-tea",
@@ -8963,7 +9511,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dawn Night"
+   "pack": "Dawn Night",
+   "type": "season"
   },
   {
    "id": "sweet-dream-latte",
@@ -8976,7 +9525,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dawn Night"
+   "pack": "Dawn Night",
+   "type": "season"
   },
   {
    "id": "plain-purple-tea",
@@ -8987,7 +9537,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Dawn Night"
+   "pack": "Dawn Night",
+   "type": "season"
   },
   {
    "id": "bloom-milk-tea",
@@ -8999,7 +9550,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tearoom"
+   "pack": "Tearoom",
+   "type": "season"
   },
   {
    "id": "bloom-tea",
@@ -9010,7 +9562,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tearoom"
+   "pack": "Tearoom",
+   "type": "season"
   },
   {
    "id": "iced-bloom-tea",
@@ -9022,7 +9575,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Tearoom"
+   "pack": "Tearoom",
+   "type": "season"
   },
   {
    "id": "merry-cloud",
@@ -9034,7 +9588,8 @@
    ],
    "price": {},
    "desc": "Memories of happy, merry Christmases.",
-   "pack": "Merry Christmas"
+   "pack": "Merry Christmas",
+   "type": "season"
   },
   {
    "id": "merryberrygreen-tea-smoothie",
@@ -9047,7 +9602,8 @@
    ],
    "price": {},
    "desc": "Strawberry, green tea, and cute sprinkles!",
-   "pack": "Merry Christmas"
+   "pack": "Merry Christmas",
+   "type": "season"
   },
   {
    "id": "affogato",
@@ -9059,6 +9615,7 @@
    "price": {},
    "desc": "",
    "pack": "Romantic Renaissance",
+   "type": "season",
    "ordered": true
   },
   {
@@ -9073,6 +9630,7 @@
    "price": {},
    "desc": "",
    "pack": "Romantic Renaissance",
+   "type": "season",
    "ordered": true
   },
   {
@@ -9087,6 +9645,7 @@
    "price": {},
    "desc": "",
    "pack": "Romantic Renaissance",
+   "type": "season",
    "ordered": true
   },
   {
@@ -9101,6 +9660,7 @@
    "price": {},
    "desc": "",
    "pack": "Romantic Renaissance",
+   "type": "season",
    "ordered": true
   },
   {
@@ -9115,6 +9675,7 @@
    "price": {},
    "desc": "",
    "pack": "Romantic Renaissance",
+   "type": "season",
    "ordered": true
   },
   {
@@ -9129,6 +9690,7 @@
    "price": {},
    "desc": "",
    "pack": "Romantic Renaissance",
+   "type": "season",
    "ordered": true
   },
   {
@@ -9143,6 +9705,7 @@
    "price": {},
    "desc": "",
    "pack": "Romantic Renaissance",
+   "type": "season",
    "ordered": true
   },
   {
@@ -9156,7 +9719,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Alice in Wonderland"
+   "pack": "Alice in Wonderland",
+   "type": "season"
   },
   {
    "id": "chocolat-cookie-latte",
@@ -9169,7 +9733,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Alice in Wonderland"
+   "pack": "Alice in Wonderland",
+   "type": "season"
   },
   {
    "id": "iced-chocolat-cookie-latte",
@@ -9182,7 +9747,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Alice in Wonderland"
+   "pack": "Alice in Wonderland",
+   "type": "season"
   },
   {
    "id": "after-rain-tea",
@@ -9195,7 +9761,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Camping in the Forest"
+   "pack": "Camping in the Forest",
+   "type": "season"
   },
   {
    "id": "mushroom-tea",
@@ -9206,7 +9773,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Camping in the Forest"
+   "pack": "Camping in the Forest",
+   "type": "season"
   },
   {
    "id": "magic-soup",
@@ -9217,7 +9785,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Camping in the Forest"
+   "pack": "Camping in the Forest",
+   "type": "season"
   },
   {
    "id": "toowoomba-soup",
@@ -9230,7 +9799,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Camping in the Forest"
+   "pack": "Camping in the Forest",
+   "type": "season"
   },
   {
    "id": "sea-lemonade",
@@ -9242,7 +9812,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sea Aquarium"
+   "pack": "Sea Aquarium",
+   "type": "season"
   },
   {
    "id": "sea-fizz",
@@ -9253,7 +9824,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sea Aquarium"
+   "pack": "Sea Aquarium",
+   "type": "season"
   },
   {
    "id": "sea-soda",
@@ -9266,7 +9838,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sea Aquarium"
+   "pack": "Sea Aquarium",
+   "type": "season"
   },
   {
    "id": "sea-cafe-latte",
@@ -9278,7 +9851,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sea Aquarium"
+   "pack": "Sea Aquarium",
+   "type": "season"
   },
   {
    "id": "summer-memory",
@@ -9291,7 +9865,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Sea Aquarium"
+   "pack": "Sea Aquarium",
+   "type": "season"
   },
   {
    "id": "double-black-expresso",
@@ -9302,7 +9877,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Steampunk City"
+   "pack": "Steampunk City",
+   "type": "season"
   },
   {
    "id": "midnight-insomnia",
@@ -9314,7 +9890,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Steampunk City"
+   "pack": "Steampunk City",
+   "type": "season"
   },
   {
    "id": "pupmallow-hot-chocolate",
@@ -9326,7 +9903,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Happy Pup Pup"
+   "pack": "Happy Pup Pup",
+   "type": "season"
   },
   {
    "id": "cinnamon-pupmallow-hot-chocolate",
@@ -9339,7 +9917,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Happy Pup Pup"
+   "pack": "Happy Pup Pup",
+   "type": "season"
   },
   {
    "id": "meow-milk-tea",
@@ -9351,7 +9930,8 @@
    ],
    "price": {},
    "desc": "Sweet milk tea with cute Meow milk foam on top.",
-   "pack": "Meow Jelly"
+   "pack": "Meow Jelly",
+   "type": "season"
   },
   {
    "id": "iced-oolong-milk-foam-tea",
@@ -9364,7 +9944,8 @@
    ],
    "price": {},
    "desc": "",
-   "pack": "Meow Jelly"
+   "pack": "Meow Jelly",
+   "type": "season"
   },
   {
    "id": "matcha-hot-spring",
@@ -9376,7 +9957,8 @@
    ],
    "price": {},
    "desc": "An adorable kitty immersed herself in warm green tea.",
-   "pack": "Meow Jelly"
+   "pack": "Meow Jelly",
+   "type": "season"
   },
   {
    "id": "citrus-soda",
@@ -9389,6 +9971,7 @@
    ],
    "price": {},
    "desc": "",
+   "type": "cold",
    "unverified": "The sheet is unsure whether this takes Honey or any sweetener."
   },
   {
@@ -9403,6 +9986,7 @@
     "heart": 11.33
    },
    "desc": "",
+   "type": "basic",
    "removed": true
   },
   {
@@ -9416,6 +10000,7 @@
    ],
    "price": {},
    "desc": "",
+   "type": "cold",
    "unverified": "The sheet is unsure about the Honey."
   },
   {
@@ -9428,7 +10013,8 @@
     "@any"
    ],
    "price": {},
-   "desc": ""
+   "desc": "",
+   "type": "basic"
   }
  ],
  "seeds": [
@@ -9746,9 +10332,9 @@
   },
   {
    "kind": "drying",
-   "input": "fresh-sinceritea-leaf",
+   "input": "roasted-sinceritea-leaf",
    "output": "dried-sinceritea-leaf",
-   "id": "drying:fresh-sinceritea-leaf"
+   "id": "drying:roasted-sinceritea-leaf"
   },
   {
    "kind": "drying",
@@ -9815,8 +10401,6 @@
  "customers": [
   {
    "name": "Don Blaine",
-   "hot": 73,
-   "cold": 66,
    "drinks": [
     "4th-generation-unique-tea",
     "apple-mint-mint",
@@ -9953,8 +10537,6 @@
   },
   {
    "name": "Ivy Sheehan",
-   "hot": 144,
-   "cold": 16,
    "drinks": [
     "4th-generation-unique-tea",
     "americano",
@@ -10080,8 +10662,6 @@
   },
   {
    "name": "Jack Gilmore",
-   "hot": 24,
-   "cold": 130,
    "drinks": [
     "arctic-ocean-sweet-salt-latte",
     "banana-house-latte",
@@ -10203,8 +10783,6 @@
   },
   {
    "name": "Lina Young",
-   "hot": 102,
-   "cold": 69,
    "drinks": [
     "americano",
     "apple-mint-mint",
@@ -10322,8 +10900,6 @@
   },
   {
    "name": "Sarah Suthers",
-   "hot": 99,
-   "cold": 60,
    "drinks": [
     "americano",
     "angelica-tea",
@@ -10453,8 +11029,6 @@
   },
   {
    "name": "Sophia",
-   "hot": 66,
-   "cold": 75,
    "drinks": [
     "angelica-tea",
     "arctic-ocean-essence",
@@ -10561,8 +11135,6 @@
   },
   {
    "name": "Summer",
-   "hot": 74,
-   "cold": 100,
    "drinks": [
     "alcohol-free-mulled-wine-red",
     "banana-house-latte",
@@ -10692,6 +11264,300 @@
     "white-chocolate-strawberry-latte",
     "winter-memory"
    ]
+  }
+ ],
+ "orders": [
+  {
+   "drink": "water",
+   "text": "Do I have to pay for a glass of water? What a wonderful world, what a wonderful world!",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "Do you have pure warmth? I was too tired to taste anything.",
+   "who": [
+    "Jack Gilmore"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "I guess I have no choice but to pay. Give it to me hot then!",
+   "who": [
+    "Sarah Suthers"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "I need some water. My throat is a litttle dry.",
+   "who": [
+    "Don Blaine"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "I want something warm that has no taste.",
+   "who": []
+  },
+  {
+   "drink": "water",
+   "text": "I'll have a glass of water.",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "Imagine a drop of well water suspended on a leaf.",
+   "who": [
+    "Sophia"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "Isn't that fun? Flavorless tea.",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "Isn't that fun? Unflavored Tea.",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "Please give me boiling water.",
+   "who": []
+  },
+  {
+   "drink": "water",
+   "text": "The air is good now. I don't know whether to finish it here or take it away!",
+   "who": [
+    "Jack Gilmore"
+   ]
+  },
+  {
+   "drink": "water",
+   "text": "Water, please.",
+   "who": []
+  },
+  {
+   "drink": "water",
+   "text": "You know I hate green tea. Hold the green tea.",
+   "who": [
+    "Sophia"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Do you sell ice separetely?",
+   "who": []
+  },
+  {
+   "drink": "ice",
+   "text": "Don't you just love the tinkly sound of ice cubes clinking?",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Fill the cup with ice cubes. Don't worry about my teeth.",
+   "who": [
+    "Jack Gilmore"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Fill with ice cubes.",
+   "who": [
+    "Don Blaine"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Gimme a drink of ice.",
+   "who": [
+    "Jack Gilmore"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Give me a drink of Ice!",
+   "who": [
+    "Sophia"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Honey, is there still ice in the refrigerator?",
+   "who": [
+    "Sophia"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "I want iced water without water.",
+   "who": []
+  },
+  {
+   "drink": "ice",
+   "text": "I've never seen a dentist in my life. You have nothing to worry about!",
+   "who": [
+    "Jack Gilmore"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Ice would be nice.",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Ice, please.",
+   "who": []
+  },
+  {
+   "drink": "ice",
+   "text": "Ice!",
+   "who": [
+    "Sophia"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Iced, please.",
+   "who": []
+  },
+  {
+   "drink": "ice",
+   "text": "Is water solid?",
+   "who": [
+    "Summer"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Sure enough, spring is still very cold. Please give me a cup of iced .",
+   "who": [
+    "Don Blaine"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Usually I only drink warm things... But the ice itself is another matter.",
+   "who": [
+    "Ivy Sheehan"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "Well, you're also selling a clattery cup. It's like a conveninece store...",
+   "who": [
+    "Summer"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "What if we built a house out of this? Wait, someone already invented igloos.",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "What? Does help improve attention? Then I want to drink it now! Please make me ice so that I can immediately cheer up!",
+   "who": [
+    "Summer"
+   ]
+  },
+  {
+   "drink": "ice",
+   "text": "When I'm stressed, it's good to chew it...",
+   "who": [
+    "Ivy Sheehan"
+   ]
+  },
+  {
+   "drink": "espresso",
+   "text": "beans. Be thicker!",
+   "who": []
+  },
+  {
+   "drink": "espresso",
+   "text": "Burning, grinding and drinking beans. Who would have thought of that?",
+   "who": []
+  },
+  {
+   "drink": "espresso",
+   "text": "Espresso, please.",
+   "who": []
+  },
+  {
+   "drink": "espresso",
+   "text": "I spent another late night in the lab...I need your strongest caffeine!",
+   "who": []
+  },
+  {
+   "drink": "espresso",
+   "text": "Please try to give it a strong coffee aroma. It's like falling into a baking dish.",
+   "who": []
+  },
+  {
+   "drink": "espresso",
+   "text": "This is just the first time it tastes bitter. But once you're addicted, you can't stand it. I'm definitely addicted.",
+   "who": [
+    "Ivy Sheehan"
+   ]
+  },
+  {
+   "drink": "espresso",
+   "text": "When you need caffeine, It is best to drink as soon as it is boiled.",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "espresso",
+   "text": "You have coffee, right? Caffeine makes me feel strong.",
+   "who": [
+    "Lina Young"
+   ]
+  },
+  {
+   "drink": "milk",
+   "text": "I'd like a basic drink that's white and creamy. No honey, please.",
+   "who": []
+  },
+  {
+   "drink": "milk",
+   "text": "Milk, please.",
+   "who": []
+  },
+  {
+   "drink": "milk",
+   "text": "My mom buys this sometimes! It's happy milk that can only be made by happy cows!",
+   "who": [
+    "Sophia"
+   ]
+  },
+  {
+   "drink": "milk",
+   "text": "Nothing fancy, dear. I'll just have a glass of milk today!",
+   "who": [
+    "Sarah Suthers"
+   ]
+  },
+  {
+   "drink": "milk",
+   "text": "Please give me pure milk, nothing else.",
+   "who": []
   }
  ]
 }

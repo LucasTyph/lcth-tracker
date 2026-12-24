@@ -2,9 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const read = (f) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
-const data = read('lcth.json');
-const hints = read('hints.json');
+const data = JSON.parse(readFileSync(new URL('../data/lcth.json', import.meta.url), 'utf8'));
 const ids = new Set(data.ingredients.map((i) => i.id));
 
 test('ids are unique', () => {
@@ -27,12 +25,25 @@ test('every recipe ingredient can be placed or is ice', () => {
   }
 });
 
-test('groups, conversions, seeds and hints point at real entries', () => {
+test('groups, conversions, seeds, customers and orders point at real entries', () => {
   for (const g of Object.values(data.groups)) for (const i of g) assert.ok(ids.has(i), i);
   for (const p of data.processing) assert.ok(ids.has(p.input) && ids.has(p.output), p.id);
   for (const s of data.seeds) assert.ok(s.output === null || ids.has(s.output), s.id);
   const drinks = new Set(data.drinks.map((d) => d.id));
-  for (const h of hints) assert.ok(h.d === null || drinks.has(h.d), h.h);
+  for (const c of data.customers) for (const d of c.drinks) assert.ok(drinks.has(d), d);
+  for (const o of data.orders) assert.ok(drinks.has(o.drink), o.text);
+});
+
+test('drink types follow the game: season first, then ice', () => {
+  const pack = new Map(data.ingredients.map((i) => [i.id, i.pack]));
+  for (const d of data.drinks) {
+    const season = d.pack || d.recipe.some((r) => pack.get(r));
+    assert.equal(d.type, season ? 'season' : d.recipe.includes('ice') ? 'cold' : 'basic', d.name);
+  }
+});
+
+test('only the one-ingredient drinks keep written orders', () => {
+  assert.deepEqual([...new Set(data.orders.map((o) => o.drink))].sort(), ['espresso', 'ice', 'milk', 'water']);
 });
 
 test('no two drinks share a full recipe', () => {
@@ -46,5 +57,5 @@ test('no two drinks share a full recipe', () => {
 });
 
 test('contributor names from the spreadsheet are not published', () => {
-  assert.deepEqual(Object.keys(data).sort(), ['customers', 'drinks', 'groups', 'ingredients', 'processing', 'seeds', 'teapots']);
+  assert.deepEqual(Object.keys(data).sort(), ['customers', 'drinks', 'groups', 'ingredients', 'orders', 'processing', 'seeds', 'teapots']);
 });

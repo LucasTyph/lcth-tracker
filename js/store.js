@@ -1,11 +1,11 @@
 // Player data, kept in this browser only.
-import { LIMITS } from './logic.js';
+import { LIMITS } from './layout.js';
 
 const KEY = 'lcth-tracker';
 
 export const defaults = () => ({
   version: 1,
-  shelves: { fridges: 1, cupboards: 2, smallCup: true, mediumCups: 1, largeCups: 0, teapots: 1, ice: true, placed: [] },
+  shelves: { fridges: 1, cupboards: 2, smallCup: true, mediumCups: 1, largeCups: 0, teapots: 1, ice: true, placed: [], positions: {} },
   mood: 'heart',
   list: {},        // drink id -> cups
   choices: {},     // group -> ingredient id
@@ -13,8 +13,9 @@ export const defaults = () => ({
   costs: {},       // ingredient id -> dollars per use
   stock: {},       // ingredient id -> pieces owned
   storage: {},     // ingredient id -> 'both' | 'fridge'
+  garden: { small: 6, medium: 0, large: 0, bonus: 0 }, // pots, and how many have Bonus Soil
   deals: [],       // Penguin Store purchases
-  yields: [],      // harvests and drying / roasting batches
+  yields: [],      // drying and roasting batches
   penguin: { claimed: {}, bought: {}, freeReset: null },
 });
 
@@ -32,6 +33,10 @@ export function normalize(raw) {
     }
     for (const k of ['smallCup', 'ice']) if (typeof s[k] === 'boolean') out.shelves[k] = s[k];
     if (Array.isArray(s.placed)) out.shelves.placed = [...new Set(s.placed.filter((x) => typeof x === 'string'))];
+    if (isObject(s.positions)) out.shelves.positions = Object.fromEntries(Object.entries(s.positions).filter(([, v]) => /^[fc]\d:\d{1,2}$/.test(v)));
+  }
+  if (isObject(raw.garden)) {
+    for (const k of Object.keys(out.garden)) if (Number.isFinite(raw.garden[k])) out.garden[k] = Math.min(99, Math.max(0, Math.round(raw.garden[k])));
   }
   if (typeof raw.mood === 'string') out.mood = raw.mood;
   for (const k of ['list', 'prices', 'costs', 'stock']) {
@@ -52,9 +57,11 @@ export function normalize(raw) {
   return out;
 }
 
-export function createStore(storage = globalThis.localStorage) {
+/** `settle(shelves, storage)` runs whenever the shelves change, to fix every item's slot. */
+export function createStore(storage = globalThis.localStorage, settle = (shelves) => shelves) {
   let state;
   try { state = normalize(JSON.parse(storage.getItem(KEY))); } catch { state = defaults(); }
+  state.shelves = settle(state.shelves, state.storage);
   const listeners = new Set();
   let queued = false;
   const store = {
@@ -62,7 +69,9 @@ export function createStore(storage = globalThis.localStorage) {
     get: () => state,
     /** Shallow-merges a patch, or the result of patch(state). */
     set(patch) {
+      const before = state;
       state = { ...state, ...(typeof patch === 'function' ? patch(state) : patch) };
+      if (state.shelves !== before.shelves || state.storage !== before.storage) state.shelves = settle(state.shelves, state.storage);
       try { storage.setItem(KEY, JSON.stringify(state)); store.saveFailed = false; } catch { store.saveFailed = true; }
       // Redraw after the browser has moved focus, so tabbing between fields works.
       if (!queued) {

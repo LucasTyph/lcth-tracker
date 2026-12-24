@@ -4,17 +4,17 @@ The tracker is built from the community spreadsheet. Where the sheet was silent 
 
 ## Shelves and cups
 
-- **Small cup size.** The tracker counts it as 2 slots. The spreadsheet's own shelf calculator counts it as 1.
-- **Where cups go.** Cups and teapots are assumed to fit in cupboards and refrigerators alike.
-- **Teapots.** The sheet lists four Hot Water teapots (gray, blue, brown, porcelain). Each one is assumed to take a slot, and one is enough for every hot drink.
+- **What fills a cup.** Hot Water and Ice are assumed to count as ingredients, so Black Tea (leaf and water) fits in a small cup and an iced one needs a medium cup.
+- **Where cups go.** Cups and kettles are assumed to fit in cupboards and refrigerators alike.
+- **How many kettles.** The sheet lists four (gray, blue, brown, porcelain). The tracker allows six, one for each possible shelf.
+- **Ice.** It is assumed to be within reach from every shelf, so it never counts as a change of shelf.
 - **Refrigerator-only season ingredients.** The older season ingredients (Meow Milk Foam up to Ancient Wisdom, plus Grape Juice, Molten Choco and Snowflake) are all marked refrigerator only, which looks like a default nobody checked. Change any of them under Ingredients, "Goes in".
 - **Duplicates.** An ingredient is assumed to take exactly one slot, however many you own.
-- **Extra cup rules.** Nothing says whether some drinks need a certain cup size.
 
 ## Costs
 
 - **Price and cost per use.** Shop ingredients have both, for example Lemon at 280 and 2.8. The tracker treats the first as a one-time price to stock the ingredient and only counts the cost per use.
-- **Garden costs.** They are worked out as seed price divided by your average harvest, then divided by your average drying or roasting result. Soil, water, vitamins and roaster repairs are ignored.
+- **Garden costs.** They are the seed price divided by the teas each pot gives, then by your average drying or roasting result. Without a drying log the tracker shows the most a leaf can cost (≤), because drying and roasting never lose leaves. Vitamins and roaster repairs are ignored.
 - **Magnolia seed.** Fresh Magnolia is marked as grown in the garden, but no Magnolia seed is listed.
 
 ## Selling prices
@@ -39,10 +39,10 @@ The tracker is built from the community spreadsheet. Where the sheet was silent 
 
 - **Yield data.** The separate sheet with drying results was not available, so no averages are built in. Paste it under Garden & Drying to analyse it.
 - **How extra leaves are rolled.** The double and triple chances assume every leaf is rolled on its own. If the game rolls once per batch, or per three leaves, the average is still right but the chances are not.
-- **SinceriTea.** The Processing tab dries fresh leaves directly, while the ingredient list says they are roasted and then dried. The tracker follows the Processing tab.
+- **Pots.** One, two or three teas per seed for a small, medium or large pot, plus one with Bonus Soil, is assumed to hold for every plant. Other soils are not modelled.
 - **Added steps.** Magnolia, Sunflower, Barley, Cherry Blossoms, Mushroom and Grandma's Tea Leaf are not in the Processing tab. Their steps come from the ingredient names.
 
 ## Customers
 
-- **Preferences.** The shares of iced drinks come from collected hints. "No ice" is mostly hot drinks, but it also covers juices, because the sheet does not tell them apart. Players write down new hints more often than repeated ones, so these are not order chances.
-- **Which drinks get ordered.** Averages treat every drink on your menu as equally likely.
+- **Who orders what.** The records show that a customer has asked for a drink, not how often. A missing name may only mean nobody wrote it down.
+- **Which drinks get ordered.** The chances probably depend on what is on your shelves, but nobody has measured them. Averages treat every drink on your menu as equally likely.

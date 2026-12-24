@@ -2,7 +2,7 @@
 
 Usage:  python scripts/build_data.py ["LCTH recipes.xlsx"]
 
-Writes data/lcth.json (ingredients, drinks, processing) and data/hints.json.
+Writes data/lcth.json.
 Every place where the sheet is corrected or interpreted is listed in the
 tables below, and mirrored for players in docs/open-questions.md.
 """
@@ -84,6 +84,10 @@ PACK_BLOCKS = {
     "hana-latte": "Cookie Shop",
     "genie-lemon-coffee": "Arabian Nights",
 }
+
+# The Processing sheet dries fresh SinceriTea leaves, but they are roasted first
+# and the roasted leaves are dried (confirmed in the game).
+PROCESSING_FIXES = {("drying", "dried-sinceritea-leaf"): "Roasted SinceriTea Leaf"}
 
 # Conversions implied by ingredient names and notes, absent from Processing.
 INFERRED_PROCESSING = [
@@ -176,7 +180,7 @@ for r in rows(wb, "ingredients"):
         "pack": pack,
     }
 ingredients["ice"].update(cupboard=False, fridge=False, source="Ice machine")
-ingredients["hot-water"]["source"] = "Teapot"
+ingredients["hot-water"]["source"] = "Kettle"
 for extra in EXTRA_INGREDIENTS:
     iid = slug(extra["name"])
     ingredients[iid] = {
@@ -228,6 +232,9 @@ for r in rows(wb, "DrinksRecipes"):
         pack, d["packInferred"] = block, True
     if pack:
         d["pack"] = pack
+    # The game's own three types.
+    season = pack or any(ingredients.get(x, {}).get("pack") for x in recipe)
+    d["type"] = "season" if season else "cold" if "ice" in recipe else "basic"
     if "selected in order" in note.lower():
         d["ordered"] = True
     if fixed:
@@ -255,22 +262,27 @@ for r in rows(wb, "Processing"):
         })
     for kind, a, b in (("drying", r[8], r[10]), ("roasting", r[13], r[15])):
         if a and b:
-            processing.append({"kind": kind, "input": ing_id(a, PROCESS_ALIASES), "output": ing_id(b, PROCESS_ALIASES)})
+            made = ing_id(b, PROCESS_ALIASES)
+            raw = ing_id(PROCESSING_FIXES.get((kind, made), a), PROCESS_ALIASES)
+            processing.append({"kind": kind, "input": raw, "output": made})
 for kind, a, b in INFERRED_PROCESSING:
     processing.append({"kind": kind, "input": ing_id(a), "output": ing_id(b), "inferred": True})
 for p in processing:
     p["id"] = f"{p['kind']}:{p['input']}"
 
-# --------------------------------------------------------------------- hints
+# ----------------------------------------------------------------- customers
 
+# The Order Hints sheet dates from when every drink was ordered with a riddle.
+# Only one-ingredient drinks still are; the rest are ordered by name. So the
+# riddles are kept for those, and the other rows only tell who orders what.
 HINT_ALIASES = {
     "apple mint tea [without peppermints]": "apple-mint-tea",
     "apple mint tea [with peppermints]": "apple-mint-mint",
     "green opera [4 ingredients]": "green-opera",
     "green opera [3 ingredients]": "opera",
-    "ice flower lemonade": None,
 }
-hints, unmatched = [], collections.Counter()
+orders, matched, unmatched = [], 0, collections.Counter()
+customers = collections.defaultdict(set)
 for r in rows(wb, "Order Hints"):
     if not r[1]:
         continue
@@ -278,24 +290,13 @@ for r in rows(wb, "Order Hints"):
     did = HINT_ALIASES.get(order.lower(), slug(title(order))) if order else None
     if did not in drinks:
         unmatched[order or "(no order)"] += 1
-        did = None
-    h = {"c": clean(r[0] or "Anyone"), "h": clean(r[1]), "d": did}
-    if not did:
-        h["o"] = order or None
-    if r[5] and "verify" in str(r[5]).lower():
-        h["v"] = 1
-    hints.append(h)
-
-customers = collections.defaultdict(lambda: {"hot": 0, "cold": 0, "drinks": collections.Counter()})
-for h in hints:
-    if not h["d"]:
         continue
-    cold = "ice" in drinks[h["d"]]["recipe"]
-    for c in re.split(r"\s*,\s*", h["c"]):
-        if c == "Anyone" or c == "Blond boy":
-            continue
-        customers[c]["cold" if cold else "hot"] += 1
-        customers[c]["drinks"][h["d"]] += 1
+    matched += 1
+    who = [c for c in re.split(r"\s*,\s*", clean(r[0] or "Anyone")) if c not in ("Anyone", "Blond boy")]
+    for c in who:
+        customers[c].add(did)
+    if len(drinks[did]["recipe"]) == 1:
+        orders.append({"drink": did, "text": clean(r[1]), "who": who})
 
 out = {
     "ingredients": list(ingredients.values()),
@@ -304,21 +305,19 @@ out = {
     "drinks": list(drinks.values()),
     "seeds": seeds,
     "processing": processing,
-    "customers": [
-        {"name": c, "hot": v["hot"], "cold": v["cold"], "drinks": sorted(v["drinks"])}
-        for c, v in sorted(customers.items())
-    ],
+    "customers": [{"name": c, "drinks": sorted(v)} for c, v in sorted(customers.items())],
+    "orders": orders,
 }
 (ROOT / "data").mkdir(exist_ok=True)
-for fn, data in (("lcth.json", out), ("hints.json", hints)):
-    text = json.dumps(data, ensure_ascii=False, indent=None if fn == "hints.json" else 1, separators=(",", ":") if fn == "hints.json" else None)
-    (ROOT / "data" / fn).write_text(text + "\n", encoding="utf-8", newline="\n")
+(ROOT / "data" / "lcth.json").write_text(
+    json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 sys.stdout.reconfigure(encoding="utf-8")
 known = [d for d in drinks.values() if d["recipe"]]
 print(f"{len(ingredients)} ingredients, {len(drinks)} drinks ({len(known)} with a recipe, "
       f"{sum(1 for d in drinks.values() if d['price'].get('heart'))} with a price), {len(seeds)} seeds, "
-      f"{len(processing)} conversions, {len(hints)} hints ({sum(1 for h in hints if h['d'])} matched)")
-print("unmatched hint orders:", dict(unmatched))
+      f"{len(processing)} conversions, {matched} orders matched, {len(orders)} written orders kept")
+print("types:", dict(collections.Counter(d["type"] for d in drinks.values())))
+print("unmatched orders:", dict(unmatched))
 print("no pack:", [d["name"] for d in drinks.values() if not d["recipe"] and not d.get("pack")])
 print("warnings:", collections.Counter(warnings) or "none")

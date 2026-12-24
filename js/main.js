@@ -1,3 +1,4 @@
+import { settle } from './layout.js';
 import { indexData } from './logic.js';
 import { createStore, defaults } from './store.js';
 import { h, toast } from './ui.js';
@@ -8,7 +9,7 @@ import drinks from './views/drinks.js';
 import ingredients from './views/ingredients.js';
 import penguin from './views/penguin.js';
 import garden from './views/garden.js';
-import hints from './views/hints.js';
+import customers from './views/customers.js';
 import notes from './views/notes.js';
 
 const TABS = [
@@ -18,7 +19,7 @@ const TABS = [
   ['ingredients', 'Ingredients', ingredients],
   ['penguin', 'Penguin Store', penguin],
   ['garden', 'Garden & Drying', garden],
-  ['hints', 'Order Hints', hints],
+  ['customers', 'Customers', customers],
 ];
 
 const main = document.getElementById('main');
@@ -32,13 +33,11 @@ async function getJson(path) {
 
 async function start() {
   const ix = indexData(await getJson('data/lcth.json'));
-  const store = createStore();
-  let hintsPromise;
+  const store = createStore(localStorage, (shelves, storage) => settle(shelves, ix, storage));
   const app = {
     ix,
     store,
     go: (tab) => { location.hash = tab; },
-    loadHints: () => (hintsPromise ??= getJson('data/hints.json').catch((e) => { hintsPromise = undefined; throw e; })),
   };
   app.openDrink = createDrinkDialog(app);
 

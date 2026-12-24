@@ -49,6 +49,9 @@ export const money = (n) => `${n < 0 ? '−' : ''}$${Math.abs(n).toFixed(2)}`;
 export const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 export const nameOf = (ix, id) => ix.ing.get(id)?.name ?? id;
 
+/** The game's three drink types. */
+export const TYPES = { basic: 'Basic', cold: 'Cold', season: 'Season' };
+
 const GROUP_LABEL = { peppermints: 'Any peppermint', sweeteners: 'Sugar or Honey', 'flower-tea': 'Any flower', fruit: 'Any fruit', any: 'Any ingredient' };
 export const slotName = (ix, r) => (r.startsWith('@') ? GROUP_LABEL[r.slice(1)] : nameOf(ix, r));
 export const groupLabel = (g) => ({ peppermints: 'Peppermint', sweeteners: 'Sweetener', 'flower-tea': 'Flower', fruit: 'Fruit' }[g]);
@@ -62,7 +65,8 @@ export function costCell(ix, cost, any = 0) {
   if (any) extra.push(`any ${any}`);
   const names = cost.items.map((id) => nameOf(ix, id)).join(', ');
   if (!cost.dollars && extra.length) return h('span', { title: names || undefined }, extra.join(' + '));
-  return [money(cost.dollars), extra.length ? h('small', { title: names || undefined }, `+ ${extra.join(' + ')}`) : null];
+  const dollars = cost.most ? h('span', { title: 'At most: drying or roasting can give extra leaves. Log batches to get your average.' }, `≤${money(cost.dollars)}`) : money(cost.dollars);
+  return [dollars, extra.length ? h('small', { title: names || undefined }, `+ ${extra.join(' + ')}`) : null];
 }
 
 export function priceCell(price) {

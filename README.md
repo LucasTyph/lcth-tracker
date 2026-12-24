@@ -8,13 +8,13 @@ Unofficial fan tool. It is not affiliated with the game's developers. Everything
 
 ## What it does
 
-- **Shelves**: set your refrigerators, cupboards, cups and teapots, place ingredients, and see every drink customers can order with its cost, selling price and profit. It also suggests which ingredient to add next.
+- **Shelves**: set your refrigerators, cupboards, cups and kettles, drag ingredients into the slots you want, and see every drink customers can order with its cost, selling price and profit. It warns you about drinks too big for your cups, counts the drinks you can make without changing shelves, and suggests which ingredient to add next.
 - **Shopping List**: pick drinks and get the ingredients they need. "Go to Shelves" places them for you.
 - **Drinks**: all 586 drinks in the spreadsheet, with recipes, prices per customer mood, and a place to add prices you have seen.
 - **Ingredients**: standard costs, your own costs, your stock, and where each ingredient can go.
 - **Penguin Store**: countdown to the midday and midnight resets (Korea time), the 24-hour Free tab timer, and a purchase log.
-- **Garden & Drying**: log harvests, drying and roasting, or paste them from a sheet, to get average yields and the likely chance of doubling or tripling.
-- **Order Hints**: search about 2,100 customer hints, and see who prefers iced drinks.
+- **Garden & Drying**: set your pots and soil to get the cost of each tea, and log drying and roasting (or paste it from a sheet) to get average yields and the likely chance of doubling or tripling.
+- **Customers**: see who is known to order which drink, and read the written orders for Water, Ice, Espresso and Milk.
 
 Rules the tracker had to guess are listed in [docs/open-questions.md](docs/open-questions.md).
 
@@ -29,7 +29,7 @@ npm test
 
 ## Update the game data
 
-The app reads `data/*.json`, which are generated from the spreadsheet. The spreadsheet itself is not in this repository because it names its contributors. Put it in the project folder and run:
+The app reads `data/lcth.json`, which is generated from the spreadsheet. The spreadsheet itself is not in this repository because it names its contributors. Put it in the project folder and run:
 
 ```sh
 pip install openpyxl

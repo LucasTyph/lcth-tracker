@@ -1,12 +1,13 @@
+import { cupFor } from '../layout.js';
 import { MOODS, placeForList, recipeCost, resolveRecipe, sellPrice, shoppingList } from '../logic.js';
-import { costCell, h, nameOf, plural, priceCell, slotName, stepper, swap, toast } from '../ui.js';
-import { tempTag } from './drink-table.js';
+import { costCell, h, nameOf, priceCell, slotName, stepper, swap, toast } from '../ui.js';
+import { typeTag } from './drink-table.js';
 
 /** Dialog with everything known about one drink. Returns open(id). */
 export function createDrinkDialog(app) {
   const { ix, store } = app;
   const dialog = document.getElementById('drink');
-  let id = null, hints = null;
+  let id = null;
 
   const draw = () => {
     if (!id) return;
@@ -15,12 +16,12 @@ export function createDrinkDialog(app) {
     const r = resolveRecipe(drink, ix, () => true);
     const price = sellPrice(drink, 'heart', s.prices);
     const known = drink.recipe.length > 0;
-    const mine = hints?.filter((x) => x.d === id) ?? [];
+    const orders = ix.orders.filter((x) => x.drink === id);
     const who = ix.customers.filter((c) => c.drinks.includes(id)).map((c) => c.name);
 
     swap(dialog,
       h('form', { method: 'dialog', class: 'sheet-head' }, h('h2', { id: 'drink-title' }, drink.name), h('button', { class: 'quiet' }, 'Close')),
-      h('p', null, tempTag(drink), drink.pack ? h('span', { class: 'tag season' }, `Season: ${drink.pack}${drink.packInferred ? '?' : ''}`) : null, ' ', drink.desc),
+      h('p', null, typeTag(drink), drink.pack ? h('span', { class: 'tag' }, `${drink.pack}${drink.packInferred ? '?' : ''}`) : null, ' ', drink.desc),
       drink.removed ? h('p', { class: 'bad' }, 'The spreadsheet says this recipe was removed from the game.') : null,
       drink.unverified ? h('p', { class: 'bad' }, drink.unverified) : null,
       drink.incomplete ? h('p', { class: 'bad' }, 'Part of this recipe is still missing from the spreadsheet.') : null,
@@ -30,7 +31,7 @@ export function createDrinkDialog(app) {
         const group = x.startsWith('@') && x !== '@any' ? ix.groups[x.slice(1)] : null;
         return h('li', null, slotName(ix, x), h('small', null, group ? group.map((g) => nameOf(ix, g)).join(', ') : ix.ing.get(x)?.source));
       })) : h('p', { class: 'empty' }, 'Nobody has added this recipe to the spreadsheet yet.'),
-      known && r ? h('p', null, 'Costs ', costCell(ix, recipeCost(r.uses, ix, s), r.any), ' to make.') : null,
+      known && r ? h('p', null, 'Costs ', costCell(ix, recipeCost(r.uses, ix, s), r.any), ` to make. Needs a ${cupFor(drink).name.toLowerCase()}${drink.recipe.length < 4 ? ' or bigger' : ''}.`) : null,
 
       h('h3', null, 'Selling price'),
       price ? h('dl', { class: 'moods' }, MOODS.map((m) => h('div', null, h('dt', null, m.label), h('dd', null, priceCell(sellPrice(drink, m.id, s.prices)))))) : h('p', { class: 'hint' }, 'Not known yet. Sell one to a very happy customer and note what they paid.'),
@@ -53,12 +54,8 @@ export function createDrinkDialog(app) {
           },
         }, 'Place its ingredients'))] : null,
 
-      h('h3', null, 'What customers say'),
-      who.length ? h('p', { class: 'hint' }, `Known to be ordered by ${who.join(', ')}.`) : null,
-      hints === null ? h('p', { class: 'hint' }, 'Loading hints…')
-        : mine.length ? h('ul', { class: 'quotes' }, mine.map((x) => h('li', null, x.h, h('small', null, x.c, x.v ? ', not verified' : ''))))
-          : h('p', { class: 'hint' }, 'No order hints recorded for this drink.'),
-      mine.length > 3 ? h('p', { class: 'hint' }, plural(mine.length, 'hint'), '.') : null);
+      who.length ? [h('h3', null, 'Who orders it'), h('p', null, `${who.join(', ')}.`)] : null,
+      orders.length ? [h('h3', null, 'How they ask for it'), h('ul', { class: 'quotes' }, orders.map((x) => h('li', null, x.text, h('small', null, x.who.join(', ') || 'Anyone'))))] : null);
   };
 
   store.subscribe(() => { if (dialog.open) draw(); });
@@ -70,6 +67,5 @@ export function createDrinkDialog(app) {
     draw();
     dialog.showModal();
     dialog.scrollTop = 0;
-    app.loadHints().then((all) => { hints = all; if (dialog.open) draw(); }, () => { hints = []; if (dialog.open) draw(); });
   };
 }

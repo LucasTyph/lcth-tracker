@@ -1,37 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import * as Shelf from '../js/layout.js';
 import * as L from '../js/logic.js';
 
 const ix = L.indexData(JSON.parse(readFileSync(new URL('../data/lcth.json', import.meta.url), 'utf8')));
 const shelves = (o = {}) => ({ fridges: 1, cupboards: 2, smallCup: false, mediumCups: 0, largeCups: 0, teapots: 1, ice: true, placed: [], ...o });
 const names = (s, saved) => L.makeableDrinks(ix, s, saved).map((e) => e.drink.name);
-
-test('each shelf holds 12, and cups and teapots take slots', () => {
-  const a = L.arrange(shelves({ smallCup: true, mediumCups: 3, largeCups: 2, teapots: 2, placed: ['black-tea-leaf'] }), ix);
-  assert.equal(a.cap.total, 36);
-  assert.equal(a.used, 2 + 3 + 2 + 2 + 1);
-  assert.equal(a.free, 26);
-  assert.ok(a.fits);
-});
-
-test('fridge-only ingredients need a fridge', () => {
-  const a = L.arrange(shelves({ fridges: 0, placed: ['milk', 'black-tea-leaf'] }), ix);
-  assert.equal(a.fits, false);
-  assert.deepEqual(a.homeless.map((s) => s.id), ['milk']);
-  assert.equal(a.fridgeOverflow, 1);
-});
-
-test('cupboard ingredients spill into spare fridge slots', () => {
-  const a = L.arrange(shelves({ largeCups: 24, teapots: 0, placed: ['milk', 'sugar', 'honey'] }), ix);
-  assert.ok(a.fits);
-  assert.deepEqual(a.fridges[0].filter(Boolean).map((s) => s.id), ['milk', 'sugar', 'honey']);
-});
-
-test('a storage override moves an ingredient to the cupboard', () => {
-  const a = L.arrange(shelves({ fridges: 0, placed: ['pretzel'] }), ix, { pretzel: 'both' });
-  assert.ok(a.fits);
-});
 
 test('drinks need every ingredient, and ice needs the ice machine', () => {
   const s = shelves({ placed: ['black-tea-leaf'] });
@@ -41,7 +16,7 @@ test('drinks need every ingredient, and ice needs the ice machine', () => {
   assert.ok(!names({ ...s, ice: false }).includes('Iced Black Tea'));
 });
 
-test('Water stays orderable without a teapot, and only Water does', () => {
+test('Water stays orderable without a kettle, and only Water does', () => {
   const list = L.makeableDrinks(ix, shelves({ teapots: 0, ice: false }));
   assert.deepEqual(list.map((e) => [e.drink.id, e.orderOnly]), [['water', true]]);
 });
@@ -72,17 +47,31 @@ test('cost adds dollars and keeps unpriced items separate', () => {
   assert.deepEqual(e.cost.items, ['black-tea-leaf']);
   assert.equal(e.price.value, 10.67);
   assert.equal(e.profit, 8.77);
-  assert.equal(e.partial, true);
+  assert.equal(e.before, 'items');
 });
 
-test('own costs, deals and logged yields fill in unpriced items', () => {
+test('own costs, deals, pots and logged yields fill in unpriced items', () => {
   assert.equal(L.unitCost('oolong-tea-leaf', ix, { costs: { 'oolong-tea-leaf': 0.4 } }).dollars, 0.4);
   const deals = [{ item: 'blueberry', qty: 10, price: 12, currency: 'dollar' }, { item: 'blueberry', qty: 10, price: 0, currency: 'ad' }];
   assert.equal(L.unitCost('blueberry', ix, { deals }).dollars, 0.6);
-  const yields = [{ key: 'seed:tea-tree-seed', input: 6, output: 18 }, { key: 'drying:fresh-tea-leaf', input: 10, output: 15 }, { key: 'drying:oolong-tea-leaf', input: 10, output: 20 }];
-  assert.ok(Math.abs(L.unitCost('oolong-tea-leaf', ix, { yields }).dollars - 1 / 1.5) < 1e-9);
-  assert.ok(Math.abs(L.unitCost('black-tea-leaf', ix, { yields }).dollars - 1 / 3) < 1e-9);
-  assert.equal(L.unitCost('black-tea-leaf', ix, { yields: yields.slice(1) }).items, 1);
+  const garden = { small: 0, medium: 0, large: 6, bonus: 0 };
+  const yields = [{ key: 'drying:fresh-tea-leaf', input: 10, output: 15 }, { key: 'drying:oolong-tea-leaf', input: 10, output: 20 }];
+  assert.ok(Math.abs(L.unitCost('oolong-tea-leaf', ix, { yields, garden }).dollars - 1 / 1.5) < 1e-9);
+  assert.ok(Math.abs(L.unitCost('black-tea-leaf', ix, { yields, garden }).dollars - 1 / 3) < 1e-9);
+  assert.equal(L.unitCost('black-tea-leaf', ix, { yields }).items, 1);
+  const most = L.unitCost('black-tea-leaf', ix, { yields: yields.slice(0, 1), garden });
+  assert.ok(most.most && Math.abs(most.dollars - 1 / 1.5) < 1e-9);
+  assert.equal(L.unitCost('black-tea-leaf', ix, { yields, garden }).most, false);
+});
+
+test('pots give 1, 2 or 3 teas per seed, and Bonus Soil one more', () => {
+  assert.deepEqual(L.gardenYield({ small: 1, medium: 1, large: 1, bonus: 0 }), { pots: 3, teas: 6, perSeed: 2 });
+  assert.equal(L.gardenYield({ small: 0, medium: 0, large: 2, bonus: 2 }).teas, 8);
+  assert.equal(L.gardenYield({ small: 0, medium: 0, large: 0, bonus: 0 }), null);
+  const garden = { small: 0, medium: 6, large: 0, bonus: 0 };
+  assert.deepEqual(L.seedsNeeded('oolong-tea-leaf', 9, ix, { garden }), { seeds: 5, most: true });
+  assert.deepEqual(L.seedsNeeded('oolong-tea-leaf', 9, ix, { garden, yields: [{ key: 'drying:fresh-tea-leaf', input: 10, output: 15 }] }), { seeds: 3, most: false });
+  assert.equal(L.seedsNeeded('milk', 9, ix, { garden }), null);
 });
 
 test('selling prices use the sheet first, then the mood ratio', () => {
@@ -133,6 +122,7 @@ test('production chain runs from seed to final leaf', () => {
   const c = L.productionChain('pu-er-tea-leaf', ix);
   assert.equal(c.seed.name, 'Tea Tree Seed');
   assert.deepEqual(c.steps.map((s) => s.output), ['oolong-tea-leaf', 'black-tea-leaf', 'pu-er-tea-leaf']);
+  assert.deepEqual(L.productionChain('dried-sinceritea-leaf', ix).steps.map((s) => s.id), ['roasting:fresh-sinceritea-leaf', 'drying:roasted-sinceritea-leaf']);
 });
 
 test('store resets fall on midday and midnight in Korea', () => {
@@ -162,6 +152,6 @@ test('yield stats recover known odds from simulated batches', () => {
 
 test('pasted yield rows are read, and bad rows explained', () => {
   const { entries, errors } = L.parseYieldPaste("Leaf,In,Out\nOolong Tea Leaf\t9\t13\nPu'er Tea Leaf, 6, 9\nTea Tree Seed;6;18\nMystery, 1, 2\nOolong Tea Leaf, x, 2", ix, 1);
-  assert.deepEqual(entries.map((e) => e.key), ['drying:fresh-tea-leaf', 'drying:black-tea-leaf', 'seed:tea-tree-seed']);
-  assert.equal(errors.length, 2);
+  assert.deepEqual(entries.map((e) => e.key), ['drying:fresh-tea-leaf', 'drying:black-tea-leaf']);
+  assert.equal(errors.length, 3);
 });
